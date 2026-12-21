@@ -1,11 +1,73 @@
-name: Create Board
+name: Create Board (F7 test)
 
 on:
   push:
+    branches:
+      - Adaptive862-F7-test
   workflow_dispatch:
 
+# Test only: never commit or push generated production files.
+permissions:
+  contents: read
+
 jobs:
-  call-workflow-passing-data:
-    uses: andreika-git/hellen-one/.github/workflows/create-board.yaml@master
-    permissions:
-      contents: write
+  create-board:
+    if: github.ref == 'refs/heads/Adaptive862-F7-test'
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          submodules: recursive
+          persist-credentials: false
+
+      - name: Install KiCad 10
+        run: |
+          sudo add-apt-repository --yes ppa:kicad/kicad-10.0-releases
+          sudo apt-get update
+          sudo apt-get install -y kicad
+          version="$(kicad-cli version)"
+          echo "Installed KiCad: $version"
+          if [[ "$version" != 10.* ]]; then
+            echo "::error::Expected KiCad 10.x, got $version"
+            exit 1
+          fi
+
+      - name: Generate Gerber Files
+        run: bash hellen-one/kicad/bin/export.sh
+
+      - name: Upload frame Gerbers
+        uses: actions/upload-artifact@v4
+        with:
+          name: F7-test-frame
+          path: gerber/
+          if-no-files-found: error
+
+      - name: Verify F7 module is available
+        run: |
+          module_dir=hellen-one/modules/mega-mcu100-f7/0.2
+          if [[ ! -s "$module_dir/mega-mcu100-f7-BOM.csv" || ! -s "$module_dir/mega-mcu100-f7-CPL.csv" ]]; then
+            echo "::error::Mega MCU100-F7 rev 0.2 production files are missing from the checked-out Hellen One submodule."
+            exit 1
+          fi
+
+      - name: Build Docker
+        run: bash hellen-one/bin/step1_build_hellen-one_docker.sh
+
+      - name: Copy frame
+        run: bash hellen-one/bin/step2_copy_with_docker.sh
+
+      - name: Create Board
+        run: bash hellen-one/bin/step3_create_board_with_docker.sh
+
+      - name: Locate generated board
+        id: board
+        run: |
+          source revision.txt
+          echo "path=boards/${BOARD_PREFIX}${BOARD_SUFFIX}-${BOARD_REVISION}/board" >> "$GITHUB_OUTPUT"
+
+      - name: Upload generated board
+        uses: actions/upload-artifact@v4
+        with:
+          name: F7-test-merged-board
+          path: ${{ steps.board.outputs.path }}
+          if-no-files-found: error
