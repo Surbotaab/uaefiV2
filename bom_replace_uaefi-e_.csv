@@ -104,7 +104,8 @@ D8,"NUP2105L","SOT-23","C284104"
 U4,"MAX31855KASA","SOIC-8_3.9x4.9mm_P1.27mm","C52028"
 D107,"B5819W","SOD-123","C8598"
 
-# IGN test: six 5V logic outputs
+# IGN test: six 5V logic outputs; input series R70-R75 retained from user layout
+"R70,R71,R72,R73,R74,R75","1k","R0402","C11702"
 "U80,U81,U82","UCC27524ADR","SOIC-8_3.9x4.9mm_P1.27mm","C185857"
 "R80,R81,R82,R83,R84,R85","100k","R0402","C25741"
 "R86,R87,R88,R89,R90,R91","10","R0805","C17415"

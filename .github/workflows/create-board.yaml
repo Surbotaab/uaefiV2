@@ -1,9 +1,9 @@
-name: Create Board (F7 test)
+name: Create Board (F7 IGN test)
 
 on:
   push:
     branches:
-      - Adaptive862-F7-test
+      - Adaptive862-F7-IGN-test
   workflow_dispatch:
 
 # Test only: never commit or push generated production files.
@@ -12,7 +12,7 @@ permissions:
 
 jobs:
   create-board:
-    if: github.ref == 'refs/heads/Adaptive862-F7-test'
+    if: github.ref == 'refs/heads/Adaptive862-F7-IGN-test'
     runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v5
@@ -86,13 +86,28 @@ jobs:
             exit 1
           fi
 
+      - name: Check KiCad 8 source and ignition carrier DRC
+        run: |
+          grep -q '(version 20240108)' uaefi.kicad_pcb
+          grep -q '(version 20231120)' IGN6.kicad_sch
+          kicad-cli pcb drc --format json -o ign-carrier-drc.json uaefi.kicad_pcb
+          python3 - <<'PY'
+          import json
+          report = json.load(open("ign-carrier-drc.json"))
+          assert not report["unconnected_items"], report["unconnected_items"]
+          known = {"lib_footprint_issues", "silk_over_copper", "silk_overlap", "mirrored_text_on_front_layer"}
+          failures = [v for v in report["violations"] if v["type"] not in known]
+          assert not failures, failures
+          print("No electrical DRC violations or unconnected items in carrier")
+          PY
+
       - name: Generate Gerber Files
         run: bash hellen-one/kicad/bin/export.sh
 
       - name: Upload frame Gerbers
         uses: actions/upload-artifact@v4
         with:
-          name: F7-test-frame
+          name: F7-IGN-test-frame
           path: gerber/
           if-no-files-found: error
 
@@ -154,9 +169,81 @@ jobs:
           print("Merged Gerber archive: four copper layers, outline, drill, silk, mask and paste verified")
           PY
 
+      - name: Verify curated 492-part JLC BOM and placement against merged output
+        env:
+          BOARD_DIR: ${{ steps.board.outputs.path }}
+        run: |
+          python3 - <<'PY'
+          import csv, os, pathlib, shutil
+          board = pathlib.Path(os.environ["BOARD_DIR"])
+          curated = pathlib.Path("jlc_ign_test")
+          expected_bom, = curated.glob("*BOM_R1.csv")
+          expected_cpl, = curated.glob("*CPL_R1.csv")
+          actual_bom, = board.glob("*-BOM-JLC.csv")
+          actual_cpl, = board.glob("*-CPL.csv")
+          def bom_map(p):
+              d = {}
+              for r in csv.DictReader(p.open(newline="", encoding="utf-8-sig")):
+                  for ref in r["Designator"].split(","):
+                      ref = ref.strip()
+                      assert ref not in d, f"Duplicate BOM ref {ref}"
+                      d[ref] = r
+              return d
+          def cpl_map(p):
+              d = {}
+              for r in csv.DictReader(p.open(newline="", encoding="utf-8-sig")):
+                  ref = r["Designator"].strip()
+                  assert ref not in d, f"Duplicate CPL ref {ref}"
+                  d[ref] = r
+              return d
+          exp, act = bom_map(expected_bom), bom_map(actual_bom)
+          ep, ap = cpl_map(expected_cpl), cpl_map(actual_cpl)
+          assert len(exp) == len(ep) == 492 and set(exp) == set(ep)
+          assert "C123" not in exp and "C122" not in exp
+          # All prior R4 designators + all 33 ignition components must be present.
+          missing = sorted(set(exp) - set(act))
+          assert not missing, ("Missing merged BOM parts", missing)
+          wrong = [(r, exp[r]["LCSC Part #"], act[r]["LCSC Part #"])
+                   for r in exp if exp[r]["LCSC Part #"] != act[r]["LCSC Part #"]]
+          assert not wrong, ("LCSC differences between curated and merged BOM", wrong)
+          assert not (set(ep)-set(ap)), ("Missing merged CPL parts", sorted(set(ep)-set(ap)))
+          def mm(s): return float(s.removesuffix("mm"))
+          errors = []
+          for r in ep:
+              a, b = ep[r], ap[r]
+              if max(abs(mm(a[k])-mm(b[k])) for k in ("Mid X", "Mid Y")) > 0.01:
+                  errors.append((r, "position", a, b))
+              if a["Layer"].lower() != b["Layer"].lower():
+                  errors.append((r, "side", a, b))
+              if abs((float(a["Rotation"])-float(b["Rotation"])+180)%360-180) > 0.1:
+                  errors.append((r, "rotation", a, b))
+          assert not errors, errors
+          ign = ([f"U{i}" for i in range(80,83)] + [f"R{i}" for i in range(70,76)]
+                 + [f"R{i}" for i in range(80,98)] + [f"C{i}" for i in range(80,86)]
+                 + [f"F{i}" for i in range(5,11)])
+          assert len(ign) == 39 and all(ep[r]["Layer"] == "Top" for r in ign)
+          print("Verified 492 BOM and CPL entries, including 39 new/moved ignition parts on Top")
+          print("Remaining unpopulated CPL refs excluded:", sorted(set(ap)-set(ep)))
+          ready = pathlib.Path("jlc-ign-test-package")
+          ready.mkdir(exist_ok=True)
+          gerber, = board.glob("*-gerber.zip")
+          shutil.copy2(gerber, ready/gerber.name)
+          shutil.copy2(expected_bom, ready/expected_bom.name)
+          shutil.copy2(expected_cpl, ready/expected_cpl.name)
+          shutil.copy2("ign-carrier-drc.json", ready/"ign-carrier-drc.json")
+          PY
+
+      - name: Upload matched JLC test package
+        uses: actions/upload-artifact@v4
+        with:
+          name: F7-IGN-test-JLC-package
+          path: jlc-ign-test-package/
+          if-no-files-found: error
+
       - name: Upload generated board
         uses: actions/upload-artifact@v4
         with:
-          name: F7-test-merged-board
+          name: F7-IGN-test-merged-board
           path: ${{ steps.board.outputs.path }}
           if-no-files-found: error
+
