@@ -20,6 +20,60 @@ jobs:
           submodules: recursive
           persist-credentials: false
 
+      - name: Checkout original F7 module (pinned 2024 revision)
+        uses: actions/checkout@v5
+        with:
+          repository: rusefi/hellen-one
+          ref: dfc161a45361e42c2c69c6713bc8ff6ddb550262
+          path: _hellen_f7_source
+          sparse-checkout: modules/mega-mcu100-f7/0.2
+          persist-credentials: false
+
+      - name: Restore and verify F7 module only
+        run: |
+          src="_hellen_f7_source/modules/mega-mcu100-f7/0.2"
+          dst="hellen-one/modules/mega-mcu100-f7/0.2"
+          test "$(git -C _hellen_f7_source rev-parse HEAD)" = dfc161a45361e42c2c69c6713bc8ff6ddb550262
+          mkdir -p "$(dirname "$dst")"
+          if [[ -e "$dst" ]]; then
+            diff -qr "$src" "$dst"
+          else
+            cp -a "$src" "$dst"
+          fi
+
+          # Verify all 20 original production/library files against Git blob hashes.
+          while read -r expected file; do
+            actual="$(git hash-object --no-filters "$dst/$file")"
+            if [[ "$actual" != "$expected" ]]; then
+              echo "::error::F7 module integrity check failed: $file"
+              exit 1
+            fi
+            echo "Verified $file"
+          done <<'F7_HASHES'
+          6fada8b63e20e1520d62dee91706df61ffa03712 mega-mcu100-f7-BOM.csv
+          f3b55526ab3b5dbae1d7e2d8abf45f09a172a97d mega-mcu100-f7-CPL.csv
+          64149990a8f8ef8394342761ea6c2e7882e51699 mega-mcu100-f7-pcb3d.pdf
+          f78147875d66898628c86e2c65667db5684adc9b mega-mcu100-f7-schematic.pdf
+          d16a74fd486651a97b31d428a109739557935cdd mega-mcu100-f7-vrml.wrl
+          8ff481fe5ee4854910d7780acfd9b200b974af73 mega-mcu100-f7.DRL
+          b50b50cf3ab041c9ad80f97e32b827f3734b81b0 mega-mcu100-f7.G1
+          3b8a78b83401cd29ff5fd885f03aee4097d6a142 mega-mcu100-f7.G2
+          d21ef0aca349667be80f4a54d4e525ec239ff8ed mega-mcu100-f7.GBL
+          8a51f0c4b7a613fa19451d9a135e429bea2c2289 mega-mcu100-f7.GBO
+          962402dc6b451129b68367fb9bafd958aef029c0 mega-mcu100-f7.GBP
+          b4e8b3611084b4a1660430b8d5e433d0430e8a4e mega-mcu100-f7.GBS
+          7c3448daac94615c50c4e44beeb55db4abe912a3 mega-mcu100-f7.GKO
+          725b5cc2faffa4a576b1a1477ee3c1fd4ac6393a mega-mcu100-f7.GM15
+          ffe2329b74d2ddb1dd4f7a9ff5b3168f42e12d13 mega-mcu100-f7.GTL
+          886790decb803525e41fceb897f4bd5c86a0b166 mega-mcu100-f7.GTO
+          0b0eff844fad22dfa27887829e80edbc85e519b7 mega-mcu100-f7.GTP
+          f47093d60d244a22dbadb447a4873a8e9839cd62 mega-mcu100-f7.GTS
+          f5394dfacea21623e537a29149b14899a98afd03 mega-mcu100-f7.kicad_mod
+          69c03c6557a869f562447fc9b5a5639d9a8395aa mega-mcu100-f7.kicad_sym
+          F7_HASHES
+          echo "All F7 module files match the historical source."
+          git -C hellen-one status --short
+
       - name: Install KiCad 10
         run: |
           sudo add-apt-repository --yes ppa:kicad/kicad-10.0-releases
