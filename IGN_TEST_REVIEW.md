@@ -10,10 +10,12 @@ This branch is based on `Adaptive862-F7-test`. It is not released for manufactur
 - Existing 50 mA PTCs F6/F5/F7/F8/F9/F10 retained, after the series resistors. Existing MCU and AMPSEAL pin mapping retained.
 - Driver components on B.Cu, digital +5V tapped at X128.0524 Y151.7650 mm from the existing digital +5V track, distributed on In1.Cu with 0.4 mm tracks. No connection to +5VA.
 - BOM replacement table includes the new parts and the verified F7 JLC R4 corrections.
-- Board saved with KiCad 10.0.8; do not attempt to edit the revised PCB in KiCad 8.
+- Board restored to the original KiCad 8 file format (20240108), and Ignition schematic uses KiCad 8 format (20231120). Existing project/settings remain in the original format; only new footprints, tracks, vias, fuse net assignments and updated zone fills were transferred. New symbol libraries are embedded with KiCad 8 syntax.
+- The converted files were loaded and checked with the locally available KiCad 10.0.8; the KiCad 8 executable was not available for a native open/save test. Open in KiCad 8 before editing or release.
 
 ## Checks performed on the carrier board
 
+- Compared converted files against the prior routed version: 146 footprints and their pad coordinates, physical drill, and active copper layers match; all 2,657 tracks/vias and all 739 schematic pin-net assignments match. Original NPTH layer serialization was retained.
 - KiCad netlist-to-PCB pad assignment: all 33 ignition-sheet components (27 new, 6 existing fuses) match the net names.
 - KiCad 10.0.8 DRC: zero unconnected items, zero copper clearance violations, zero hole clearance violations. Existing library link and silkscreen issues remain, with two additional silk-over-copper and one additional silk overlap at the M7 module outline; new reference text is hidden on B.Silkscreen to avoid overlapping pads.
 - KiCad ERC of Ignition sheet: no listed violations in the exported ERC report.
