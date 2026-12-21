@@ -1,4 +1,4 @@
-# Adaptive862 F7 IGN test — front-side layout, revision 2
+# Adaptive862 F7 IGN test — front-side layout, revision 3 (original design rules)
 
 Engineering prototype, not a vehicle-use release. This branch is isolated from main / the basic F7 branch.
 
@@ -12,9 +12,9 @@ Engineering prototype, not a vehicle-use release. This branch is isolated from m
 ## Local verification
 - The supplied unfinished user PCB (with old F4 module) showed 41 unconnected items, 5 dangling tracks and 5 dangling vias after zone refill. It had no copper clearance errors.
 - Converted PCB and schematic use original KiCad 8 file formats (20240108 and 20231120); checked using available KiCad 10.0.8, not a native KiCad 8 executable.
-- New layout adds 235 traces and 35 vias to the trimmed carrier (before: 763 new traces and 45 vias in first draft). CAN2 reroute is separate. All six driver-to-series-resistor routes are short and front layout is arranged around the three aligned ICs.
+- New layout adds 236 traces and 31 vias to the trimmed carrier (before: 763 new traces and 45 vias in first draft). CAN2 reroute is separate. All three ICs remain in the aligned front layout. The connector-side pull-down R97 is placed nearer its original connector trace, and F9/R96 relocated for clearance.
 - PCB and schematic netlist agree for all 39 ignition parts. All parts on front; board footprint and copper geometry is identical between routed and legacy-format copy.
-- Carrier DRC: zero unconnected items, clearance errors, hole clearance errors and dangling tracks/vias. Ignition sheet ERC: no reported violations. Existing 54 silk-over-copper / 43 silk-overlap / mirrored text and local library-link warnings remain; no added silk issues compared with original carrier.
+- Carrier DRC using the original uaefi.kicad_dru (0.4 mm outer-layer IGN clearance, 0.15 mm on inner layers) after CLI zone refill: zero unconnected items, clearance errors, hole clearance errors and dangling tracks/vias. The first CI run revealed the previously missing custom rule file; the clearance-aware layout and filled zones now pass that rule locally without changing any rules. Ignition sheet ERC: no reported violations. Existing 54 silk-over-copper / 43 silk-overlap / mirrored text and local library-link warnings remain; no added silk issues compared with original carrier.
 - JLC curated BOM and CPL: 492 unique designators (459 from R4 plus 33 new); six existing fuses have their new coordinates. Preserve R4 CAN2, D415, EGT and connector corrections, and exclude DNP C123. Workflow verifies part codes and every expected placement against the merged output before generating the matched test package.
 
 ## Prototype verification before road use
