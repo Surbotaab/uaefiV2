@@ -119,6 +119,41 @@ jobs:
           source revision.txt
           echo "path=boards/${BOARD_PREFIX}${BOARD_SUFFIX}-${BOARD_REVISION}/board" >> "$GITHUB_OUTPUT"
 
+      - name: Verify merged production BOM and CPL
+        env:
+          BOARD_DIR: ${{ steps.board.outputs.path }}
+        run: |
+          python3 - <<'PY'
+          import csv, os, pathlib, zipfile
+          from collections import Counter
+          board = pathlib.Path(os.environ["BOARD_DIR"])
+          bom_file, = board.glob("*-BOM-JLC.csv")
+          cpl_file, = board.glob("*-CPL.csv")
+          with bom_file.open(newline="") as f:
+              entries = [(d.strip(), r) for r in csv.DictReader(f) for d in r["Designator"].split(",") if d.strip()]
+          counts = Counter(d for d, _ in entries)
+          assert not [d for d, n in counts.items() if n != 1], "Duplicate BOM designators"
+          bom = dict(entries)
+          assert bom["U105"]["Comment"] == "STM32F765VGT6", bom["U105"]
+          assert bom["U105"]["LCSC Part #"] == "C435845", bom["U105"]
+          assert "C123" not in bom, "C123 must be DNP"
+          assert bom["C117"]["LCSC Part #"] == "C96446", bom["C117"]
+          assert "C122" not in bom, "Unexpected F4 capacitor C122"
+          with cpl_file.open(newline="") as f:
+              cpl = Counter(r["Designator"] for r in csv.DictReader(f))
+          assert cpl["U105"] == 1, "Incorrect U105 placement count"
+          assert all(n == 1 for n in cpl.values()), "Duplicate CPL designators"
+          gerber_file, = board.glob("*-gerber.zip")
+          with zipfile.ZipFile(gerber_file) as z:
+              assert z.testzip() is None, "Bad Gerber ZIP"
+              layers = {pathlib.Path(n).suffix.upper() for n in z.namelist()}
+              assert {".GTL", ".G1", ".G2", ".GBL", ".GKO", ".DRL", ".GTO", ".GBO", ".GTS", ".GBS", ".GTP", ".GBP"} <= layers
+          print("U105:", bom["U105"])
+          print("C123: DNP; C117:", bom["C117"])
+          print(f"JLC BOM: {len(bom)} unique designators; CPL: {len(cpl)} unique designators")
+          print("Merged Gerber archive: four copper layers, outline, drill, silk, mask and paste verified")
+          PY
+
       - name: Upload generated board
         uses: actions/upload-artifact@v4
         with:

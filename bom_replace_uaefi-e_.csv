@@ -46,8 +46,8 @@ U4,
 # max9924
 U771,"MAX9924UAUB+T","MSOP10","C5145181"
 
-# STM32F407VGT6 is very cheap
-U105,"STM32F407VGT6","LQFP100","C12345"
+# F7 test: use the original mega-mcu100-f7 rev 0.2 processor
+U105,"STM32F765VGT6","LQFP100","C435845"
 
 #without CAN2
 "C430,C431,D430,R430,U430",
@@ -58,8 +58,9 @@ U105,"STM32F407VGT6","LQFP100","C12345"
 #SD Card
 J100,"TF-014-H16","SMD","C125814"
 
-#board ID capacitor shortage
-"C123,C133","1u","C0603","C14664"
+# board ID capacitor shortage: retain C133 replacement only; C123 is DNP per upstream F7 fix
+C133,"1u","C0603","C14664"
+C123,
 
 R609,"61.9","R0603","C321964"
 
