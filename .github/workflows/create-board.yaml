@@ -20,11 +20,11 @@ jobs:
           submodules: recursive
           persist-credentials: false
 
-      - name: Checkout original F7 module (pinned 2024 revision)
+      - name: Checkout original F7 module (upstream C123 DNP fix)
         uses: actions/checkout@v5
         with:
           repository: rusefi/hellen-one
-          ref: dfc161a45361e42c2c69c6713bc8ff6ddb550262
+          ref: 4b4cc58d42c138c6631b9dd2f78a1362c3e0f73d
           path: _hellen_f7_source
           sparse-checkout: modules/mega-mcu100-f7/0.2
           persist-credentials: false
@@ -33,7 +33,7 @@ jobs:
         run: |
           src="_hellen_f7_source/modules/mega-mcu100-f7/0.2"
           dst="hellen-one/modules/mega-mcu100-f7/0.2"
-          test "$(git -C _hellen_f7_source rev-parse HEAD)" = dfc161a45361e42c2c69c6713bc8ff6ddb550262
+          test "$(git -C _hellen_f7_source rev-parse HEAD)" = 4b4cc58d42c138c6631b9dd2f78a1362c3e0f73d
           mkdir -p "$(dirname "$dst")"
           if [[ -e "$dst" ]]; then
             diff -qr "$src" "$dst"
@@ -50,7 +50,7 @@ jobs:
             fi
             echo "Verified $file"
           done <<'F7_HASHES'
-          6fada8b63e20e1520d62dee91706df61ffa03712 mega-mcu100-f7-BOM.csv
+          3116d8ffda7dc6d6f69df6dc7b2a3e4a2eecaced mega-mcu100-f7-BOM.csv
           f3b55526ab3b5dbae1d7e2d8abf45f09a172a97d mega-mcu100-f7-CPL.csv
           64149990a8f8ef8394342761ea6c2e7882e51699 mega-mcu100-f7-pcb3d.pdf
           f78147875d66898628c86e2c65667db5684adc9b mega-mcu100-f7-schematic.pdf
