@@ -1,4 +1,4 @@
-# Adaptive862 F7 IGN test — revision 4, front-side signal routing
+# Adaptive862 F7 IGN test — revision 5, front-side signal routing and simplified power layout
 
 Engineering prototype, not a vehicle-use release. Isolated from main and the basic F7 branch.
 
@@ -20,3 +20,10 @@ Engineering prototype, not a vehicle-use release. Isolated from main and the bas
 
 ## KiCad 8 compatibility correction
 - Native KiCad 8 rejected three moved ground vias that still contained later-format `capping`, `covering`, `plugging` and `filling` fields. Restored the original KiCad 8 via syntax and preserved their coordinates, nets, drill sizes and diameters. No other PCB fields, schematic, BOM or CPL changed. A separate read-only KiCad 8 CLI placement-export workflow now checks the carrier on subsequent PCB updates.
+
+## Revision 5 — ground plane and shared 5 V improvements
+- Following the layout review, the nine driver/decoupling ground pads connect directly to the continuous F.Cu GND pour through thermal reliefs. Removed the 14 dedicated new GND traces (14.40 mm) and 8 new ground vias. Existing GND stitching vias and original ground copper are preserved.
+- Three 5 V vias (one per UCC27524ADR) are aligned at X=106.25 mm. The original source-feed via is retained. Removed 9 surplus local 5 V vias; no signal vias introduced. The In1.Cu backbone retains a localized 2 mm offset to clear the existing ground-stitching vias. Top connections use 0.35 mm traces and directly join pins 1, 6 and 8 and both decoupling capacitors for each driver.
+- C80, C81 and C83 rotated with +5V pads facing the supply branch. C84 moved above U82, C82 and C85 adjusted for a compact paired layout. U80–U82, all other placements, signal copper, all six PTC fuses, MCU module, schematic and BOM unchanged. CPL updated for these six capacitors only.
+- Compared with rev 4, removed 56 net copper objects (including 17 vias), replaced 49.06 mm of local In1.Cu supply routing with 24.28 mm; local top supply routing 30.89 -> 47.62 mm, an intentional tradeoff for one local 5 V via per driver. 
+- Refilled zones and inspected nine ground-pad thermal connections. DRC with the original rule file: 0 errors, 0 unconnected items, same existing 252 warnings. All retained copper UUIDs, net assignments, and geometry were compared before/after; only six capacitor placements and intended +5V/GND routes changed. No new PCB syntax keyword paths relative to the native-KiCad-8-verified preceding version. Native compatibility and merged production files are checked by the separate workflows.
