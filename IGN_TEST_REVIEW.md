@@ -21,3 +21,6 @@ Engineering prototype, not a vehicle-use release. This branch is isolated from m
 - Check the assembled F7 output pin mapping and polarity, power-up/reset/shutdown, brownout, and +5V transient response. TI specifies 4.5 V minimum operating VDD for UCC27524A. EN is tied high, and MCU buffer configuration needs test.
 - Check each intended ignition module input load; the 50 mA PTC was retained as an initial protection measure, not a short-circuit guarantee. Verify PTC trip behavior and series-resistor power with real loads. This is a logic-level driver, not a coil primary driver.
 - Check complete merged Gerbers, component rotations and solder mask in JLC's assembly preview. Module-internal copper is outside the carrier DRC model; a successful merge is not equivalent to full electrical sign-off.
+
+## JLC rotation normalization
+The frame export uses KiCad angles of 180 degrees for U80–U82. Hellen One's `kicad/footprints.csv` maps their SOIC footprint to `SO8`; its `bin/jlc_kicad_tools/cpl_rotations_db.csv` applies 270 degrees to `^SO[1-9]`. Therefore the merged JLC CPL uses 90 degrees, not 180. The curated CPL now matches that convention. Only these three rows changed; check pin 1 of C185857 in JLC's assembly preview before ordering. No schematic/PCB changes were required.
