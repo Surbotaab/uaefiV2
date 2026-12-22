@@ -1,0 +1,34 @@
+name: KiCad 8 compatibility (F7 IGN test)
+
+on:
+  push:
+    branches:
+      - Adaptive862-F7-IGN-test
+    paths:
+      - '**.kicad_pcb'
+      - '.github/workflows/kicad8-compat.yaml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  open-pcb-kicad8:
+    if: github.ref == 'refs/heads/Adaptive862-F7-IGN-test'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - name: Load carrier and export placement with native KiCad 8
+        run: |
+          docker run --rm --entrypoint /bin/sh \
+            -v "$PWD:/work:ro" -w /work \
+            kicad/kicad:8.0 -ec '
+              version="$(kicad-cli version)"
+              echo "KiCad version: $version"
+              case "$version" in 8.0*) ;; *) exit 1 ;; esac
+              kicad-cli pcb export pos --format csv --output /tmp/compat-pos.csv uaefi.kicad_pcb
+              test -s /tmp/compat-pos.csv
+            '

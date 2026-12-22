@@ -17,3 +17,6 @@ Engineering prototype, not a vehicle-use release. Isolated from main and the bas
 ## Before vehicle-use release
 - Verify complete merged Gerbers and assembly preview, in particular IC pin 1 and F7 module internals. Carrier DRC does not certify the merged assembly.
 - Bench-test intended ignition modules, signal polarity, startup/reset/shutdown, supply transients and driver VDD margin, ground integrity, actual PTC response and resistance/power under fault. PTC protection is not a short-circuit guarantee. These are logic-level drivers, not coil primary drivers.
+
+## KiCad 8 compatibility correction
+- Native KiCad 8 rejected three moved ground vias that still contained later-format `capping`, `covering`, `plugging` and `filling` fields. Restored the original KiCad 8 via syntax and preserved their coordinates, nets, drill sizes and diameters. No other PCB fields, schematic, BOM or CPL changed. A separate read-only KiCad 8 CLI placement-export workflow now checks the carrier on subsequent PCB updates.
