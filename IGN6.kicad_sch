@@ -147,7 +147,7 @@
 				)
 			)
 		)
-(symbol "Driver_FET:UCC27524D"
+(symbol "AdaptiveEFI:TC4427AVOA713"
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -160,7 +160,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "UCC27524D"
+		(property "Value" "TC4427AVOA713"
 			(at 1.27 8.89 0)
 			(effects
 				(font
@@ -180,7 +180,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/ucc27524.pdf"
+		(property "Datasheet" "https://ww1.microchip.com/downloads/aemDocuments/documents/APID/ProductDocuments/DataSheets/TC4426A-TC4427A-TC4428A-1.5A-Dual-High-Speed-Power-MOSFET-Drivers-20001423.pdf"
 			(at 0 -2.54 0)
 			
 			(effects
@@ -191,7 +191,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Dual 5A MOSFET driver, 4.5V..18V supply, non-inverting, SOIC-8"
+		(property "Description" "Dual 1.5A non-inverting MOSFET driver, 4.5-18 V supply, SOIC-8"
 			(at 0 0 0)
 			
 			(effects
@@ -202,7 +202,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "high-speed low-side negative-input-voltage-capability"
+		(property "ki_keywords" "Microchip TC4427A dual non-inverting gate driver"
 			(at 0 0 0)
 			
 			(effects
@@ -224,7 +224,7 @@
 				(hide yes)
 			)
 		)
-		(symbol "UCC27524D_0_1"
+		(symbol "TC4427AVOA713_0_1"
 			(rectangle
 				(start -7.62 7.62)
 				(end 7.62 -7.62)
@@ -237,11 +237,11 @@
 				)
 			)
 		)
-		(symbol "UCC27524D_1_1"
-			(pin input line
+		(symbol "TC4427AVOA713_1_1"
+			(pin no_connect line
 				(at -10.16 5.08 0)
 				(length 2.54)
-				(name "ENA"
+				(name "NC"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -364,10 +364,10 @@
 					)
 				)
 			)
-			(pin input line
+			(pin no_connect line
 				(at -10.16 -5.08 0)
 				(length 2.54)
-				(name "ENB"
+				(name "NC"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -902,7 +902,7 @@
 (wire (pts (xy 66.04 44.45) (xy 66.04 45.72)) (stroke (width 0) (type default)) (uuid "10bca893-7b20-5237-939c-9b5279414250"))
 (junction (at 66.04 44.45) (diameter 0) (color 0 0 0 0) (uuid "45d5dcc7-5256-5633-866f-31ab48a1bc52"))
 (symbol (lib_id "power:GND") (at 66.04 53.34 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "ecbc3ea5-d7a9-501a-8bbf-c25f6b3e1000")(property "Reference" "#PWR02002" (at 66.04 53.34 0) (effects (font (size 1 1)) (hide yes)))(property "Value" "GND" (at 66.04 55.88 0) (effects (font (size 1 1)) ))(property "Footprint" "" (at 66.04 53.34 0) (effects (font (size 1 1)) (hide yes)))(property "Datasheet" "~" (at 66.04 53.34 0) (effects (font (size 1 1)) (hide yes)))(property "Description" "" (at 66.04 53.34 0) (effects (font (size 1 1)) (hide yes)))(pin "1" (uuid "0da7e6d2-7c47-52e8-a657-20cce26ce796"))(instances (project "uaefi" (path "/ac264c30-3e9a-4be2-b97a-9949b68bd497/92c4206f-a69e-4d4d-9308-206d3518e11e" (reference "#PWR02002") (unit 1)))))
-(symbol (lib_id "Driver_FET:UCC27524D") (at 109.22 35.56 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "7cbd68f2-3f57-51b5-9bba-8d12b6c4987f")(property "Reference" "U80" (at 109.22 22.56 0) (effects (font (size 1 1)) ))(property "Value" "UCC27524ADR" (at 109.22 23.96 0) (effects (font (size 1 1)) ))(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm" (at 109.22 35.56 0) (effects (font (size 1 1)) (hide yes)))(property "Datasheet" "https://www.ti.com/lit/ds/symlink/ucc27524a.pdf" (at 109.22 35.56 0) (effects (font (size 1 1)) (hide yes)))(property "Description" "" (at 109.22 35.56 0) (effects (font (size 1 1)) (hide yes)))(property "LCSC" "C185857" (at 109.22 35.56 0) (effects (font (size 1 1)) (hide yes)))(pin "1" (uuid "b6ca86db-a852-5d19-b989-2139b22cd728"))(pin "2" (uuid "92ab5152-ec43-5552-82b2-746644d97d47"))(pin "3" (uuid "79b63207-dc54-519e-9e90-05c88e7996cf"))(pin "4" (uuid "54c01dab-51ff-5b86-91d7-1bff4df4c313"))(pin "5" (uuid "2b6d3ee5-ccfd-5f42-b146-1780d1efda59"))(pin "6" (uuid "a3527b9f-bbb1-5e38-96e4-e714fe64fd62"))(pin "7" (uuid "8c4202ca-7607-5bb7-8a7f-a1c11e530f31"))(pin "8" (uuid "c9dd19fc-0d62-53e4-a090-7ee10910f013"))(instances (project "uaefi" (path "/ac264c30-3e9a-4be2-b97a-9949b68bd497/92c4206f-a69e-4d4d-9308-206d3518e11e" (reference "U80") (unit 1)))))
+(symbol (lib_id "AdaptiveEFI:TC4427AVOA713") (at 109.22 35.56 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "7cbd68f2-3f57-51b5-9bba-8d12b6c4987f")(property "Reference" "U80" (at 109.22 22.56 0) (effects (font (size 1 1)) ))(property "Value" "TC4427AVOA713" (at 109.22 23.96 0) (effects (font (size 1 1)) ))(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm" (at 109.22 35.56 0) (effects (font (size 1 1)) (hide yes)))(property "Datasheet" "https://ww1.microchip.com/downloads/aemDocuments/documents/APID/ProductDocuments/DataSheets/TC4426A-TC4427A-TC4428A-1.5A-Dual-High-Speed-Power-MOSFET-Drivers-20001423.pdf" (at 109.22 35.56 0) (effects (font (size 1 1)) (hide yes)))(property "Description" "" (at 109.22 35.56 0) (effects (font (size 1 1)) (hide yes)))(property "LCSC" "C624944" (at 109.22 35.56 0) (effects (font (size 1 1)) (hide yes)))(pin "1" (uuid "b6ca86db-a852-5d19-b989-2139b22cd728"))(pin "2" (uuid "92ab5152-ec43-5552-82b2-746644d97d47"))(pin "3" (uuid "79b63207-dc54-519e-9e90-05c88e7996cf"))(pin "4" (uuid "54c01dab-51ff-5b86-91d7-1bff4df4c313"))(pin "5" (uuid "2b6d3ee5-ccfd-5f42-b146-1780d1efda59"))(pin "6" (uuid "a3527b9f-bbb1-5e38-96e4-e714fe64fd62"))(pin "7" (uuid "8c4202ca-7607-5bb7-8a7f-a1c11e530f31"))(pin "8" (uuid "c9dd19fc-0d62-53e4-a090-7ee10910f013"))(instances (project "uaefi" (path "/ac264c30-3e9a-4be2-b97a-9949b68bd497/92c4206f-a69e-4d4d-9308-206d3518e11e" (reference "U80") (unit 1)))))
 (wire (pts (xy 99.06 33.02) (xy 88.9 33.02)) (stroke (width 0) (type default)) (uuid "a2dc291b-5f69-5280-93e7-9f590feea17b"))
 (label "DRV_IN2" (at 88.9 33.02 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "0cef67e0-3602-5ee3-8586-ab4e064e02b1"))
 (wire (pts (xy 119.38 33.02) (xy 129.54 33.02)) (stroke (width 0) (type default)) (uuid "484d53e6-662d-5e26-b3ed-56a0fb746c62"))
@@ -911,8 +911,8 @@
 (label "DRV_IN1" (at 88.9 38.1 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "6beca64b-a079-5925-a3e8-15fed0a4cae6"))
 (wire (pts (xy 119.38 38.1) (xy 129.54 38.1)) (stroke (width 0) (type default)) (uuid "7f0fc40d-5ccd-5eef-a1bd-6a93392358b0"))
 (label "DRV_RAW1" (at 129.54 38.1 180) (effects (font (size 1 1)) (justify right bottom)) (uuid "ef6f3029-e590-57df-b9dc-c4f3c4d106b4"))
-(symbol (lib_id "power:+5V") (at 99.06 30.48 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "a02defa0-08e1-52dc-a057-4d355ed4897b")(property "Reference" "#PWR02003" (at 99.06 30.48 0) (effects (font (size 1 1)) (hide yes)))(property "Value" "+5V" (at 99.06 26.67 0) (effects (font (size 1 1)) ))(property "Footprint" "" (at 99.06 30.48 0) (effects (font (size 1 1)) (hide yes)))(property "Datasheet" "~" (at 99.06 30.48 0) (effects (font (size 1 1)) (hide yes)))(property "Description" "" (at 99.06 30.48 0) (effects (font (size 1 1)) (hide yes)))(pin "1" (uuid "5d838393-ba7c-5df1-855d-9d55561eb1c9"))(instances (project "uaefi" (path "/ac264c30-3e9a-4be2-b97a-9949b68bd497/92c4206f-a69e-4d4d-9308-206d3518e11e" (reference "#PWR02003") (unit 1)))))
-(symbol (lib_id "power:+5V") (at 99.06 40.64 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "70cdbe8b-3d6d-5958-9ca0-28a6f22ac26b")(property "Reference" "#PWR02004" (at 99.06 40.64 0) (effects (font (size 1 1)) (hide yes)))(property "Value" "+5V" (at 99.06 36.83 0) (effects (font (size 1 1)) ))(property "Footprint" "" (at 99.06 40.64 0) (effects (font (size 1 1)) (hide yes)))(property "Datasheet" "~" (at 99.06 40.64 0) (effects (font (size 1 1)) (hide yes)))(property "Description" "" (at 99.06 40.64 0) (effects (font (size 1 1)) (hide yes)))(pin "1" (uuid "a9eb1bb8-4679-5653-a824-fae474f6872c"))(instances (project "uaefi" (path "/ac264c30-3e9a-4be2-b97a-9949b68bd497/92c4206f-a69e-4d4d-9308-206d3518e11e" (reference "#PWR02004") (unit 1)))))
+(no_connect (at 99.06 30.48) (uuid "ff29e441-2894-4ec9-914c-df66e9fdb683"))
+(no_connect (at 99.06 40.64) (uuid "5c3fb433-c791-411e-9181-4ee67f27908a"))
 (symbol (lib_id "power:+5V") (at 109.22 25.4 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "9f62e285-3497-5a8f-97d3-909ffeaee1ee")(property "Reference" "#PWR02005" (at 109.22 25.4 0) (effects (font (size 1 1)) (hide yes)))(property "Value" "+5V" (at 109.22 21.59 0) (effects (font (size 1 1)) ))(property "Footprint" "" (at 109.22 25.4 0) (effects (font (size 1 1)) (hide yes)))(property "Datasheet" "~" (at 109.22 25.4 0) (effects (font (size 1 1)) (hide yes)))(property "Description" "" (at 109.22 25.4 0) (effects (font (size 1 1)) (hide yes)))(pin "1" (uuid "31a3ae7a-dd68-5111-a880-4a9bb455ea22"))(instances (project "uaefi" (path "/ac264c30-3e9a-4be2-b97a-9949b68bd497/92c4206f-a69e-4d4d-9308-206d3518e11e" (reference "#PWR02005") (unit 1)))))
 (symbol (lib_id "power:GND") (at 109.22 45.72 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "615d27f0-34ca-5bb0-ba73-8fb9e0556327")(property "Reference" "#PWR02006" (at 109.22 45.72 0) (effects (font (size 1 1)) (hide yes)))(property "Value" "GND" (at 109.22 48.26 0) (effects (font (size 1 1)) ))(property "Footprint" "" (at 109.22 45.72 0) (effects (font (size 1 1)) (hide yes)))(property "Datasheet" "~" (at 109.22 45.72 0) (effects (font (size 1 1)) (hide yes)))(property "Description" "" (at 109.22 45.72 0) (effects (font (size 1 1)) (hide yes)))(pin "1" (uuid "cdb3a63b-eae4-573c-aa6e-7cc100e6ac4d"))(instances (project "uaefi" (path "/ac264c30-3e9a-4be2-b97a-9949b68bd497/92c4206f-a69e-4d4d-9308-206d3518e11e" (reference "#PWR02006") (unit 1)))))
 (label "DRV_RAW1" (at 142.24 27.94 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "21eab95a-1055-52dd-ae98-afe46b88b767"))
@@ -968,7 +968,7 @@
 (wire (pts (xy 66.04 100.33) (xy 66.04 101.6)) (stroke (width 0) (type default)) (uuid "a7f7833c-00a7-58c4-ab15-3f66cefcf90b"))
 (junction (at 66.04 100.33) (diameter 0) (color 0 0 0 0) (uuid "2f30eda9-d02a-5b19-9234-368eaf2ef051"))
 (symbol (lib_id "power:GND") (at 66.04 109.22 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "16a538ab-63c9-548e-bda2-88c0db01aff0")(property "Reference" "#PWR02014" (at 66.04 109.22 0) (effects (font (size 1 1)) (hide yes)))(property "Value" "GND" (at 66.04 111.76 0) (effects (font (size 1 1)) ))(property "Footprint" "" (at 66.04 109.22 0) (effects (font (size 1 1)) (hide yes)))(property "Datasheet" "~" (at 66.04 109.22 0) (effects (font (size 1 1)) (hide yes)))(property "Description" "" (at 66.04 109.22 0) (effects (font (size 1 1)) (hide yes)))(pin "1" (uuid "59e89034-55f4-5f83-8125-028d15bb79f3"))(instances (project "uaefi" (path "/ac264c30-3e9a-4be2-b97a-9949b68bd497/92c4206f-a69e-4d4d-9308-206d3518e11e" (reference "#PWR02014") (unit 1)))))
-(symbol (lib_id "Driver_FET:UCC27524D") (at 109.22 91.44 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "954132f3-a40c-5c0e-9a7c-d352870e146a")(property "Reference" "U81" (at 109.22 78.44 0) (effects (font (size 1 1)) ))(property "Value" "UCC27524ADR" (at 109.22 79.84 0) (effects (font (size 1 1)) ))(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm" (at 109.22 91.44 0) (effects (font (size 1 1)) (hide yes)))(property "Datasheet" "https://www.ti.com/lit/ds/symlink/ucc27524a.pdf" (at 109.22 91.44 0) (effects (font (size 1 1)) (hide yes)))(property "Description" "" (at 109.22 91.44 0) (effects (font (size 1 1)) (hide yes)))(property "LCSC" "C185857" (at 109.22 91.44 0) (effects (font (size 1 1)) (hide yes)))(pin "1" (uuid "cd9ea520-0d4e-5f84-92d7-9d952884a8df"))(pin "2" (uuid "d03bce5c-a315-55c7-89a3-6dc22b128b0c"))(pin "3" (uuid "6bb78854-b0af-5318-9331-9b06175e3123"))(pin "4" (uuid "9304fa25-9793-55c5-a370-47944833afeb"))(pin "5" (uuid "fdb29135-3349-54b0-92d3-a10a36923148"))(pin "6" (uuid "e122fa3c-e41a-54f1-9e6e-569089edf90a"))(pin "7" (uuid "6ccfbcd6-c20b-5997-b2a3-988657c3df10"))(pin "8" (uuid "0ba39c6f-f48b-58a0-a5f9-490dc8ee9526"))(instances (project "uaefi" (path "/ac264c30-3e9a-4be2-b97a-9949b68bd497/92c4206f-a69e-4d4d-9308-206d3518e11e" (reference "U81") (unit 1)))))
+(symbol (lib_id "AdaptiveEFI:TC4427AVOA713") (at 109.22 91.44 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "954132f3-a40c-5c0e-9a7c-d352870e146a")(property "Reference" "U81" (at 109.22 78.44 0) (effects (font (size 1 1)) ))(property "Value" "TC4427AVOA713" (at 109.22 79.84 0) (effects (font (size 1 1)) ))(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm" (at 109.22 91.44 0) (effects (font (size 1 1)) (hide yes)))(property "Datasheet" "https://ww1.microchip.com/downloads/aemDocuments/documents/APID/ProductDocuments/DataSheets/TC4426A-TC4427A-TC4428A-1.5A-Dual-High-Speed-Power-MOSFET-Drivers-20001423.pdf" (at 109.22 91.44 0) (effects (font (size 1 1)) (hide yes)))(property "Description" "" (at 109.22 91.44 0) (effects (font (size 1 1)) (hide yes)))(property "LCSC" "C624944" (at 109.22 91.44 0) (effects (font (size 1 1)) (hide yes)))(pin "1" (uuid "cd9ea520-0d4e-5f84-92d7-9d952884a8df"))(pin "2" (uuid "d03bce5c-a315-55c7-89a3-6dc22b128b0c"))(pin "3" (uuid "6bb78854-b0af-5318-9331-9b06175e3123"))(pin "4" (uuid "9304fa25-9793-55c5-a370-47944833afeb"))(pin "5" (uuid "fdb29135-3349-54b0-92d3-a10a36923148"))(pin "6" (uuid "e122fa3c-e41a-54f1-9e6e-569089edf90a"))(pin "7" (uuid "6ccfbcd6-c20b-5997-b2a3-988657c3df10"))(pin "8" (uuid "0ba39c6f-f48b-58a0-a5f9-490dc8ee9526"))(instances (project "uaefi" (path "/ac264c30-3e9a-4be2-b97a-9949b68bd497/92c4206f-a69e-4d4d-9308-206d3518e11e" (reference "U81") (unit 1)))))
 (wire (pts (xy 99.06 88.9) (xy 88.9 88.9)) (stroke (width 0) (type default)) (uuid "333bd904-90fb-5be6-9860-d51d0e7dd39c"))
 (label "DRV_IN4" (at 88.9 88.9 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "4566338c-bab2-587a-916e-ccc5b7308631"))
 (wire (pts (xy 119.38 88.9) (xy 129.54 88.9)) (stroke (width 0) (type default)) (uuid "8d87e68b-80eb-5f31-82f6-0f3d031c40b1"))
@@ -977,8 +977,8 @@
 (label "DRV_IN3" (at 88.9 93.98 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "e2c1f985-326a-520c-8cf2-f6624b9e35d2"))
 (wire (pts (xy 119.38 93.98) (xy 129.54 93.98)) (stroke (width 0) (type default)) (uuid "fd5d90cc-c8d6-5b39-a1cd-75775298139e"))
 (label "DRV_RAW3" (at 129.54 93.98 180) (effects (font (size 1 1)) (justify right bottom)) (uuid "bd64b499-f955-5bd4-8476-a87002935f12"))
-(symbol (lib_id "power:+5V") (at 99.06 86.36 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "76e6a4e2-f9c4-5624-a351-9046ed947ba2")(property "Reference" "#PWR02015" (at 99.06 86.36 0) (effects (font (size 1 1)) (hide yes)))(property "Value" "+5V" (at 99.06 82.55 0) (effects (font (size 1 1)) ))(property "Footprint" "" (at 99.06 86.36 0) (effects (font (size 1 1)) (hide yes)))(property "Datasheet" "~" (at 99.06 86.36 0) (effects (font (size 1 1)) (hide yes)))(property "Description" "" (at 99.06 86.36 0) (effects (font (size 1 1)) (hide yes)))(pin "1" (uuid "37568b3c-66d4-58f4-a1c1-47a685deb78e"))(instances (project "uaefi" (path "/ac264c30-3e9a-4be2-b97a-9949b68bd497/92c4206f-a69e-4d4d-9308-206d3518e11e" (reference "#PWR02015") (unit 1)))))
-(symbol (lib_id "power:+5V") (at 99.06 96.52 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "c38aee01-9954-5028-beb8-da96072edcbd")(property "Reference" "#PWR02016" (at 99.06 96.52 0) (effects (font (size 1 1)) (hide yes)))(property "Value" "+5V" (at 99.06 92.71 0) (effects (font (size 1 1)) ))(property "Footprint" "" (at 99.06 96.52 0) (effects (font (size 1 1)) (hide yes)))(property "Datasheet" "~" (at 99.06 96.52 0) (effects (font (size 1 1)) (hide yes)))(property "Description" "" (at 99.06 96.52 0) (effects (font (size 1 1)) (hide yes)))(pin "1" (uuid "73795418-458e-5c20-8af5-90c92b1c4068"))(instances (project "uaefi" (path "/ac264c30-3e9a-4be2-b97a-9949b68bd497/92c4206f-a69e-4d4d-9308-206d3518e11e" (reference "#PWR02016") (unit 1)))))
+(no_connect (at 99.06 86.36) (uuid "06959454-2dd9-48c3-9328-ceaff55f7700"))
+(no_connect (at 99.06 96.52) (uuid "e710cc56-99cc-4f11-bc42-4d8229b44930"))
 (symbol (lib_id "power:+5V") (at 109.22 81.28 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "2ab93fdd-9b41-5b28-b3a7-78b347667cf7")(property "Reference" "#PWR02017" (at 109.22 81.28 0) (effects (font (size 1 1)) (hide yes)))(property "Value" "+5V" (at 109.22 77.47 0) (effects (font (size 1 1)) ))(property "Footprint" "" (at 109.22 81.28 0) (effects (font (size 1 1)) (hide yes)))(property "Datasheet" "~" (at 109.22 81.28 0) (effects (font (size 1 1)) (hide yes)))(property "Description" "" (at 109.22 81.28 0) (effects (font (size 1 1)) (hide yes)))(pin "1" (uuid "99a79d74-a381-5fa4-be90-9cf5d288e197"))(instances (project "uaefi" (path "/ac264c30-3e9a-4be2-b97a-9949b68bd497/92c4206f-a69e-4d4d-9308-206d3518e11e" (reference "#PWR02017") (unit 1)))))
 (symbol (lib_id "power:GND") (at 109.22 101.6 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "48963323-117f-5952-830f-ef9aa1ceac0e")(property "Reference" "#PWR02018" (at 109.22 101.6 0) (effects (font (size 1 1)) (hide yes)))(property "Value" "GND" (at 109.22 104.14 0) (effects (font (size 1 1)) ))(property "Footprint" "" (at 109.22 101.6 0) (effects (font (size 1 1)) (hide yes)))(property "Datasheet" "~" (at 109.22 101.6 0) (effects (font (size 1 1)) (hide yes)))(property "Description" "" (at 109.22 101.6 0) (effects (font (size 1 1)) (hide yes)))(pin "1" (uuid "bdd77175-6d55-5c28-adf1-02cce57829c2"))(instances (project "uaefi" (path "/ac264c30-3e9a-4be2-b97a-9949b68bd497/92c4206f-a69e-4d4d-9308-206d3518e11e" (reference "#PWR02018") (unit 1)))))
 (label "DRV_RAW3" (at 142.24 83.82 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "05949565-6db3-5f7d-ae7a-41bae333413e"))
@@ -1034,7 +1034,7 @@
 (wire (pts (xy 66.04 156.21) (xy 66.04 157.48)) (stroke (width 0) (type default)) (uuid "febd07c3-1581-5b7f-9f66-72949b20a5e2"))
 (junction (at 66.04 156.21) (diameter 0) (color 0 0 0 0) (uuid "574439f0-422d-5f9b-8e6c-d0760fac6205"))
 (symbol (lib_id "power:GND") (at 66.04 165.1 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "6abc460b-ae27-54da-9189-a9856639a568")(property "Reference" "#PWR02026" (at 66.04 165.1 0) (effects (font (size 1 1)) (hide yes)))(property "Value" "GND" (at 66.04 167.64 0) (effects (font (size 1 1)) ))(property "Footprint" "" (at 66.04 165.1 0) (effects (font (size 1 1)) (hide yes)))(property "Datasheet" "~" (at 66.04 165.1 0) (effects (font (size 1 1)) (hide yes)))(property "Description" "" (at 66.04 165.1 0) (effects (font (size 1 1)) (hide yes)))(pin "1" (uuid "97423ed1-3242-5345-b558-69f2f9bf6e5d"))(instances (project "uaefi" (path "/ac264c30-3e9a-4be2-b97a-9949b68bd497/92c4206f-a69e-4d4d-9308-206d3518e11e" (reference "#PWR02026") (unit 1)))))
-(symbol (lib_id "Driver_FET:UCC27524D") (at 109.22 147.32 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "245f1a4f-f2ab-5904-83e2-d1c3bbfbcb64")(property "Reference" "U82" (at 109.22 134.32 0) (effects (font (size 1 1)) ))(property "Value" "UCC27524ADR" (at 109.22 135.72 0) (effects (font (size 1 1)) ))(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm" (at 109.22 147.32 0) (effects (font (size 1 1)) (hide yes)))(property "Datasheet" "https://www.ti.com/lit/ds/symlink/ucc27524a.pdf" (at 109.22 147.32 0) (effects (font (size 1 1)) (hide yes)))(property "Description" "" (at 109.22 147.32 0) (effects (font (size 1 1)) (hide yes)))(property "LCSC" "C185857" (at 109.22 147.32 0) (effects (font (size 1 1)) (hide yes)))(pin "1" (uuid "0f356493-d3cb-50c0-ac16-a2c127c5b3f6"))(pin "2" (uuid "aeabd836-7adc-538a-a00d-3bdf108d8bec"))(pin "3" (uuid "155f7b2b-a4b0-55a7-816e-d0d74507a064"))(pin "4" (uuid "200c1d6a-756f-5025-9911-e8cf5c82ebbe"))(pin "5" (uuid "4f6a60b3-c19c-5a30-8705-612061b77c07"))(pin "6" (uuid "16bcc309-b916-5df6-a46e-742346498dd2"))(pin "7" (uuid "6743089c-e699-5ccc-9a3f-8054b1923925"))(pin "8" (uuid "a13ac224-7744-5910-89c6-7a05d64e2b9e"))(instances (project "uaefi" (path "/ac264c30-3e9a-4be2-b97a-9949b68bd497/92c4206f-a69e-4d4d-9308-206d3518e11e" (reference "U82") (unit 1)))))
+(symbol (lib_id "AdaptiveEFI:TC4427AVOA713") (at 109.22 147.32 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "245f1a4f-f2ab-5904-83e2-d1c3bbfbcb64")(property "Reference" "U82" (at 109.22 134.32 0) (effects (font (size 1 1)) ))(property "Value" "TC4427AVOA713" (at 109.22 135.72 0) (effects (font (size 1 1)) ))(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm" (at 109.22 147.32 0) (effects (font (size 1 1)) (hide yes)))(property "Datasheet" "https://ww1.microchip.com/downloads/aemDocuments/documents/APID/ProductDocuments/DataSheets/TC4426A-TC4427A-TC4428A-1.5A-Dual-High-Speed-Power-MOSFET-Drivers-20001423.pdf" (at 109.22 147.32 0) (effects (font (size 1 1)) (hide yes)))(property "Description" "" (at 109.22 147.32 0) (effects (font (size 1 1)) (hide yes)))(property "LCSC" "C624944" (at 109.22 147.32 0) (effects (font (size 1 1)) (hide yes)))(pin "1" (uuid "0f356493-d3cb-50c0-ac16-a2c127c5b3f6"))(pin "2" (uuid "aeabd836-7adc-538a-a00d-3bdf108d8bec"))(pin "3" (uuid "155f7b2b-a4b0-55a7-816e-d0d74507a064"))(pin "4" (uuid "200c1d6a-756f-5025-9911-e8cf5c82ebbe"))(pin "5" (uuid "4f6a60b3-c19c-5a30-8705-612061b77c07"))(pin "6" (uuid "16bcc309-b916-5df6-a46e-742346498dd2"))(pin "7" (uuid "6743089c-e699-5ccc-9a3f-8054b1923925"))(pin "8" (uuid "a13ac224-7744-5910-89c6-7a05d64e2b9e"))(instances (project "uaefi" (path "/ac264c30-3e9a-4be2-b97a-9949b68bd497/92c4206f-a69e-4d4d-9308-206d3518e11e" (reference "U82") (unit 1)))))
 (wire (pts (xy 99.06 144.78) (xy 88.9 144.78)) (stroke (width 0) (type default)) (uuid "8234d50d-9d94-54a1-b6f0-061806facdfa"))
 (label "DRV_IN6" (at 88.9 144.78 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "1e5ed624-4ef4-5691-abb0-97e7800e66de"))
 (wire (pts (xy 119.38 144.78) (xy 129.54 144.78)) (stroke (width 0) (type default)) (uuid "dd1b2499-d9ce-5352-b16b-2eeb84b6fcc3"))
@@ -1043,8 +1043,8 @@
 (label "DRV_IN5" (at 88.9 149.86 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "04afd073-1373-5e3e-a080-31f627a26779"))
 (wire (pts (xy 119.38 149.86) (xy 129.54 149.86)) (stroke (width 0) (type default)) (uuid "65e06dd7-8a01-5ea4-b816-34ff9947aa4e"))
 (label "DRV_RAW5" (at 129.54 149.86 180) (effects (font (size 1 1)) (justify right bottom)) (uuid "f3775b8e-5d94-5512-ad2a-115e8417b849"))
-(symbol (lib_id "power:+5V") (at 99.06 142.24 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "2038ea49-2ae3-59d1-9bbf-78ebbe217d68")(property "Reference" "#PWR02027" (at 99.06 142.24 0) (effects (font (size 1 1)) (hide yes)))(property "Value" "+5V" (at 99.06 138.43 0) (effects (font (size 1 1)) ))(property "Footprint" "" (at 99.06 142.24 0) (effects (font (size 1 1)) (hide yes)))(property "Datasheet" "~" (at 99.06 142.24 0) (effects (font (size 1 1)) (hide yes)))(property "Description" "" (at 99.06 142.24 0) (effects (font (size 1 1)) (hide yes)))(pin "1" (uuid "5b5bcc46-0091-5327-85bb-7be65b0b9c02"))(instances (project "uaefi" (path "/ac264c30-3e9a-4be2-b97a-9949b68bd497/92c4206f-a69e-4d4d-9308-206d3518e11e" (reference "#PWR02027") (unit 1)))))
-(symbol (lib_id "power:+5V") (at 99.06 152.4 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "5039ce85-8007-5382-8912-ea1ad2152172")(property "Reference" "#PWR02028" (at 99.06 152.4 0) (effects (font (size 1 1)) (hide yes)))(property "Value" "+5V" (at 99.06 148.59 0) (effects (font (size 1 1)) ))(property "Footprint" "" (at 99.06 152.4 0) (effects (font (size 1 1)) (hide yes)))(property "Datasheet" "~" (at 99.06 152.4 0) (effects (font (size 1 1)) (hide yes)))(property "Description" "" (at 99.06 152.4 0) (effects (font (size 1 1)) (hide yes)))(pin "1" (uuid "07a1a687-31a2-5168-a5bc-6047d77674fa"))(instances (project "uaefi" (path "/ac264c30-3e9a-4be2-b97a-9949b68bd497/92c4206f-a69e-4d4d-9308-206d3518e11e" (reference "#PWR02028") (unit 1)))))
+(no_connect (at 99.06 142.24) (uuid "d9d511ab-55c6-4852-a96c-5cff6e5a40ba"))
+(no_connect (at 99.06 152.4) (uuid "6535133f-3c76-4940-aa7d-36bbf1e42190"))
 (symbol (lib_id "power:+5V") (at 109.22 137.16 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "d7e28b34-a436-5fd5-9fcc-52128bdd98ca")(property "Reference" "#PWR02029" (at 109.22 137.16 0) (effects (font (size 1 1)) (hide yes)))(property "Value" "+5V" (at 109.22 133.35 0) (effects (font (size 1 1)) ))(property "Footprint" "" (at 109.22 137.16 0) (effects (font (size 1 1)) (hide yes)))(property "Datasheet" "~" (at 109.22 137.16 0) (effects (font (size 1 1)) (hide yes)))(property "Description" "" (at 109.22 137.16 0) (effects (font (size 1 1)) (hide yes)))(pin "1" (uuid "7b4953ee-b642-5aef-8024-4258727320f9"))(instances (project "uaefi" (path "/ac264c30-3e9a-4be2-b97a-9949b68bd497/92c4206f-a69e-4d4d-9308-206d3518e11e" (reference "#PWR02029") (unit 1)))))
 (symbol (lib_id "power:GND") (at 109.22 157.48 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "7342830a-6f03-5aab-99d2-69255d74b66a")(property "Reference" "#PWR02030" (at 109.22 157.48 0) (effects (font (size 1 1)) (hide yes)))(property "Value" "GND" (at 109.22 160.02 0) (effects (font (size 1 1)) ))(property "Footprint" "" (at 109.22 157.48 0) (effects (font (size 1 1)) (hide yes)))(property "Datasheet" "~" (at 109.22 157.48 0) (effects (font (size 1 1)) (hide yes)))(property "Description" "" (at 109.22 157.48 0) (effects (font (size 1 1)) (hide yes)))(pin "1" (uuid "3e790e2a-d621-558f-b319-cbf3b6ee1968"))(instances (project "uaefi" (path "/ac264c30-3e9a-4be2-b97a-9949b68bd497/92c4206f-a69e-4d4d-9308-206d3518e11e" (reference "#PWR02030") (unit 1)))))
 (label "DRV_RAW5" (at 142.24 139.7 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "bb612435-dbd5-5aa4-9b6b-c184b1d89d07"))

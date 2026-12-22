@@ -177,8 +177,8 @@ jobs:
           import csv, os, pathlib, shutil
           board = pathlib.Path(os.environ["BOARD_DIR"])
           curated = pathlib.Path("jlc_ign_test")
-          expected_bom, = curated.glob("*BOM_R1.csv")
-          expected_cpl, = curated.glob("*CPL_R1.csv")
+          expected_bom, = curated.glob("*BOM_R6.csv")
+          expected_cpl, = curated.glob("*CPL_R6.csv")
           actual_bom, = board.glob("*-BOM-JLC.csv")
           actual_cpl, = board.glob("*-CPL.csv")
           def bom_map(p):
@@ -200,6 +200,9 @@ jobs:
           ep, ap = cpl_map(expected_cpl), cpl_map(actual_cpl)
           assert len(exp) == len(ep) == 492 and set(exp) == set(ep)
           assert "C123" not in exp and "C122" not in exp
+          for ref in ("U80", "U81", "U82"):
+              assert exp[ref]["Comment"] == "TC4427AVOA713" and exp[ref]["LCSC Part #"] == "C624944", exp[ref]
+              assert act[ref]["Comment"] == "TC4427AVOA713" and act[ref]["LCSC Part #"] == "C624944", act[ref]
           # All prior R4 designators + all 33 ignition components must be present.
           missing = sorted(set(exp) - set(act))
           assert not missing, ("Missing merged BOM parts", missing)

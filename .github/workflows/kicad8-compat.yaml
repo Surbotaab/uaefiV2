@@ -6,6 +6,9 @@ on:
       - Adaptive862-F7-IGN-test
     paths:
       - '**.kicad_pcb'
+      - '**.kicad_sch'
+      - '**.kicad_sym'
+      - 'sym-lib-table'
       - '.github/workflows/kicad8-compat.yaml'
   workflow_dispatch:
 
@@ -31,4 +34,7 @@ jobs:
               case "$version" in 8.0*) ;; *) exit 1 ;; esac
               kicad-cli pcb export pos --format csv --output /tmp/compat-pos.csv uaefi.kicad_pcb
               test -s /tmp/compat-pos.csv
+              kicad-cli sch export netlist --output /tmp/compat.net uaefi.kicad_sch
+              test -s /tmp/compat.net
+              grep -q TC4427AVOA713 /tmp/compat.net
             '
