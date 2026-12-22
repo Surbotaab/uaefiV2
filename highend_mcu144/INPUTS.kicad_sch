@@ -346,7 +346,7 @@
 	(title_block
 		(title "AdaptiveEFI High-End - inputs / diagnostics")
 		(date "2026-12-22")
-		(rev "A1 - draft")
+		(rev "A2 - draft")
 		(company "AdaptiveEFI")
 	)
 	(text "Crank / cam - two independent differential VR channels"
@@ -1655,5 +1655,116 @@
 			(justify left)
 		)
 		(uuid "48ba5411-900c-4a05-bb4f-fd3856206b2e")
+	)
+	(sheet
+		(at 43.18 208.28)
+		(size 53.34 10.16)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "d6bb4177-0388-46a3-802a-36a975563bef")
+		(property "Sheetname" "Additional inputs / J5"
+			(at 43.18 207.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "EXPANSION.kicad_sch"
+			(at 43.18 219.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "highend_mcu144"
+				(path "/11b4d32f-974a-4cca-8a7a-6d2fb8175939/48d17bbf-9bf6-4cfc-b4e2-3b45fc7184ae"
+					(page "15")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 190.5 208.28)
+		(size 38.1 10.16)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "ccd9a267-5d14-446e-bb17-c97a1ddf66a1")
+		(property "Sheetname" "Low-side 13"
+			(at 190.5 207.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "LS13.kicad_sch"
+			(at 190.5 219.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "highend_mcu144"
+				(path "/11b4d32f-974a-4cca-8a7a-6d2fb8175939/48d17bbf-9bf6-4cfc-b4e2-3b45fc7184ae"
+					(page "16")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 43.18 231.14)
+		(size 58.42 10.16)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "b901f44a-5bac-4240-8504-73038f9dd279")
+		(property "Sheetname" "Internal service / expansion"
+			(at 43.18 230.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "SERVICE.kicad_sch"
+			(at 43.18 241.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "highend_mcu144"
+				(path "/11b4d32f-974a-4cca-8a7a-6d2fb8175939/48d17bbf-9bf6-4cfc-b4e2-3b45fc7184ae"
+					(page "17")
+				)
+			)
+		)
 	)
 )

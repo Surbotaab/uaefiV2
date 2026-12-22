@@ -6,7 +6,7 @@
 	(paper "A4")
 	(title_block
 		(title "IGN channels 7-12")
-		(rev "A1 - draft")
+		(rev "A2 - draft")
 		(company "AdaptiveEFI")
 	)
 	(lib_symbols

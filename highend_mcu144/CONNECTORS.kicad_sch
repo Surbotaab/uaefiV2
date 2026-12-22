@@ -7,7 +7,7 @@
 	(title_block
 		(title "AdaptiveEFI High-End - connector plan (provisional)")
 		(date "2026-12-22")
-		(rev "A1 - draft")
+		(rev "A2 - draft")
 		(company "AdaptiveEFI")
 	)
 	(lib_symbols
@@ -4901,7 +4901,7 @@
 		)
 		(uuid "db16de14-0af9-4d96-86f1-ea62b29f6cb8")
 	)
-	(global_label "GND"
+	(global_label "LS_OUT13"
 		(shape passive)
 		(at 445.77 73.66 180)
 		(effects
@@ -5670,5 +5670,15 @@
 			(justify left)
 		)
 		(uuid "e40bc428-ce08-4aad-96e9-32e45dd42162")
+	)
+	(text "J5: additional sensor and conditioned digital inputs; see expansion sheet."
+		(at 20.0 184.15 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "15a0be98-ee16-4423-ab89-d0d50e740b58")
 	)
 )

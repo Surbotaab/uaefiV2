@@ -7,7 +7,7 @@
 	(title_block
 		(title "LS channels 1-4")
 		(date "2026-12-22")
-		(rev "A1 - draft")
+		(rev "A2 - draft")
 		(company "AdaptiveEFI")
 	)
 	(lib_symbols

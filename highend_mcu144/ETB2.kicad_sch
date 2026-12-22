@@ -7,7 +7,7 @@
 	(title_block
 		(title "Electronic throttle 2 - TLE9201SG")
 		(date "2026-12-22")
-		(rev "A1 - draft")
+		(rev "A2 - draft")
 		(company "AdaptiveEFI")
 	)
 	(lib_symbols

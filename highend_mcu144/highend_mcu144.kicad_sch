@@ -7,7 +7,7 @@
 	(title_block
 		(title "AdaptiveEFI High-End - MCU144")
 		(date "2026-12-22")
-		(rev "A1 - draft")
+		(rev "A2 - draft")
 		(company "AdaptiveEFI")
 	)
 	(lib_symbols
@@ -7106,7 +7106,7 @@
 		)
 		(uuid "20f171ef-eda6-43d3-9830-25e1195a646c")
 	)
-	(global_label "RES_SPI2_MISO"
+	(global_label "DIN4_MCU"
 		(shape passive)
 		(at 219.71 22.86 0)
 		(effects
@@ -7447,7 +7447,7 @@
 		)
 		(uuid "1724181a-a027-4138-816d-376c445d1b5c")
 	)
-	(global_label "RES_SPI2_MOSI"
+	(global_label "DIN5_MCU"
 		(shape passive)
 		(at 219.71 25.4 0)
 		(effects
@@ -7664,7 +7664,7 @@
 		)
 		(uuid "94461164-38c2-4ee4-8da5-088e14330dc7")
 	)
-	(global_label "IO_SPARE"
+	(global_label "LS13"
 		(shape passive)
 		(at 219.71 149.86 0)
 		(effects
@@ -13257,7 +13257,7 @@
 		)
 		(uuid "ed9d7e23-693c-4a0d-85c7-e7b69f2815f0")
 	)
-	(text "12 IGN + 12 INJ + 12 LS + 2 ETB + 2 WBO"
+	(text "12 IGN + 12 INJ + 13 LS + 2 ETB + 2 WBO"
 		(at 17.78 19.0 0)
 		(effects
 			(font
