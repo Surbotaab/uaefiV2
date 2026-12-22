@@ -1,0 +1,1659 @@
+(kicad_sch
+	(version 20231120)
+	(generator "eeschema")
+	(generator_version "8.0")
+	(uuid "4a21bef5-b8ca-4f1d-abbe-346965fdf12b")
+	(paper "A3")
+	(lib_symbols
+		(symbol "hellen-one-vr-max9924-0.1:Module-vr-max9924-0.1"
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "M"
+				(at 1.27 1.27 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Module-vr-max9924-0.1"
+				(at 16.51 -16.51 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "hellen-one-vr-max9924-0.1:vr-max9924"
+				(at 25.4 1.27 0)
+				(effects hide
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects hide
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Module-vr-max9924-0.1_1_0"
+				(rectangle
+					(start 0 0)
+					(end 33.02 -15.24)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(text "Install R775 for use \nwith very hot VR signals, \nto dampen the signal"
+					(at 5.08 -5.08 0)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+						(justify left)
+					)
+				)
+				(pin passive line
+					(at 40.64 -12.7 180)
+					(length 7.62)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "E1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 40.64 -7.62 180)
+					(length 7.62)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "E2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 40.64 -2.54 180)
+					(length 7.62)
+					(name "OUT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "E3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 -10.16 0)
+					(length 7.62)
+					(name "V5_IN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "E4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 -12.7 0)
+					(length 7.62)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "G"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 -5.08 0)
+					(length 7.62)
+					(name "VR-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "W1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 -2.54 0)
+					(length 7.62)
+					(name "VR+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "W2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+		)
+		(symbol "hellen-one-knock-0.2:Module-knock-0.2"
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "M"
+				(id 0)
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Module-knock-0.2"
+				(id 1)
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "hellen-one-knock-0.2:knock"
+				(id 2)
+				(at 0 0 0)
+				(effects hide
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(id 3)
+				(at 0 0 0)
+				(effects hide
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_description" "Hellen-One Knock Pre-amplifier Module"
+				(id 4)
+				(at 0 0 0)
+				(effects hide
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Module-knock-0.2_1_0"
+				(rectangle
+					(start 33.02 0)
+					(end 0 -17.78)
+					(stroke
+						(width 0)
+						(type default)
+						(color 0 0 0 0)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin passive line
+					(at 17.78 7.62 270)
+					(length 7.62)
+					(name "V5A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "E1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.24 -25.4 90)
+					(length 7.62)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "E2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 40.64 -10.16 180)
+					(length 7.62)
+					(name "OUT_KNOCK"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "E3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 -10.16 0)
+					(length 7.62)
+					(name "IN_KNOCK"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "W1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 12.7 7.62 270)
+					(length 7.62)
+					(name "VREF"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "W2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+		)
+	)
+	(title_block
+		(title "AdaptiveEFI High-End - inputs / diagnostics")
+		(date "2026-12-22")
+		(rev "A1 - draft")
+		(company "AdaptiveEFI")
+	)
+	(text "Crank / cam - two independent differential VR channels"
+		(at 20.32 17.78 0)
+		(effects
+			(font
+				(size 1.52 1.52)
+			)
+			(justify left)
+		)
+		(uuid "c54da3cf-7393-49bf-8abb-d47e5c3f95bd")
+	)
+	(no_connect
+		(at 109.22 55.88)
+		(uuid "9a73c006-1c9e-4f83-83e3-b3aff831fcbe")
+	)
+	(no_connect
+		(at 109.22 50.8)
+		(uuid "6ed6beab-fb4e-44bb-a926-eb78f959b08e")
+	)
+	(wire
+		(pts
+			(xy 109.22 45.72)
+			(xy 115.57 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f10391f8-c830-492b-bdd4-a12632de2456")
+	)
+	(global_label "VR_CRANK"
+		(shape passive)
+		(at 115.57 45.72 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "d061ee8a-895e-4101-9fd7-af94369f636f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 115.57 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 60.96 53.34)
+			(xy 54.61 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fd75308c-1266-42be-9678-ec64eb5d30aa")
+	)
+	(global_label "+5VA"
+		(shape passive)
+		(at 54.61 53.34 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "25a880db-6f81-479d-a32e-7199fe83af30")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 54.61 53.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 60.96 55.88)
+			(xy 54.61 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e2eb4082-5266-446a-9f0e-d45a032c3b19")
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 54.61 55.88 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "50b498f0-4e43-4bdd-972f-2707d46e7e42")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 54.61 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 60.96 48.26)
+			(xy 54.61 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "91cf03c1-9390-4b5c-8639-e52ad230f545")
+	)
+	(global_label "CRANK_VR-"
+		(shape passive)
+		(at 54.61 48.26 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "888c08f7-203a-4bcf-9244-152f5765c0ca")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 54.61 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 60.96 45.72)
+			(xy 54.61 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bad37059-e694-4bff-ac64-6ddab9f6225e")
+	)
+	(global_label "CRANK_VR+"
+		(shape passive)
+		(at 54.61 45.72 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "43c17f34-97bd-44ca-b136-d0cdbde9f6dc")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 54.61 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(symbol
+		(lib_id "hellen-one-vr-max9924-0.1:Module-vr-max9924-0.1")
+		(at 68.58 43.18 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "5e8f8be6-d7b2-49ed-9980-7458c44728e8")
+		(property "Reference" "M21"
+			(at 78.74 35.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Module-vr-max9924-0.1"
+			(at 78.74 38.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "hellen-one-vr-max9924-0.1:vr-max9924"
+			(at 68.58 43.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "E1"
+			(uuid "ced788d5-d97f-4132-8271-0cc0580b7f82")
+		)
+		(pin "E2"
+			(uuid "dede595e-9939-4598-9437-802b614bd99f")
+		)
+		(pin "E3"
+			(uuid "ba397e84-2d78-4c43-a882-294e21f452ab")
+		)
+		(pin "E4"
+			(uuid "8c698eda-12e6-4975-8f59-8ebbabd8816e")
+		)
+		(pin "G"
+			(uuid "d227ccc9-7a9b-48d1-9899-cd6560dab8c7")
+		)
+		(pin "W1"
+			(uuid "890b611b-a242-4b93-af11-c4d419a753b6")
+		)
+		(pin "W2"
+			(uuid "52694c06-7c51-4094-800f-3bb9000596e2")
+		)
+		(instances
+			(project "highend_mcu144"
+				(path "/11b4d32f-974a-4cca-8a7a-6d2fb8175939/48d17bbf-9bf6-4cfc-b4e2-3b45fc7184ae"
+					(reference "M21")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(no_connect
+		(at 109.22 88.9)
+		(uuid "ec65ac9c-216a-4520-8aa9-7447b4002674")
+	)
+	(no_connect
+		(at 109.22 83.82)
+		(uuid "30eb780e-c0c8-4485-8c05-df55e58ef089")
+	)
+	(wire
+		(pts
+			(xy 109.22 78.74)
+			(xy 115.57 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9b6f5c87-e6b0-461d-b368-9d574c107bac")
+	)
+	(global_label "VR_CAM"
+		(shape passive)
+		(at 115.57 78.74 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "964121f5-27ec-4d62-a826-ac92c1434709")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 115.57 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 60.96 86.36)
+			(xy 54.61 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8f8ca45b-e24b-4b4f-a32e-77bd9c3e1423")
+	)
+	(global_label "+5VA"
+		(shape passive)
+		(at 54.61 86.36 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "220d4ed6-eac9-415a-aff4-274c08f6156a")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 54.61 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 60.96 88.9)
+			(xy 54.61 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8d3261d2-6a52-458d-aaff-f501019eea84")
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 54.61 88.9 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "d714e322-d8f4-4ec4-bf85-cd35b7ea5dfe")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 54.61 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 60.96 81.28)
+			(xy 54.61 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0dc12f69-d425-4939-b78d-4667e7a2d852")
+	)
+	(global_label "CAM_VR-"
+		(shape passive)
+		(at 54.61 81.28 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "961bb07e-d477-4c51-9221-5a8c400aa779")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 54.61 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 60.96 78.74)
+			(xy 54.61 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2365a8b6-0c81-4006-9980-5394f0461361")
+	)
+	(global_label "CAM_VR+"
+		(shape passive)
+		(at 54.61 78.74 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "96b7ad8a-bcfb-41a8-ac57-5344a2c7d385")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 54.61 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(symbol
+		(lib_id "hellen-one-vr-max9924-0.1:Module-vr-max9924-0.1")
+		(at 68.58 76.2 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "a3bb7046-681d-46de-9584-f266c96519aa")
+		(property "Reference" "M22"
+			(at 78.74 68.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Module-vr-max9924-0.1"
+			(at 78.74 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "hellen-one-vr-max9924-0.1:vr-max9924"
+			(at 68.58 76.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "E1"
+			(uuid "996a449e-2b71-4adf-904c-915d83c951bc")
+		)
+		(pin "E2"
+			(uuid "c4f2bc9e-65a7-42a6-960d-c103d70b1cfb")
+		)
+		(pin "E3"
+			(uuid "f8edf6e3-0188-45eb-9e15-697efbeb07c1")
+		)
+		(pin "E4"
+			(uuid "3694eaa1-0aff-4887-8a86-b71d5dca4561")
+		)
+		(pin "G"
+			(uuid "e7b37a5a-edb3-4994-b4f6-86a17ce19aec")
+		)
+		(pin "W1"
+			(uuid "0b99b39e-7b8c-42a1-bf33-42dde73ac7ec")
+		)
+		(pin "W2"
+			(uuid "6314fad4-32ac-44cf-a556-bdaaff9294a2")
+		)
+		(instances
+			(project "highend_mcu144"
+				(path "/11b4d32f-974a-4cca-8a7a-6d2fb8175939/48d17bbf-9bf6-4cfc-b4e2-3b45fc7184ae"
+					(reference "M22")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(text "VR conditioning follows existing MAX9924 module; logic inputs PE0/PE1."
+		(at 20.32 101.6 0)
+		(effects
+			(font
+				(size 1.0 1.0)
+			)
+			(justify left)
+		)
+		(uuid "b47fa4ef-932a-42aa-bfe5-e0c98a9bdccf")
+	)
+	(text "Knock - two ADC3 paths (PF7/PF6)"
+		(at 190.5 17.78 0)
+		(effects
+			(font
+				(size 1.52 1.52)
+			)
+			(justify left)
+		)
+		(uuid "cade81c6-9ae1-4442-9b59-289e6412f465")
+	)
+	(wire
+		(pts
+			(xy 266.7 35.56)
+			(xy 266.7 29.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a812ed82-eae1-4858-8dc1-746ca9b548cb")
+	)
+	(global_label "+5VA"
+		(shape passive)
+		(at 266.7 29.21 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "3d7ee9b7-4bcd-4c2b-b84f-42af3ed868d0")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 266.7 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 264.16 68.58)
+			(xy 264.16 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f5e33617-4a93-4d67-a4e5-17e77964cb71")
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 264.16 74.93 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "04200efc-297b-459c-8bf3-33f045109855")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 264.16 74.93 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 289.56 53.34)
+			(xy 295.91 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f3acdc22-c5c6-4c3f-815e-d7f9f4ce5bfd")
+	)
+	(global_label "IN_KNOCK1"
+		(shape passive)
+		(at 295.91 53.34 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "8103ff54-e9b3-47f8-9e20-9d10bd77696c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 295.91 53.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 241.3 53.34)
+			(xy 234.95 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e59f1bf9-033d-448e-b1ac-5e42878b0cf3")
+	)
+	(global_label "KNOCK1_RAW"
+		(shape passive)
+		(at 234.95 53.34 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "1b8a0154-c151-4f65-a27d-28aa97d053ac")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 234.95 53.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 261.62 35.56)
+			(xy 261.62 29.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "154548c9-416a-4321-b9a2-7622b5af12e9")
+	)
+	(global_label "VREF1"
+		(shape passive)
+		(at 261.62 29.21 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "988aea53-0135-4f5a-956b-17613dc14ca9")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 261.62 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(symbol
+		(lib_id "hellen-one-knock-0.2:Module-knock-0.2")
+		(at 248.92 43.18 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "6fd15d3f-396e-48a4-b56c-2a09a5413505")
+		(property "Reference" "M23"
+			(at 287.02 30.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Module-knock-0.2"
+			(at 287.02 33.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "hellen-one-knock-0.2:knock"
+			(at 248.92 43.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "E1"
+			(uuid "60cbc56a-63e1-4eda-80f7-4a259c1af4b9")
+		)
+		(pin "E2"
+			(uuid "ad8cfa5d-2826-44c0-8766-a3f0e9d89864")
+		)
+		(pin "E3"
+			(uuid "230f1b8b-d066-48c6-b3c7-50ba466864bb")
+		)
+		(pin "W1"
+			(uuid "9006c109-4019-4b9d-ae30-628c2e5934cd")
+		)
+		(pin "W2"
+			(uuid "44bc198e-bce3-4fa2-bb37-893fe5a1c586")
+		)
+		(instances
+			(project "highend_mcu144"
+				(path "/11b4d32f-974a-4cca-8a7a-6d2fb8175939/48d17bbf-9bf6-4cfc-b4e2-3b45fc7184ae"
+					(reference "M23")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 266.7 91.44)
+			(xy 266.7 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0f649c7d-f06e-4851-818b-1d683fffa214")
+	)
+	(global_label "+5VA"
+		(shape passive)
+		(at 266.7 85.09 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "0b93d097-0fb7-47c1-b898-cd462ddab1f6")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 266.7 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 264.16 124.46)
+			(xy 264.16 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "86c56288-e198-412c-aac4-2cf2edd20287")
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 264.16 130.81 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "6bdd8ff0-aba5-40d7-9a2d-154a447a6bd2")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 264.16 130.81 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 289.56 109.22)
+			(xy 295.91 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "098489e1-07f4-42d8-83de-2a2ccc45b5ad")
+	)
+	(global_label "IN_KNOCK2"
+		(shape passive)
+		(at 295.91 109.22 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "c3cc6b2c-28ae-4d74-8c22-2fe8d058bbe6")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 295.91 109.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 241.3 109.22)
+			(xy 234.95 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cd51258d-4073-4acf-ad3e-4ece4b9d3714")
+	)
+	(global_label "KNOCK2_RAW"
+		(shape passive)
+		(at 234.95 109.22 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "6268423c-459b-412b-ae0c-1ac0f5c2d097")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 234.95 109.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 261.62 91.44)
+			(xy 261.62 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "298e79c7-838f-4e9b-b8c8-0465b6018285")
+	)
+	(global_label "VREF2"
+		(shape passive)
+		(at 261.62 85.09 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "59082012-b7e9-42bb-850c-d5b6c4b7aa55")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 261.62 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(symbol
+		(lib_id "hellen-one-knock-0.2:Module-knock-0.2")
+		(at 248.92 99.06 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "bd1b4603-e979-4c80-a53a-d382b34a92a8")
+		(property "Reference" "M24"
+			(at 287.02 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Module-knock-0.2"
+			(at 287.02 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "hellen-one-knock-0.2:knock"
+			(at 248.92 99.06 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "E1"
+			(uuid "925a48ab-2935-4f2e-8ac7-e29b4aac4f85")
+		)
+		(pin "E2"
+			(uuid "70c12716-e4f5-4e69-8e72-f2d53315dfad")
+		)
+		(pin "E3"
+			(uuid "27590462-ec8c-44ec-8fa5-7c869a9dbb9f")
+		)
+		(pin "W1"
+			(uuid "9442872c-82b9-4d39-b8db-53a808ce15f2")
+		)
+		(pin "W2"
+			(uuid "ee299853-a57f-4661-b52b-49eb39d6b47e")
+		)
+		(instances
+			(project "highend_mcu144"
+				(path "/11b4d32f-974a-4cca-8a7a-6d2fb8175939/48d17bbf-9bf6-4cfc-b4e2-3b45fc7184ae"
+					(reference "M24")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(text "Bank 2 ADC3 channel & firmware sampling must be confirmed."
+		(at 190.5 129.54 0)
+		(effects
+			(font
+				(size 1.0 1.0)
+			)
+			(justify left)
+		)
+		(uuid "313e2eb0-3484-4514-b26a-9dc2200b1a50")
+	)
+	(wire
+		(pts
+			(xy 73.66 139.7)
+			(xy 81.28 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "702e1c68-01b3-4a36-8dd2-183623dbdf91")
+	)
+	(global_label "MAP_INTERNAL"
+		(shape passive)
+		(at 81.28 139.7 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "9e6fa7cb-c157-420c-acbc-ba43dab5cf1f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 81.28 139.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(sheet
+		(at 48.26 137.16)
+		(size 25.4 7.62)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "2fdf46cd-4351-41e3-a530-017ebe009861")
+		(property "Sheetname" "MAP 4 bar onboard"
+			(at 48.26 136.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "MAP_4bar.kicad_sch"
+			(at 48.26 145.38 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "OUT" output
+			(at 73.66 139.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "e9e22427-f250-4755-9287-21a2b8b98b28")
+		)
+		(instances
+			(project "highend_mcu144"
+				(path "/11b4d32f-974a-4cca-8a7a-6d2fb8175939/48d17bbf-9bf6-4cfc-b4e2-3b45fc7184ae"
+					(page "13")
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 190.5 142.24)
+			(xy 182.88 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "071f1585-3eaf-4e3a-899b-816f46eb5bb0")
+	)
+	(global_label "SPI3_MISO"
+		(shape passive)
+		(at 182.88 142.24 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "74064d1d-d931-4bca-8499-72f268d38cf5")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 182.88 142.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 190.5 144.78)
+			(xy 182.88 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dd19decc-ab53-4a99-9c93-0062fe838d77")
+	)
+	(global_label "SPI3_CS"
+		(shape passive)
+		(at 182.88 144.78 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "b59eec52-30cf-4b96-af8c-c9372abf7b4a")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 182.88 144.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 190.5 147.32)
+			(xy 182.88 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "32c1bf83-6973-4aae-949b-6c3eb6586bde")
+	)
+	(global_label "SPI3_SCK"
+		(shape passive)
+		(at 182.88 147.32 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "3c01e540-410d-422d-8591-e2324c01a241")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 182.88 147.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 228.6 142.24)
+			(xy 236.22 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d12b58ca-6542-497e-9b0e-91c43b2cf915")
+	)
+	(global_label "+3.3VA"
+		(shape passive)
+		(at 236.22 142.24 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "6a8580a2-2334-490c-9e45-8c00316e4151")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 236.22 142.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 228.6 144.78)
+			(xy 236.22 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e2bd4e45-eea1-4c15-bbaf-69d512fe739f")
+	)
+	(global_label "EGT1-"
+		(shape passive)
+		(at 236.22 144.78 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "5772cad1-2aac-482a-aa97-6ceba8672718")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 236.22 144.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 228.6 147.32)
+			(xy 236.22 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a68acb18-52df-4e28-bbd4-63291290d129")
+	)
+	(global_label "EGT1+"
+		(shape passive)
+		(at 236.22 147.32 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "a2a80920-96ac-4fef-bbad-3548c73dcab0")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 236.22 147.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(sheet
+		(at 190.5 139.7)
+		(size 38.1 12.7)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "462d3b13-fc94-473c-aeed-88f08ab37a18")
+		(property "Sheetname" "EGT - thermocouple"
+			(at 190.5 139.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "EGT1.kicad_sch"
+			(at 190.5 153.0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "SPI_SO" output
+			(at 190.5 142.24 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "5b16c273-ce49-4d8b-8123-48bf1bb1d83c")
+		)
+		(pin "SPI_CS" input
+			(at 190.5 144.78 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "7883a168-4999-429d-acef-4740af15cfff")
+		)
+		(pin "SPI_SCK" input
+			(at 190.5 147.32 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "5be24e90-dab9-4c55-bfeb-e21ba86974a9")
+		)
+		(pin "Vcc" input
+			(at 228.6 142.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "ee2e5d06-da7a-4bf1-8c9b-205427c513dc")
+		)
+		(pin "T-" input
+			(at 228.6 144.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "1ceabb74-bd86-4b2c-bc72-4bb82cf4869f")
+		)
+		(pin "T+" input
+			(at 228.6 147.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "770356e6-d1aa-488f-8763-93eeccba8dbf")
+		)
+		(instances
+			(project "highend_mcu144"
+				(path "/11b4d32f-974a-4cca-8a7a-6d2fb8175939/48d17bbf-9bf6-4cfc-b4e2-3b45fc7184ae"
+					(page "14")
+				)
+			)
+		)
+	)
+	(text "ADC & digital inputs are routed to the MCU megamodule pins; confirm conditioning and firmware."
+		(at 20.0 180.0 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "404eb115-9641-43a8-a156-534ecfdb16bc")
+	)
+	(text "Additional analog/reserve inputs not considered independently usable without ADC mux review."
+		(at 20.0 185.0 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f4d7d42d-4478-4e9d-aa5d-0c36bf890cfa")
+	)
+	(text "EGT: cold-junction compensation and connector location require thermal review."
+		(at 20.0 190.0 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "48ba5411-900c-4a05-bb4f-fd3856206b2e")
+	)
+)

@@ -56,4 +56,18 @@
 		(options "")
 		(descr "Local project symbols")
 	)
+	(lib
+		(name "hellen-one-vr-max9924-0.1")
+		(type "KiCad")
+		(uri "${KIPRJMOD}/modules/vr-max9924/0.1/vr-max9924.kicad_sym")
+		(options "")
+		(descr "Hellen-One module")
+	)
+	(lib
+		(name "hellen-one-knock-0.2")
+		(type "KiCad")
+		(uri "${KIPRJMOD}/modules/knock/0.2/knock.kicad_sym")
+		(options "")
+		(descr "Hellen-One module")
+	)
 )

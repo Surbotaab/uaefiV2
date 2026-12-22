@@ -6,7 +6,7 @@
 	(paper "A4")
 	(title_block
 		(title "INJ channels 1-6")
-		(rev "A0 - draft")
+		(rev "A1 - draft")
 		(company "AdaptiveEFI")
 	)
 	(lib_symbols

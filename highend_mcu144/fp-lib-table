@@ -42,4 +42,18 @@
 		(options "")
 		(descr "Existing uaEFI footprint")
 	)
+	(lib
+		(name "hellen-one-vr-max9924-0.1")
+		(type "KiCad")
+		(uri "${KIPRJMOD}/modules/vr-max9924/0.1")
+		(options "")
+		(descr "Hellen-One module")
+	)
+	(lib
+		(name "hellen-one-knock-0.2")
+		(type "KiCad")
+		(uri "${KIPRJMOD}/modules/knock/0.2")
+		(options "")
+		(descr "Hellen-One module")
+	)
 )
