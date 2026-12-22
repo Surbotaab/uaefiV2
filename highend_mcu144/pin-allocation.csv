@@ -57,12 +57,42 @@ HALL4,E2,PB14,J5,10 (Schmitt)
 HALL5,E3,PB15,J5,11 (Schmitt)
 HALL6,N18,PD6,J5,12 (optional UART2 RX DNP link)
 HALL7,N17,PD5,J5,13 (optional UART2 TX DNP link)
-IN_AUX4,S10,,J5,1
-IN_O2S,S16,,J5,2
-IN_O2S2,S15,,J5,3
+IN_AUX4,S10,PC5 / PB2 (R131 option),J5,1
+IN_O2S,S16,PA0 (R143/R145 option),J5,2
+IN_O2S2,S15,PA1,J5,3
 IN_RES1,S17,PF9,J5,4
 IN_RES2,S14,PF10,J5,5
 IN_RES3,S18,PF8,J5,6
 IN_SENS1,S9,PF3,J5,7
 IN_SENS2,S8,PF4,J5,8
 IN_SENS3,S7,PF5,J5,9
+RES_USBID,N1,PA10,J6.17 reserved USBID,See full inventory
+USB-,N2,PA11,J7.A7 / J7.B7,See full inventory
+USB+,N3,PA12,J7.A6 / J7.B6,See full inventory
+VBUS,N4,,J7 via R877,See full inventory
+RES_BOOT0,N5,,J6.15,See full inventory
+SWO,N6,PB3 (shared SPI1 SCK),J6 legacy service,See full inventory
+SWDIO,N7,PA13,J6.11,See full inventory
+SWCLK,N8,PA14,J6.12,See full inventory
+nRESET,N9,,J6.14,See full inventory
+SPI3_CS,N10,PA15,U721 / J11 / J6,See full inventory
+SPI3_SCK,N11,PC10,U721 / J11 / J6,See full inventory
+SPI3_MISO,N12,PC11,U721 / J11 / J6,See full inventory
+SPI3_MOSI,N13,PC12,J11 / J6,See full inventory
+I2C_SCL,N14,PB10,J12 / J6,See full inventory
+I2C_SDA,N15,PB11,J12 / J6,See full inventory
+IN_AUX3,S11,PA7 / PE11,J3.26,See full inventory
+IN_AUX2,S12,PC4 / PE9,J3.25,See full inventory
+IN_AUX1,S13,PB0,J3.8,See full inventory
+IN_MAP3,S19,PA2,J3.9,See full inventory
+MAP_INTERNAL,S20,PC1,Internal,See full inventory
+IN_MAP1,S21,PC0,J3.7,See full inventory
+IN_IAT,S26,PC3 (MUX),J3.5,See full inventory
+IN_AT1,S27,PC3 (MUX),J3.23,See full inventory
+IN_CLT,S28,PC2 (MUX),J3.6,See full inventory
+IN_AT2,S29,PC2 (MUX),J3.24,See full inventory
+IN_TPS1,S30,PA4 (MUX),J3.1,See full inventory
+IN_PPS1,S31,PA3 (MUX),J3.3,See full inventory
+IN_TPS2,S32,PA4 (MUX),J3.2,See full inventory
+IN_PPS2,S33,PA3 (MUX),J3.4,See full inventory
+RES_BOOT1,W3a,PB2 (R131 option),J6.16,See full inventory

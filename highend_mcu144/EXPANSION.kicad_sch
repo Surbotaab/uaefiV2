@@ -1348,7 +1348,7 @@
 	(title_block
 		(title "Additional inputs - full MCU144 sensor access")
 		(date "2026-12-22")
-		(rev "A2 - draft")
+		(rev "A3 - draft")
 		(company "AdaptiveEFI")
 	)
 	(wire
@@ -2245,7 +2245,7 @@
 		)
 		(uuid "361f6a2a-74f0-4fc1-a437-44980d7b47d2")
 	)
-	(text "general-purpose ADC3 firmware acquisition must be added/verified."
+	(text "ADC3 reserved in current firmware; these 6 are NOT supported analog channels."
 		(at 15.24 135.89 0)
 		(effects
 			(font
@@ -2255,7 +2255,7 @@
 		)
 		(uuid "044119bc-2d10-4515-923d-d5e17616c715")
 	)
-	(text "O2S and other analog front-end scaling/range to be verified from module."
+	(text "O2S1 conditional: verify R143/R145 CAN wakeup population on module."
 		(at 15.24 139.7 0)
 		(effects
 			(font
@@ -6077,7 +6077,7 @@
 			)
 		)
 	)
-	(text "Default: HALL4/5 are MCU digital inputs. HALL6/7 are optional UART2 alternatives."
+	(text "HALL4/5 default slow digital levels only: EXTI14/15 conflicts with HALL3/FLEX."
 		(at 15.24 243.84 0)
 		(effects
 			(font
@@ -6087,7 +6087,7 @@
 		)
 		(uuid "72c04b1a-9388-462a-8625-9d6e0c9d0891")
 	)
-	(text "10k pullups suit open-drain sensors; review push-pull usage, thresholds, loading, surge and ESD."
+	(text "HALL6/7 optional UART2 alternatives; check EXTI6 conflict with HALL_CAM."
 		(at 15.24 248.92 0)
 		(effects
 			(font
@@ -6097,7 +6097,7 @@
 		)
 		(uuid "60ad6a76-6fcf-4e4c-b97e-79c4a31e5a3f")
 	)
-	(text "Verify 4.3V clamp and resistor pulse rating across temperature/vehicle transients."
+	(text "Verify input threshold, surge, pull-up, resistor and clamp ratings before release."
 		(at 15.24 254.0 0)
 		(effects
 			(font

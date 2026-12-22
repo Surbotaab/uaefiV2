@@ -7,7 +7,7 @@
 	(title_block
 		(title "AdaptiveEFI High-End - MCU144")
 		(date "2026-12-22")
-		(rev "A2 - draft")
+		(rev "A3 - draft")
 		(company "AdaptiveEFI")
 	)
 	(lib_symbols
@@ -6765,7 +6765,7 @@
 		)
 		(uuid "2bec0c3a-a671-4a21-bd46-2c8767a40f55")
 	)
-	(global_label "CAN2_TX"
+	(global_label "SPI2_SCK_CAN2_TX"
 		(shape passive)
 		(at 219.71 20.32 0)
 		(effects
@@ -7106,7 +7106,7 @@
 		)
 		(uuid "20f171ef-eda6-43d3-9830-25e1195a646c")
 	)
-	(global_label "DIN4_MCU"
+	(global_label "SPI2_MISO_DIN4"
 		(shape passive)
 		(at 219.71 22.86 0)
 		(effects
@@ -7447,7 +7447,7 @@
 		)
 		(uuid "1724181a-a027-4138-816d-376c445d1b5c")
 	)
-	(global_label "DIN5_MCU"
+	(global_label "SPI2_MOSI_DIN5"
 		(shape passive)
 		(at 219.71 25.4 0)
 		(effects
@@ -7757,7 +7757,7 @@
 		)
 		(uuid "f6ccd5c4-5022-4fc7-9905-69854a8f1382")
 	)
-	(global_label "CAN2_RX"
+	(global_label "SPI2_CS_CAN2_RX"
 		(shape passive)
 		(at 219.71 27.94 0)
 		(effects
@@ -8687,7 +8687,7 @@
 		)
 		(uuid "5390cc53-234d-415f-8e90-64af49a432a4")
 	)
-	(global_label "+5V"
+	(global_label "+5V_MCU"
 		(shape passive)
 		(at 144.78 259.08 180)
 		(effects
@@ -11214,37 +11214,6 @@
 	)
 	(wire
 		(pts
-			(xy 342.9 66.04)
-			(xy 349.25 66.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7a532784-4e81-4a8e-a19a-cf5ae10d099c")
-	)
-	(global_label "WBO1_SEL2"
-		(shape passive)
-		(at 349.25 66.04 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "98bfd241-0abc-4ca3-b844-abf373c60c7e")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 349.25 66.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-	)
-	(wire
-		(pts
 			(xy 342.9 60.96)
 			(xy 349.25 60.96)
 		)
@@ -11266,99 +11235,6 @@
 		(uuid "aa136bfc-984f-4368-9240-5052cc76e23b")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 349.25 60.96 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 342.9 68.58)
-			(xy 349.25 68.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8039f4df-0aa6-4775-a323-0e437dfdacb6")
-	)
-	(global_label "WBO1_SEL2"
-		(shape passive)
-		(at 349.25 68.58 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "660cf414-c56e-4ece-bd8c-362dc145baf7")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 349.25 68.58 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 342.9 55.88)
-			(xy 349.25 55.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ae3e9ad1-65a3-47d4-9683-bd3309a77552")
-	)
-	(global_label "WBO1_PULL_UP1"
-		(shape passive)
-		(at 349.25 55.88 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "57ccdbc4-15a3-4346-bf20-ddaf6e344bc4")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 349.25 55.88 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 342.9 63.5)
-			(xy 349.25 63.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d6f3e4d7-325b-43a2-9388-6a312ff02cd4")
-	)
-	(global_label "WBO1_PULL_UP2"
-		(shape passive)
-		(at 349.25 63.5 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "e7ccca3f-ce35-4a61-9533-d273b2e6ee2a")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 349.25 63.5 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11720,7 +11596,7 @@
 			)
 		)
 	)
-	(text "WBO 1: SEL1=0, SEL2=0 (verify firmware IDs)"
+	(text "WBO 1: SEL1=LOW, SEL2=FLOAT; CAN index 0"
 		(at 290.83 73.66 0)
 		(effects
 			(font
@@ -11949,37 +11825,6 @@
 	)
 	(wire
 		(pts
-			(xy 342.9 129.54)
-			(xy 349.25 129.54)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6f0267cc-5527-4bb1-acc7-ab6127218f3d")
-	)
-	(global_label "WBO2_SEL1"
-		(shape passive)
-		(at 349.25 129.54 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "1bdb2bcb-e7e9-4b92-bf11-cb970c4e127d")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 349.25 129.54 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-	)
-	(wire
-		(pts
 			(xy 342.9 137.16)
 			(xy 349.25 137.16)
 		)
@@ -12011,99 +11856,6 @@
 	)
 	(wire
 		(pts
-			(xy 342.9 132.08)
-			(xy 349.25 132.08)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d012f083-98b2-4a89-830d-c8e37ead2310")
-	)
-	(global_label "WBO2_PULL_DOWN1"
-		(shape passive)
-		(at 349.25 132.08 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "a3205594-68d0-40b4-b717-e4a866186a92")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 349.25 132.08 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 342.9 139.7)
-			(xy 349.25 139.7)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ea7d52cd-78bd-4f32-b32c-39c019546050")
-	)
-	(global_label "WBO2_SEL2"
-		(shape passive)
-		(at 349.25 139.7 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "ea49dc4f-4401-4079-ae6e-6e5d3a4434a7")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 349.25 139.7 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 342.9 127.0)
-			(xy 349.25 127.0)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e82a922d-e85f-4549-8b6b-f4d5b7050eeb")
-	)
-	(global_label "WBO2_SEL1"
-		(shape passive)
-		(at 349.25 127.0 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "42ce3094-9774-44c0-b415-cb42da078a8a")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 349.25 127.0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-	)
-	(wire
-		(pts
 			(xy 342.9 134.62)
 			(xy 349.25 134.62)
 		)
@@ -12113,7 +11865,7 @@
 		)
 		(uuid "bda2acdd-d996-4ecf-9684-c9ad39385509")
 	)
-	(global_label "WBO2_PULL_UP2"
+	(global_label "WBO2_SEL2"
 		(shape passive)
 		(at 349.25 134.62 0)
 		(effects
@@ -12486,7 +12238,7 @@
 			)
 		)
 	)
-	(text "WBO 2: SEL1=1, SEL2=0 (verify firmware IDs)"
+	(text "WBO 2: SEL1=FLOAT, SEL2=HIGH; CAN index 1"
 		(at 290.83 144.78 0)
 		(effects
 			(font
@@ -15066,5 +14818,37 @@
 			(justify left)
 		)
 		(uuid "6123f22d-a8e0-4f1d-8b31-4164a952da1d")
+	)
+	(no_connect
+		(at 342.9 66.04)
+		(uuid "7b5230a4-bc39-43bf-b4cf-9762ca31c830")
+	)
+	(no_connect
+		(at 342.9 68.58)
+		(uuid "045ab5eb-8dd5-4439-86e3-177f2c675a48")
+	)
+	(no_connect
+		(at 342.9 55.88)
+		(uuid "77f99b66-b2f9-45b9-895b-d0ed8fcabcb6")
+	)
+	(no_connect
+		(at 342.9 63.5)
+		(uuid "ea867a84-2855-49bd-aebd-3cb7686db219")
+	)
+	(no_connect
+		(at 342.9 129.54)
+		(uuid "90591b41-abd0-40df-b6d1-498e72dd0db4")
+	)
+	(no_connect
+		(at 342.9 132.08)
+		(uuid "16cc1e2d-0ac7-4c00-bb58-3addde456711")
+	)
+	(no_connect
+		(at 342.9 139.7)
+		(uuid "1dcfa468-de52-4c81-8324-3f6229965454")
+	)
+	(no_connect
+		(at 342.9 127.0)
+		(uuid "4dcef7d4-332e-431d-a140-cd6eaa03c9af")
 	)
 )

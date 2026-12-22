@@ -346,7 +346,7 @@
 	(title_block
 		(title "AdaptiveEFI High-End - inputs / diagnostics")
 		(date "2026-12-22")
-		(rev "A2 - draft")
+		(rev "A3 - draft")
 		(company "AdaptiveEFI")
 	)
 	(text "Crank / cam - two independent differential VR channels"
@@ -811,7 +811,7 @@
 			)
 		)
 	)
-	(text "VR conditioning follows existing MAX9924 module; logic inputs PE0/PE1."
+	(text "VR PE0/PE1; Hall crank PB1 conflicts with VR cam on EXTI1."
 		(at 20.32 101.6 0)
 		(effects
 			(font
@@ -1636,7 +1636,7 @@
 		)
 		(uuid "404eb115-9641-43a8-a156-534ecfdb16bc")
 	)
-	(text "Additional analog/reserve inputs not considered independently usable without ADC mux review."
+	(text "16 external non-ADC3 candidates (4 mux pairs); 6 ADC3 reserve only."
 		(at 20.0 185.0 0)
 		(effects
 			(font
@@ -1766,5 +1766,89 @@
 				)
 			)
 		)
+	)
+	(sheet
+		(at 190.5 231.14)
+		(size 54.61 10.16)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "fc6981a6-4138-47e1-827b-765e5dcce5e2")
+		(property "Sheetname" "USB / MCU power ORing"
+			(at 190.5 230.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "USB_POWER.kicad_sch"
+			(at 190.5 241.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "highend_mcu144"
+				(path "/11b4d32f-974a-4cca-8a7a-6d2fb8175939/48d17bbf-9bf6-4cfc-b4e2-3b45fc7184ae"
+					(page "18")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 43.18 253.0)
+		(size 59.69 10.16)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "cbee6225-cd39-4abf-b367-f3ca10c798c5")
+		(property "Sheetname" "SPI / I2C / UART / SWD"
+			(at 43.18 252.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "INTERFACES.kicad_sch"
+			(at 43.18 263.76 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "highend_mcu144"
+				(path "/11b4d32f-974a-4cca-8a7a-6d2fb8175939/48d17bbf-9bf6-4cfc-b4e2-3b45fc7184ae"
+					(page "19")
+				)
+			)
+		)
+	)
+	(text "Firmware pin conflicts and module power limits: see firmware-compatibility.md."
+		(at 20.0 195.0 0)
+		(effects
+			(font
+				(size 1.0 1.0)
+			)
+			(justify left)
+		)
+		(uuid "3671b935-ba1f-4e02-a63c-6b99f7f23b51")
 	)
 )

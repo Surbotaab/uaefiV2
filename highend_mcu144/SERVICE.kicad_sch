@@ -1384,7 +1384,7 @@
 	(title_block
 		(title "Internal service / raw 3.3V interfaces - NOT harness")
 		(date "2026-12-22")
-		(rev "A2 - draft")
+		(rev "A3 - draft")
 		(company "AdaptiveEFI")
 	)
 	(wire
@@ -2119,7 +2119,7 @@
 		)
 		(uuid "5306cbfa-b7ea-4ca4-891f-e2725e1576ed")
 	)
-	(text "Shared I2C with onboard barometer; SPI3 with EGT. No extra chip select allocated."
+	(text "Dedicated buses: see INTERFACES. J6 duplicates these raw nets."
 		(at 15.24 101.6 0)
 		(effects
 			(font
@@ -2437,7 +2437,7 @@
 				)
 			)
 		)
-		(property "Value" "0R"
+		(property "Value" "10k"
 			(at 172.72 160.02 0)
 			(effects
 				(font
@@ -2469,7 +2469,7 @@
 			)
 		)
 	)
-	(text "PG link DNP until module PG voltage/type and firmware confirmed."
+	(text "PG: R873/R884 divider DNP; never fit with R876 SPI3 CS."
 		(at 15.24 155.0 0)
 		(effects
 			(font
@@ -2479,7 +2479,7 @@
 		)
 		(uuid "31d3e3e8-5fa5-47a7-98d1-3e58a2bf87ed")
 	)
-	(text "GPIO alternate routing: do not drive UART pins while an alternate input is populated."
+	(text "UART2/HALL6/7 mutually exclusive; do not drive both."
 		(at 15.24 145.0 0)
 		(effects
 			(font
@@ -2488,635 +2488,6 @@
 			(justify left)
 		)
 		(uuid "a59d449c-9130-4ae5-9a74-5498f1480d84")
-	)
-	(wire
-		(pts
-			(xy 265.43 86.36)
-			(xy 265.43 92.71)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8b671cd5-1db3-4b57-8db3-1afc4bfffa5d")
-	)
-	(global_label "GND"
-		(shape passive)
-		(at 265.43 92.71 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "d888fa07-c463-4356-bd26-b4714dca3983")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 265.43 92.71 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 280.67 48.26)
-			(xy 287.02 48.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bc3c4cbe-c2c6-4f46-9c9f-e9a484505505")
-	)
-	(global_label "VBUS"
-		(shape passive)
-		(at 287.02 48.26 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "6b0c7086-7a17-45e4-82bc-5970595d3bd5")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 287.02 48.26 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 280.67 53.34)
-			(xy 287.02 53.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2d8eef4d-9b3f-4566-bc40-df1497c2a466")
-	)
-	(global_label "USB_CC1"
-		(shape passive)
-		(at 287.02 53.34 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "90ba19d9-8abe-4b4e-9ec6-e5207c8d60ba")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 287.02 53.34 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 280.67 66.04)
-			(xy 287.02 66.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f5e1fb48-d4b3-4242-932b-0e5f25b71a2c")
-	)
-	(global_label "USB+"
-		(shape passive)
-		(at 287.02 66.04 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "015c30d3-0c9d-4ad4-b04d-b28a4559c204")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 287.02 66.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 280.67 60.96)
-			(xy 287.02 60.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4f5b8ae6-58d4-452a-934b-2e46c03918a7")
-	)
-	(global_label "USB-"
-		(shape passive)
-		(at 287.02 60.96 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "4b2b9b4b-5eb9-4e7d-9131-472935d24647")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 287.02 60.96 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-	)
-	(no_connect
-		(at 280.67 76.2)
-		(uuid "205be681-8b45-49c4-ac0d-3e66faf6670c")
-	)
-	(wire
-		(pts
-			(xy 280.67 55.88)
-			(xy 287.02 55.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8131535c-734f-440a-935d-9372e768c32b")
-	)
-	(global_label "USB_CC2"
-		(shape passive)
-		(at 287.02 55.88 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "af75c7f8-0854-4902-ae1a-20fbd62e4bff")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 287.02 55.88 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 280.67 68.58)
-			(xy 287.02 68.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4aa59332-3a9e-43c3-9962-07a6fde166c6")
-	)
-	(global_label "USB+"
-		(shape passive)
-		(at 287.02 68.58 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "976c81df-ab18-4f3c-b754-51b9603d4bb2")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 287.02 68.58 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 280.67 63.5)
-			(xy 287.02 63.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "60d3fd09-13da-4ca3-838c-2a1f1cb0533f")
-	)
-	(global_label "USB-"
-		(shape passive)
-		(at 287.02 63.5 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "3dab893c-ccfb-4002-9f3c-5e209439bf06")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 287.02 63.5 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-	)
-	(no_connect
-		(at 280.67 78.74)
-		(uuid "6cf6a9e2-1130-4933-923a-5af1229ebac3")
-	)
-	(wire
-		(pts
-			(xy 257.81 86.36)
-			(xy 257.81 92.71)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "31f38cfb-7d00-4834-9b67-bb055d2e5ce7")
-	)
-	(global_label "GND"
-		(shape passive)
-		(at 257.81 92.71 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "67f62671-2add-4b59-97db-b4beb838eb97")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 257.81 92.71 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-	)
-	(symbol
-		(lib_id "HighEnd_Connector:USB_C")
-		(at 265.43 63.5 0)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "3cf33a7f-800a-4100-b514-d5b1f27d94f1")
-		(property "Reference" "J7"
-			(at 265.43 35.56 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "USB_C"
-			(at 265.43 38.1 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "HighEnd_Connector:USB_C"
-			(at 265.43 63.5 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC" "C319148"
-			(at 265.43 63.5 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "A1"
-			(uuid "2a057b4e-c318-40ca-be42-93c5b1183cde")
-		)
-		(pin "A12"
-			(uuid "d1d0d763-36dc-43f3-924b-9adff0231a8f")
-		)
-		(pin "A4"
-			(uuid "53c45aae-7494-4dc8-93b1-6a347ad54774")
-		)
-		(pin "A5"
-			(uuid "e5a0c556-a544-4ab1-9758-fded011c72b5")
-		)
-		(pin "A6"
-			(uuid "a578a5fa-5977-44b2-9f6d-cd4a73dd4ba8")
-		)
-		(pin "A7"
-			(uuid "d012be28-559e-4e60-9587-e7fff6163349")
-		)
-		(pin "A8"
-			(uuid "ffd954af-bc23-4dd1-879e-ed1448cbbdc3")
-		)
-		(pin "A9"
-			(uuid "b738b013-bf9b-4733-beec-d3f45742ab42")
-		)
-		(pin "B1"
-			(uuid "fac02155-765a-4cfa-9591-ebbefe4b4b15")
-		)
-		(pin "B12"
-			(uuid "4c0bc09a-3d30-4b60-975e-a40abe81788c")
-		)
-		(pin "B4"
-			(uuid "6ae43ae2-037b-4eeb-82b6-d6763f01c0bc")
-		)
-		(pin "B5"
-			(uuid "90ee7eb8-d8d0-40a2-ace9-2b67a2eaf6ca")
-		)
-		(pin "B6"
-			(uuid "6cba4e2b-4a9b-4eab-9bae-76108969c6c5")
-		)
-		(pin "B7"
-			(uuid "6408589f-527b-444e-ad9f-778fca775911")
-		)
-		(pin "B8"
-			(uuid "7ea5e78d-f136-4883-af32-40c84df4ba0a")
-		)
-		(pin "B9"
-			(uuid "fe879068-e6d0-4101-9c06-9cf2c916c18a")
-		)
-		(pin "S1"
-			(uuid "c9fd9c76-fbb5-49ab-a155-910e7a6ce3de")
-		)
-		(instances
-			(project "highend_mcu144"
-				(path "/11b4d32f-974a-4cca-8a7a-6d2fb8175939/48d17bbf-9bf6-4cfc-b4e2-3b45fc7184ae/b901f44a-5bac-4240-8504-73038f9dd279"
-					(reference "J7")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 342.9 76.2)
-			(xy 336.55 76.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "23cd6343-24a2-49ab-bf12-be6faff43d9c")
-	)
-	(global_label "USB_CC1"
-		(shape passive)
-		(at 336.55 76.2 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "64605f40-aa40-4a64-a01d-1d61cfb0c15a")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 336.55 76.2 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 353.06 76.2)
-			(xy 359.41 76.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ce6dbc4f-d382-497a-af61-1b25c0529aca")
-	)
-	(global_label "GND"
-		(shape passive)
-		(at 359.41 76.2 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "bf1c95f1-3b2b-4efa-b124-6e2b8b9e04d2")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 359.41 76.2 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-	)
-	(symbol
-		(lib_id "HighEnd_Common:Res")
-		(at 342.9 76.2 0)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "5d90e8f3-3881-4c35-bf76-f67e89730697")
-		(property "Reference" "R874"
-			(at 347.98 71.12 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "5.1k"
-			(at 347.98 73.66 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "hellen-one-common:R0603"
-			(at 342.9 76.2 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "080a509a-0534-4cca-94b6-b9151e61390c")
-		)
-		(pin "2"
-			(uuid "82b68281-8f58-44a8-8d2a-e39d0a9b71cf")
-		)
-		(instances
-			(project "highend_mcu144"
-				(path "/11b4d32f-974a-4cca-8a7a-6d2fb8175939/48d17bbf-9bf6-4cfc-b4e2-3b45fc7184ae/b901f44a-5bac-4240-8504-73038f9dd279"
-					(reference "R874")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 342.9 93.98)
-			(xy 336.55 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d572f6ec-edcc-4bac-a24b-aa284a9f6426")
-	)
-	(global_label "USB_CC2"
-		(shape passive)
-		(at 336.55 93.98 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "d94ec6a5-c2a2-40b0-a0b4-b318e1f10da5")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 336.55 93.98 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 353.06 93.98)
-			(xy 359.41 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2e6fc220-0108-4bb1-8b03-e9ba1c9ef4d7")
-	)
-	(global_label "GND"
-		(shape passive)
-		(at 359.41 93.98 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "b29a89ee-7e3f-4fb8-81a1-ea23ba9ea19a")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 359.41 93.98 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-	)
-	(symbol
-		(lib_id "HighEnd_Common:Res")
-		(at 342.9 93.98 0)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "74e1f74f-2076-418f-bc08-325f0acfbaf5")
-		(property "Reference" "R875"
-			(at 347.98 88.9 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "5.1k"
-			(at 347.98 91.44 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "hellen-one-common:R0603"
-			(at 342.9 93.98 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "8d9c80ea-7c5e-4ddd-9cb0-ba3f908b5867")
-		)
-		(pin "2"
-			(uuid "d0778510-11be-4c5e-9c0b-c906d3539dcb")
-		)
-		(instances
-			(project "highend_mcu144"
-				(path "/11b4d32f-974a-4cca-8a7a-6d2fb8175939/48d17bbf-9bf6-4cfc-b4e2-3b45fc7184ae/b901f44a-5bac-4240-8504-73038f9dd279"
-					(reference "R875")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(text "USB-C device port: VBUS to module sense only; verify ESD & shield return."
-		(at 200.66 25.4 0)
-		(effects
-			(font
-				(size 1.0 1.0)
-			)
-			(justify left)
-		)
-		(uuid "d5d4ac14-d6aa-4dac-88d8-cff0f405913f")
-	)
-	(text "Separate 5.1k Rd resistors. Verify differential routing / port function."
-		(at 200.66 30.48 0)
-		(effects
-			(font
-				(size 1.0 1.0)
-			)
-			(justify left)
-		)
-		(uuid "95d07a5f-0cf0-4a9e-8a6a-832fa464142b")
 	)
 	(text "MCU LED pins reserved for status indication. Boot/debug pins reserved for service."
 		(at 15.24 185.0 0)
@@ -3783,5 +3154,165 @@
 			(justify left)
 		)
 		(uuid "55cbe2dd-813f-4197-b865-fd3ee3021eba")
+	)
+	(text "SWO shares PB3/SPI1 SCK through R106 on module; no SWO during SD use."
+		(at 200.66 35.56 0)
+		(effects
+			(font
+				(size 1.0 1.0)
+			)
+			(justify left)
+		)
+		(uuid "cdaf071b-3ddb-4abe-a218-650c2aafd3ef")
+	)
+	(text "BOOT1 shares AUX4 via R131 (if fitted). J6 pin 16 is monitor only."
+		(at 200.66 40.64 0)
+		(effects
+			(font
+				(size 1.0 1.0)
+			)
+			(justify left)
+		)
+		(uuid "0d8f1703-ef38-4a13-a002-dfa928bbbb8d")
+	)
+	(text "V33_REF is a precision reference, not a power supply."
+		(at 200.66 45.72 0)
+		(effects
+			(font
+				(size 1.0 1.0)
+			)
+			(justify left)
+		)
+		(uuid "8ebe07dc-8240-4fc1-a5db-64045b14a531")
+	)
+	(text "USBID PA10 reserved; onboard D102 is referenced to VBUS."
+		(at 200.66 50.8 0)
+		(effects
+			(font
+				(size 1.0 1.0)
+			)
+			(justify left)
+		)
+		(uuid "4587f940-af8e-49e8-9d88-613a74e3600f")
+	)
+	(wire
+		(pts
+			(xy 167.64 177.8)
+			(xy 161.29 177.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fb1276e7-05a2-48fb-866c-78fd944d3e01")
+	)
+	(global_label "PG_5VP_MCU_CANDIDATE"
+		(shape passive)
+		(at 161.29 177.8 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "1d88c5c0-a2ef-4a85-8eaf-3ad34ac1c29a")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 161.29 177.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 177.8 177.8)
+			(xy 184.15 177.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9b0deb6c-bee5-481a-9efc-cd372b97e9d7")
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 184.15 177.8 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "d40a740f-cfc9-4b50-96b5-960c37c564de")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 184.15 177.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(symbol
+		(lib_id "HighEnd_Common:Res")
+		(at 167.64 177.8 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp yes)
+		(uuid "333c4f9f-8366-4163-ae68-50bdc9cbb9a1")
+		(property "Reference" "R884"
+			(at 172.72 172.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "20k"
+			(at 172.72 175.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "hellen-one-common:R0603"
+			(at 167.64 177.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "9a85e6a1-475b-4778-bf59-249022c72502")
+		)
+		(pin "2"
+			(uuid "0b7ad5f3-f25c-45b4-9eef-29160f1410aa")
+		)
+		(instances
+			(project "highend_mcu144"
+				(path "/11b4d32f-974a-4cca-8a7a-6d2fb8175939/48d17bbf-9bf6-4cfc-b4e2-3b45fc7184ae/b901f44a-5bac-4240-8504-73038f9dd279"
+					(reference "R884")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(text "PG 5V pull-up on power module. Fit divider together only after target check."
+		(at 15.24 170.18 0)
+		(effects
+			(font
+				(size 1.0 1.0)
+			)
+			(justify left)
+		)
+		(uuid "e6d9f162-f206-4a32-b35b-ec52ef097655")
 	)
 )
