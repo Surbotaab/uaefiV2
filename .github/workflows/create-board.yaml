@@ -90,7 +90,10 @@ jobs:
         run: |
           grep -q '(version 20240108)' uaefi.kicad_pcb
           grep -q '(version 20231120)' IGN6.kicad_sch
-          kicad-cli pcb drc --format json -o ign-carrier-drc.json uaefi.kicad_pcb
+          # Refill with the same KiCad version used for Gerber export.
+          # Save only in this read-only CI checkout, never in the KiCad 8 source.
+          # Validate the exact filled board that will be exported.
+          kicad-cli pcb drc --refill-zones --save-board --format json -o ign-carrier-drc.json uaefi.kicad_pcb
           python3 - <<'PY'
           import json
           report = json.load(open("ign-carrier-drc.json"))
