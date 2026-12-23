@@ -11,7 +11,7 @@
 
 (rule "IGN"
    (layer outer)
-   (constraint clearance (min 0.4mm))
+   (constraint clearance (min 0.15mm))
    (condition "A.NetClass == 'IGN'"))
 
 (rule "IGNin"
