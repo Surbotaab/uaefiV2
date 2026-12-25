@@ -1,34 +1,60 @@
-# AdaptiveEFI High-End MCU144 — A3 schematic draft
+# AdaptiveEFI Premium MCU144 • P14 • 24.12.2026
+ 
+Kontrollkopi. LCSC for seks VNLD5090TR-E er rettet til C222209. Kun bestillingsdata er endret i CAD. Benkalternativet for sekundært pedalspor er oppdatert i dokumentasjon og kontroll. Se P14_Kontroll.pdf. M6_benkforslag.csv er ikke en bestillingsliste.
 
-**Not for manufacturing or vehicle use.** Standalone KiCad project in `highend_mcu144/`; Adaptive862 R6 at repository root is unchanged. Open `highend_mcu144.kicad_pro`. All 19 schematic sheets use KiCad 8 schema version 20231120, including new symbols and older-format custom footprints. CLI 10.0.8 was used for parsing, netlist, ERC and PDF export without saving the design in that editor. Native KiCad 8 opening still to be tested.
 
-## A3 — interfaces and firmware audit
+Revisjon for konstruksjonsgjennomgang. Ingen frigivelse for produksjon, kjøring eller ETB. Åpne highend_mcu144.kicad_pro. KiCad 8-format, kontrollert med CLI 10.0.8. Elektriske nett og kobber som P13. Alle 1133 referanse/pinne-tilordninger fra skjema er identiske. 277 kontaktposisjoner inkludert USB-skjerm som ett padnummer er kontrollert mellom PCB, skjema og kontaktliste.
 
-- All 122 physical MCU144 0.7 terminals deliberately allocated; netlist verifies every one connects to at least one other pin. Do not equate this with 122 independent I/O.
-- New USB / MCU power sheet: USB-C device, 5.1k CC resistors, TI ESD parts, VBUS isolation test link, LM66100 reverse-current blocker between main +5V and +5V_MCU. Module VBUS diode can power the MCU from USB. This prevents direct supply backfeed; qualify indirect signal paths and USB-only behavior.
-- New SPI/I2C/UART/SWD sheet: SPI3 EGT1 and optional expansion CS2 (PD8); I2C2 with onboard barometer; UART2 (alternative Hall6/7); Cortex SWD header; optional SPI2, exclusive with CAN2/Hall4/5. SPI1 internal SD/accelerometer; SWO shares SPI1 SCK so is not enabled by default. All service headers DNP, raw 3.3V logic, not vehicle connectors.
-- PG optional DNP voltage divider to PD8; mutually exclusive with SPI3 CS2. Do not fit both. USBID reserved.
-- **Corrected actual WBO firmware strap addressing:** LOW/floating and floating/HIGH give index 0/1, not LOW/LOW. Expected separate CAN IDs 0x190 and 0x192.
-- 22 external analog hardware candidates: 16 non-ADC3 (includes conditional O2S1 and four mux pairs), six ADC3 general-purpose reserve pins. Current public firmware evidence does NOT support six extra general ADC3 inputs. CAN ADC expansion is a potential alternative, not integrated in A3.
-- 9 default digital/frequency physical inputs plus 2 VR and 2 optional Hall. Some are alternative triggers or slow inputs; EXTI conflicts prohibit treating every input as simultaneous independent fast capture.
-- `pin-allocation-full.csv` records all 122 actual module terminals, nets, GPIO where verified, connector/alternate use and status. `pin-allocation.csv` is functional overview. `firmware-compatibility.md` records source-based audit, resource conflicts, and exact target validation gates. No exact EpicEFI F767 target/INI or binary compiled yet. Platform support is not board qualification.
+## Bestykning og endringer
 
-## Implemented A0/A1 (A2 expands them)
+- Hellen_P14.csv er monteringslisten for modulene. DNP_M6_P14.csv beskriver to utelatelser fra P13, også ved eventuell sammenslåing av BOM og CPL. Bruk M6_R143 for O2S på PA0. Utelat M6_R145 for å isolere CAN-vekking. Utelat M6_R131 for å isolere AUX4 PC5 fra BOOT1 PB2. Behold R128 som nedtrekk på BOOT1. Verifiser modulvariant og oppstart med og uten signal på J5.1 og J5.2. En ferdigkjøpt modul må kontrolleres separat.
+- Hovedkort_P14.csv dekker hovedkortkomponenter uten festehull og Hellen-moduler. Ingen ny high-side. Fremtidig high-side må ha egen sikret 12 V-tilførsel med dimensjonerte terminaler, vern, retur, termikk og dokumentert firmwarestøtte. Ingen tilkobling til skjermgrenen.
+- WBO1 H− er J2.27 og WBO2 H− er J2.26. Tekstfeil i CONNECTORS er rettet. Aldri bruk J2.17 eller J2.22 som varmerretur. Begge H+ krever eksternt sikret tilførsel. J8/J9 beholdes som 6-pinners SWD.
+- J18.1 mates via separat beskyttet og sikret J5.30. 7-tommers skjerm må ha separat omformer. 5 V er ikke tilgjengelig på J18.
+- Én MAX31855 på SPI3 med PA15 som CS. R876 og R878 fortsatt DNP. Flere EGT-kanaler utsettes til ekstern CAN-modul med avtalt protokoll og separat validering.
 
-- Hellen One mega-mcu144 rev 0.7 (STM32F767ZI); hierarchical blocks follow the original uaEFI drawing style.
-- 12 smart-coil/ignition logic outputs, 6 TC4427AVOA713 (C624944), with original 1 kΩ inputs, 100 kΩ pull-downs, 10 Ω series output resistors, PTCs, 1 kΩ output pull-downs and local decoupling. NC on pins 1/8. Preserve the agreed output fault assumptions; characterize ground-short protection.
-- 12 injector low-side outputs, 6 dual VNLD5090TR-E (C222209), plus 13 additional low-side outputs on 7 more VNLD5090TR-E. Six additional LS channels allocated to module PWM pins; six to general GPIO. Thirteen optional DNP freewheel diodes to a dedicated externally fused actuator +12 V rail: verify load/diode sizing and PWM strategy before population.
-- Dual TLE9201SG electronic throttle bridges, each with a separate externally fused motor supply, three control signals and existing DIS pull-up. Verify independent hardware safety cutoff, stall current, thermal and firmware fail-safe behavior.
-- Two WBO 0.5 modules on CAN1; A3 corrected select straps LOW/floating and floating/HIGH (indices 0 and 1). **Both LSU 4.9 heaters receive H+ from an external fused relay supply (sensor pin 4); ECU controls H- (sensor pin 3) via J2 pins 17/22.** The WBO module symbol's E5 text is LSU_H+ but the module is a low-side heater regulator. Verify harness/sensor variant. Module logic remains powered via the switched +5VA rail as on 862; verify load budget before release.
-- Two MAX9924 differential VR conditioning modules (crank/cam), Hall crank/cam, three auxiliary Hall inputs, flex and VSS. Two knock preamps: PF7/ADC3 and candidate PF6/ADC3, verify exact dual-channel firmware support and reference/bias.
-- Two TPS, two PPS, IAT, CLT, two auxiliary temperature inputs, external MAP1/3 and additional analog inputs. Original onboard 4 bar MAP and MAX31855 EGT circuits, CAN1/2. Remaining MCU analog mux, sensor input protection/conditioning and diagnostic interfaces must be confirmed, not every labeled input is independently usable.
-- Connector pinout proposal: J1/J2/J3/J5 each 34-way TE SUPERSEAL 1.0, J4 23-way TE AMPSEAL 776087-1 for power/ETB, 159 positions total. Mechanical envelope and keying remain open; power/current/contact derating and grouping subject to review. This is not a final harness pinout.
+## Statisk firmwarekontroll
 
-## Validation and remaining work
+EpicEFI master.2026.12.24.MEGA144F7.2338122324. Signatur er funnet i både BIN og INI. Filer hentet fra https://www.epicefi.com/firmware/latest/2026-12-24-epicefi_bundle_MEGA144F7.zip
+For ny kontroll, bruk python kontroll/sjekk_ini.py epicefi_MEGA144F7.ini epicefi.bin med stier til filene. Kjør på kopi, siden CSV skrives på nytt. Resultatene viser valgbare parametre. Ingen ECU er flashet og ingen MSQ er laget. Ingen funksjon er benktestet. INI-valg kan fortsatt være begrenset av firmware, hardkodede funksjoner eller andre innstillinger.
 
-KiCad netlist export succeeds; ERC gives **5 power-pin-not-driven errors, 0 warnings** (passive module supply pins / unfinished power entry: +5V, GND, +5VA, +3.3VA, +3.3V). No new ERC severities waived; original project ignores global-label-single-use, four-way junction, SPICE model, footprint filter checks. A3 fixes the four A2 WBO isolation warnings. No PCB, DRC, production output or firmware compile yet. Existing power/injector/ignition circuits need bench validation.
+- 12 INJ, 12 IGN, 13 LS og 6 ETB-styresignaler har 43 forskjellige pinner som finnes i de undersøkte listene. Feltet gppwm1_pin brukes som eksempel på utgangslisten for alle LS. Det er fire GPPWM-felt, ikke 13 separate GPPWM. Tildel dedikerte funksjoner etter behov og valider samtidighet. Kontroller pulstiming, av-tilstand, felles timere og feilmodus med kunstlast.
+- PF3/4/5 har brytervalg. M6 R263–265 = 10 kΩ. Test alle åtte kombinasjoner med +5VP ved lave og høye driftsspenninger og samtidig knock. PF7/PF6 har individuelle knock-valg. Verifiser målesignal og kanalrekkefølge separat. J5.4–6 er reservert. PF9/PF10/PF8 finnes ikke som vanlige ADC-valg.
+- Begge CAN-par har pinnevalg. To rusEFI WBO-valg finnes. Test riktig adresse per modul, samtidig logging og bortfall av én sonde. Kontroller terminering med skjerm tilkoblet.
+- Standard Hall4/5 brukes kun som langsomme nivåer. VR-kortene og rutene for VR1–4 er DNP. Ikke aktiver fire lokale hjul samtidig før måling. PB14/PE14 deler EXTI14 med Hall3, PB15/PE15 deler EXTI15 med flex, PD6/PA6 deler EXTI6 med Hall-kam. PD5/PD6 krever frigitt UART2. Unngå Hall-veiv PB1 med VR-kam PE1 hvis begge bruker EXTI1. Test pulstellerne med samtidige signaler opp til maksimal frekvens. Se pinout side 16–17 for alternative lenker.
+- SD, akselerometer, barometer, RTC, feilovervåkning og CAN-protokoller er ikke kvalifisert av den statiske testen.
 
-Before placement, resolve exact EpicEFI target, ADC3 strategy, timer/EXTI and mux conflicts, and finish power entry, supply/return current budget, fault handling, ETB shutdown, USB power and connector current/housing design. Then prioritize logical placement/orientation, short surface traces, intentional inner-layer power distribution, solid return planes, local decoupling, and separation of heat sources from WBO/EGT. Keep ignition PTCs. Native KiCad 8, ERC/DRC, bench, fault and thermal qualification before manufacturing.
+## Kritisk kontroll av gasspjeld og pedal
 
-## Source and history
-Base Adaptive862 F7 IGN test commit `a12a6a5a2380feaf3ad0ea9cf507041c0a9c382a`; A2 `855c377860a95579c481120ea9051c8affc33ce3`. See firmware audit for primary source links. Original module symbols/footprints retained with upstream licensing; 34-way footprint from rusefi/kicad6-libraries at `43430c093a4e6fc62be78df0cb0da276e60de42d`; 23-way and ESD footprint geometry from KiCad footprints. Component availability not rechecked.
+Ikke aktiver ETB på grunnlag av denne revisjonen. Hellen One mega-mcu144 0.7 ark 2, 4, 6, 8, 11 og 16 viser fire analoge svitsjer med felles PF2 og nedtrekk R142. Lavt nivå velger B0. Kontroller med oscilloskop hvordan PF2 faktisk drives ved oppstart og drift. Ingen separat B1-kanal er funnet i den ordinære ADC-listen. PA4, PA3, PC3 og PC2 brukes parvis. Ikke tilordne samme ADC som begge sikkerhetsspor.
+
+| Primær ved B0 | Delt B1, ikke frigitt | MCU |
+|---|---|---|
+| J3.1 TPS1 | J3.2 TPS2 | PA4 |
+| J3.3 PPS1 | J3.4 PPS2 | PA3 |
+| J3.5 IAT | J3.23 AT1 | PC3 |
+| J3.6 CLT | J3.24 AT2 | PC2 |
+
+Benkforslag for ett spjeld og én pedal med to spor hver, kun med spenningssimulator og frakoblet spjeldmotor. Dersom PF2 ligger stabilt lavt og signaltilpasningen er kontrollert, undersøk J3.8 AUX1/PB0 som tps1_2AdcChannel og J3.25 AUX2/PC4 som throttlePedalPositionSecondAdcChannel. Begge er valgbare. Disse inngangene blir da opptatt. Dette endrer ikke standard pinout. Verifiser buffer, deling, spenningsgrenser, brudd, kortslutning, uavhengighet, plausibilitet og separat sikkerhetsutkobling før lasttest. To komplette spjeld med redundans er ikke avklart.
+
+## BT1
+
+Q&J CR1220-2, C70381. STEP fra https://github.com/rusefi/kicad6-libraries/blob/master/3d/CR1220-2.stp. Modellen er lagt i lokalt footprint og på PCB. P14_BT1.png viser prøveplassering med BT1 synlig. Normal variant har BT1, R911 og D911 DNP. Mål i mm, nominelle 3D-avstander uten toleranser. H1 er modellert med Ø10,6 mm sylinder og J2 med prosjektets forenklede modell.
+
+| Mål | mm |
+|---|---:|
+| Senter X / Y fra øvre venstre hjørne | 22,70 / 7,85 |
+| Høyde over kortet uten egen cellemodell | 4,00 |
+| Styretapper ned i kortet | 0,70 |
+| Øvre kortkant | 0,418 |
+| R106 | 0,380 |
+| R108 | 0,750 |
+| F101 | 1,131 |
+| H1 anleggsflate | 1,170 |
+| J2 modell | 2,780 |
+
+Ingen nominell kollisjon i disse målene. Kontroller kantstøtte i hus, montasjeverktøy, plugg, batteribytte og toleranser fysisk. Den forenklede J2-modellen er ikke en leverandørgaranti. Kontroller polaritet, feilstrøm inn i primærcellen, sperrestrøm og RTC-spenningsmargin før eventuell bestykning.
+
+## Åpne kontrollpunkter
+
+DRC 26 åpne GND-punkter, 106 padstakkadvarsler og avvik på M7. Ingen skjemaavvik. ERC U881.5 mot J4.3. Geometrimodellen med modulkobber viser ingen delte nett blant 276, men GND/GNDA/WBO1_SEL1 og WBO2_3V3/WBO2_SEL2 må kontrolleres i samlet CAM. Ikke bestill fra hovedkortet alene. Historikk er eldre vurderinger. P14 har forrang.

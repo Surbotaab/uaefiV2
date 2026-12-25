@@ -1,0 +1,52 @@
+ERC report (2026-12-24T16:05:26, Encoding UTF8)
+Report includes: Errors, Warnings
+
+***** Sheet /
+
+***** Sheet /IGN 1-6/
+
+***** Sheet /IGN 7-12/
+
+***** Sheet /INJ 1-6/
+
+***** Sheet /INJ 7-12/
+
+***** Sheet /Connectors - provisional/
+
+***** Sheet /Inputs / diagnostics/
+
+***** Sheet /LS 1-4/
+
+***** Sheet /LS 5-8/
+
+***** Sheet /LS 9-12/
+
+***** Sheet /ETB 1/
+
+***** Sheet /ETB 2/
+
+***** Sheet /Inputs / diagnostics/MAP 4 bar onboard/
+
+***** Sheet /Inputs / diagnostics/EGT - thermocouple/
+
+***** Sheet /Inputs / diagnostics/Additional inputs / J5/
+
+***** Sheet /Inputs / diagnostics/Low-side 13/
+
+***** Sheet /Inputs / diagnostics/Internal service / expansion/
+
+***** Sheet /Inputs / diagnostics/USB / MCU power ORing/
+[pin_to_pin]: Pins of type Open collector and Power output are connected
+    ; error
+    @(138.43 mm, 191.77 mm): Symbol U881 Pin 5 [ST, Open collector, Line]
+    @(452.12 mm, 48.26 mm): Symbol J4 Pin 3 [3, Power output, Line]
+
+***** Sheet /Inputs / diagnostics/SPI / I2C / UART / SWD/
+
+ ** ERC messages: 1  Errors 1  Warnings 0
+
+ ** Ignored checks:
+    - Global label only appears once in the schematic
+    - Four connection points are joined together
+    - SPICE model issue
+    - Assigned footprint doesn't match footprint filters

@@ -233,4 +233,6 @@
 		(roundrect_rratio 0.25)
 		(tstamp 5c26946b-97a0-4fc9-9e28-6b817dfd0888)
 	)
+
+  (model "${KIPRJMOD}/models/Q10.step" (offset (xyz 0 0 0)) (scale (xyz 1 1 1)) (rotate (xyz 0 0 0)))
 )

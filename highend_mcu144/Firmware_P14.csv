@@ -1,0 +1,83 @@
+﻿Nett eller funksjon;INI-felt;Valg;Statisk kontroll;Merknad
+IGN1;ignitionPins1;PC13;Valg finnes;J2.18
+IGN2;ignitionPins2;PE5;Valg finnes;J2.10
+IGN3;ignitionPins3;PE4;Valg finnes;J2.1
+IGN4;ignitionPins4;PE3;Valg finnes;J2.2
+IGN5;ignitionPins5;PE2;Valg finnes;J2.3
+IGN6;ignitionPins6;PB8;Valg finnes;J2.4
+IGN7;ignitionPins7;PB9;Valg finnes;J2.5
+IGN8;ignitionPins8;PE6;Valg finnes;J2.6
+IGN9;ignitionPins9;PD2;Valg finnes;J2.7
+IGN10;ignitionPins10;PG11;Valg finnes;J2.8
+IGN11;ignitionPins11;PG3;Valg finnes;J2.9
+IGN12;ignitionPins12;PG4;Valg finnes;J2.17
+INJ1;injectionPins1;PG7;Valg finnes;J1.7
+INJ2;injectionPins2;PG8;Valg finnes;J1.8
+INJ3;injectionPins3;PD11;Valg finnes;J1.5
+INJ4;injectionPins4;PD10;Valg finnes;J1.4
+INJ5;injectionPins5;PD9;Valg finnes;J1.3
+INJ6;injectionPins6;PF12;Valg finnes;J1.2
+INJ7;injectionPins7;PF13;Valg finnes;J1.1
+INJ8;injectionPins8;PF14;Valg finnes;J1.10
+INJ9;injectionPins9;PD3;Valg finnes;J1.17
+INJ10;injectionPins10;PA9;Valg finnes;J1.9
+INJ11;injectionPins11;PG14;Valg finnes;J1.25
+INJ12;injectionPins12;PG5;Valg finnes;J1.6
+LS1;gppwm1_pin;PD13;Valg finnes;J1.34 / Kun test av pinnevalg. Ikke samtidig tildeling.
+LS2;gppwm1_pin;PC6;Valg finnes;J1.33 / Kun test av pinnevalg. Ikke samtidig tildeling.
+LS3;gppwm1_pin;PC7;Valg finnes;J1.24 / Kun test av pinnevalg. Ikke samtidig tildeling.
+LS4;gppwm1_pin;PC8;Valg finnes;J1.32 / Kun test av pinnevalg. Ikke samtidig tildeling.
+LS5;gppwm1_pin;PC9;Valg finnes;J1.31 / Kun test av pinnevalg. Ikke samtidig tildeling.
+LS6;gppwm1_pin;PD14;Valg finnes;J1.30 / Kun test av pinnevalg. Ikke samtidig tildeling.
+LS7;gppwm1_pin;PG13;Valg finnes;J1.29 / Kun test av pinnevalg. Ikke samtidig tildeling.
+LS8;gppwm1_pin;PG12;Valg finnes;J1.28 / Kun test av pinnevalg. Ikke samtidig tildeling.
+LS9;gppwm1_pin;PG2;Valg finnes;J1.19 / Kun test av pinnevalg. Ikke samtidig tildeling.
+LS10;gppwm1_pin;PA8;Valg finnes;J1.27 / Kun test av pinnevalg. Ikke samtidig tildeling.
+LS11;gppwm1_pin;PG6;Valg finnes;J1.26 / Kun test av pinnevalg. Ikke samtidig tildeling.
+LS12;gppwm1_pin;PD4;Valg finnes;J1.18 / Kun test av pinnevalg. Ikke samtidig tildeling.
+ETB1_PWM;etbIo1_controlPin;PD15;Valg finnes;J4.4/5 (bridge)
+ETB1_DIR;etbIo1_directionPin1;PD7;Valg finnes;J4.4/5 (bridge)
+ETB1_DIS;etbIo1_disablePin;PG10;Valg finnes;J4.4/5 (bridge)
+ETB2_PWM;etbIo2_controlPin;PD12;Valg finnes;J4.9/10 (bridge)
+ETB2_DIR;etbIo2_directionPin1;PG9;Valg finnes;J4.9/10 (bridge)
+ETB2_DIS;etbIo2_disablePin;PG15;Valg finnes;J4.9/10 (bridge)
+LS13;gppwm1_pin;PF15;Valg finnes;J4.23 / Kun test av pinnevalg. Ikke samtidig tildeling.
+FLEX;flexSensorPin;PE15;Valg finnes;
+IN_VSS;vehicleSpeedSensorInputPin;PF11;Valg finnes;
+SPI3_CS;max31855_cs1;PA15;Valg finnes;
+MAP_INTERNAL;map_sensor_hwChannel;PC1;Valg finnes;
+VIGN;vbattAdcChannel;PA5;Valg finnes;
+IN_TPS1;tps1_1AdcChannel;PA4;Valg finnes;Bare pinnevalg. Kontroller MUX lav.
+IN_PPS1;throttlePedalPositionAdcChannel;PA3;Valg finnes;Bare pinnevalg. Kontroller MUX lav.
+IN_CLT;clt_adcChannel;PC2;Valg finnes;Bare pinnevalg. Kontroller MUX lav.
+IN_IAT;iat_adcChannel;PC3;Valg finnes;Bare pinnevalg. Kontroller MUX lav.
+IN_KNOCK1;knockChannel1Pin;PF7;Valg finnes;
+IN_KNOCK2;knockChannel2Pin;PF6;Valg finnes;
+IN_BUTTON1;gppwm1_switchPin;PF3;Valg finnes;Brytervalg, ingen PWM tildelt
+IN_BUTTON2;gppwm2_switchPin;PF4;Valg finnes;Brytervalg, ingen PWM tildelt
+IN_BUTTON3;gppwm3_switchPin;PF5;Valg finnes;Brytervalg, ingen PWM tildelt
+CAN1 TX;canTxPin;PD1;Valg finnes;
+CAN1 RX;canRxPin;PD0;Valg finnes;
+CAN2 TX;can2TxPin;PB13;Valg finnes;
+CAN2 RX;can2RxPin;PB12;Valg finnes;
+EGT1;max31855spiDevice;SPI3;Valg finnes;
+SPI3_MISO;spi3misoPin;PC11;Valg finnes;
+SPI3_MOSI;spi3mosiPin;PC12;Valg finnes;
+SPI3_SCK;spi3sckPin;PC10;Valg finnes;
+SPI2_MISO_DIN4;wheelSpeedSensorInputPin1;PB14;Valg finnes;Alternativ. Sjekk EXTI mot Hall 3
+SPI2_MOSI_DIN5;wheelSpeedSensorInputPin2;PB15;Valg finnes;Alternativ. Sjekk EXTI mot Flex
+UART2_RX;wheelSpeedSensorInputPin3;PD6;Valg finnes;Alternativ. Sjekk EXTI mot Hall kam
+UART2_TX;wheelSpeedSensorInputPin4;PD5;Valg finnes;Alternativ. Sjekk EXTI mot Ingen av disse
+HALL_CRANK;triggerInputPins1;PB1;Valg finnes;Velg én kilde per aksel
+VR_CRANK;triggerInputPins1;PE0;Valg finnes;Velg én kilde per aksel
+HALL_CAM;triggerInputPins2;PA6;Valg finnes;Velg én kilde per aksel
+VR_CAM;triggerInputPins2;PE1;Valg finnes;Velg én kilde per aksel
+RES_IN_O2S;auxTempSensor1_adcChannel;PA0;Valg finnes;Kontroll av ordinær ADC-liste
+RES_IN_O2S2;auxTempSensor1_adcChannel;PA1;Valg finnes;Kontroll av ordinær ADC-liste
+ADC3_RES1;auxTempSensor1_adcChannel;PF9;Mangler;Kontroll av ordinær ADC-liste
+ADC3_RES2;auxTempSensor1_adcChannel;PF10;Mangler;Kontroll av ordinær ADC-liste
+ADC3_RES3;auxTempSensor1_adcChannel;PF8;Mangler;Kontroll av ordinær ADC-liste
+IN_AUX1;tps1_2AdcChannel;PB0;Valg finnes;Kun alternativ benktest. Kontroller inngangskrets og sensorområde.
+IN_AUX2;throttlePedalPositionSecondAdcChannel;PC4;Valg finnes;Kun alternativ benktest. Kontroller inngangskrets og sensorområde.
+WBO1;canWbo1_type;rusEFI WBO;Valg finnes;Krever egen WBO-firmware og unik adresse
+WBO2;canWbo2_type;rusEFI WBO;Valg finnes;Krever egen WBO-firmware og unik adresse

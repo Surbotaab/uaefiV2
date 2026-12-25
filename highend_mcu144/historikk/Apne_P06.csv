@@ -1,0 +1,220 @@
+Nett;DRC punkt A;DRC punkt B
++12V_ACT;Pad 1 [+12V_ACT] of D861 on B.Cu;Pad 1 [+12V_ACT] of D512 on B.Cu
++12V_ACT;Pad 1 [+12V_ACT] of D502 on B.Cu;Pad 1 [+12V_ACT] of D501 on B.Cu
++12V_ACT;Pad 1 [+12V_ACT] of D503 on B.Cu;Pad 1 [+12V_ACT] of D502 on B.Cu
++12V_ACT;Pad 1 [+12V_ACT] of D504 on B.Cu;Pad 1 [+12V_ACT] of D503 on B.Cu
++12V_ACT;Pad 1 [+12V_ACT] of D504 on B.Cu;Pad 1 [+12V_ACT] of D505 on B.Cu
++12V_ACT;Pad 1 [+12V_ACT] of D505 on B.Cu;Pad 1 [+12V_ACT] of D506 on B.Cu
++12V_ACT;Pad 1 [+12V_ACT] of D506 on B.Cu;Pad 1 [+12V_ACT] of D507 on B.Cu
++12V_ACT;Pad 1 [+12V_ACT] of D507 on B.Cu;Pad 1 [+12V_ACT] of D508 on B.Cu
++12V_ACT;Pad 1 [+12V_ACT] of D509 on B.Cu;Pad 1 [+12V_ACT] of D510 on B.Cu
++12V_ACT;Pad 1 [+12V_ACT] of D509 on B.Cu;Pad 1 [+12V_ACT] of D508 on B.Cu
++12V_ACT;Pad 1 [+12V_ACT] of D511 on B.Cu;Pad 1 [+12V_ACT] of D512 on B.Cu
++12V_ACT;Pad 1 [+12V_ACT] of D511 on B.Cu;Pad 1 [+12V_ACT] of D510 on B.Cu
++12V_ACT;PTH pad 35 [+12V_ACT] of J4;Pad 1 [+12V_ACT] of D861 on B.Cu
++12V_RAW;PTH pad V3 [+12V_RAW] of M1;PTH pad V1 [+12V_RAW] of M1
++12V_RAW;Track [+12V_RAW] on B.Cu, length 4.0000 mm;PTH pad V3 [+12V_RAW] of M1
++3.3V;PTH pad 1 [+3.3V] of J6;PTH pad 1 [+3.3V] of J13
++3.3V;PTH pad 1 [+3.3V] of J13;PTH pad N32 [+3.3V] of M6
++3.3V;PTH pad N32 [+3.3V] of M6;PTH pad 1 [+3.3V] of J12
++3.3V;PTH pad 1 [+3.3V] of J12;Track [+3.3V] on F.Cu, length 1.1172 mm
++3.3V;PTH pad 1 [+3.3V] of J14;PTH pad 1 [+3.3V] of J13
++3.3V;PTH pad N22 [+3.3V] of M6;PTH pad 1 [+3.3V] of J14
++3.3V;PTH pad N22 [+3.3V] of M6;PTH pad 1 [+3.3V] of J15
++3.3V;Track [+3.3V] on F.Cu, length 2.3100 mm;Track [+3.3V] on F.Cu, length 0.6875 mm
++3.3V;Track [+3.3V] on F.Cu, length 0.6875 mm;Pad 2 [+3.3V] of U621 on B.Cu
++3.3V;Pad 2 [+3.3V] of R621 on B.Cu;Pad 2 [+3.3V] of U601 on B.Cu
++3.3V;Pad 2 [+3.3V] of R601 on B.Cu;Pad 2 [+3.3V] of U601 on B.Cu
++3.3V;Pad 2 [+3.3V] of U621 on B.Cu;Pad 2 [+3.3V] of R621 on B.Cu
++3.3VA;Track [+3.3VA] on B.Cu, length 1.7500 mm;PTH pad V2 [+3.3VA] of M7
++3.3VA;PTH pad V2 [+3.3VA] of M7;PTH pad 1 [+3.3VA] of J11
++3.3VA;PTH pad N28 [+3.3VA] of M6;PTH pad 1 [+3.3VA] of J11
++3.3VA;Track [+3.3VA] on F.Cu, length 2.5000 mm;PTH pad N28 [+3.3VA] of M6
++5V;Track [+5V] on F.Cu, length 1.2728 mm;Track [+5V] on F.Cu, length 1.0000 mm
++5V;PTH pad E4 [+5V] of M1;Track [+5V] on F.Cu, length 0.7225 mm
++5VA;PTH pad V1 [+5VA] of M7;PTH pad W2 [+5VA] of M6
++5VA;PTH pad W1 [+5VA] of M11;PTH pad E4 [+5VA] of M21
++5VA;PTH pad W1 [+5VA] of M11;PTH pad V1 [+5VA] of M7
++5VA;PTH pad E4 [+5VA] of M21;PTH pad W1 [+5VA] of M12
++5VA;PTH pad E4 [+5VA] of M21;PTH pad E4 [+5VA] of M22
++5VA;PTH pad E4 [+5VA] of M22;PTH pad E1 [+5VA] of M23
++5VA;PTH pad W2 [+5VA] of M6;PTH pad N30 [+5VA] of M6
++5VA;PTH pad E1 [+5VA] of M23;PTH pad E1 [+5VA] of M24
++5VA;Track [+5VA] on F.Cu, length 1.1000 mm;PTH pad E1 [+5VA] of M24
++5VA;Track [+5VA] on F.Cu, length 1.0300 mm;PTH pad E38 [+5VA] of M6
++5VP;Track [+5VP] on F.Cu, length 3.0000 mm;Track [+5VP] on F.Cu, length 9.0000 mm
++5VP;Track [+5VP] on F.Cu, length 1.8500 mm;PTH pad V4 [+5VP] of M1
++5VP;PTH pad 14 [+5VP] of J4;PTH pad 25 [+5VP] of J4
++5VP;PTH pad 14 [+5VP] of J4;PTH pad V4 [+5VP] of M1
++5V_MCU;Track [+5V_MCU] on F.Cu, length 0.8485 mm;PTH pad N31 [+5V_MCU] of M6
+ADC3_RES1;PTH pad S17 [ADC3_RES1] of M6;PTH pad 4 [ADC3_RES1] of J5
+ADC3_RES2;PTH pad S14 [ADC3_RES2] of M6;PTH pad 5 [ADC3_RES2] of J5
+ADC3_RES3;PTH pad S18 [ADC3_RES3] of M6;PTH pad 6 [ADC3_RES3] of J5
+CAN1H;PTH pad W4 [CAN1H] of M11;PTH pad 23 [CAN1H] of J2
+CAN1H;PTH pad W4 [CAN1H] of M11;PTH pad W12 [CAN1H] of M6
+CAN1H;PTH pad W4 [CAN1H] of M12;PTH pad W4 [CAN1H] of M11
+CAN1L;PTH pad W3 [CAN1L] of M11;PTH pad 24 [CAN1L] of J2
+CAN1L;PTH pad W3 [CAN1L] of M11;PTH pad W13 [CAN1L] of M6
+CAN1L;PTH pad W3 [CAN1L] of M12;PTH pad W3 [CAN1L] of M11
+CAN2H;PTH pad 11 [CAN2H] of J2;Pad S2 [CAN2H] of M7 on F.Cu
+CAN2L;PTH pad 12 [CAN2L] of J2;Pad S1 [CAN2L] of M7 on F.Cu
+CAN2_RX;PTH pad V6 [CAN2_RX] of M7;Pad 2 [CAN2_RX] of R881 on F.Cu
+CAN2_TX;PTH pad V5 [CAN2_TX] of M7;Pad 2 [CAN2_TX] of R880 on F.Cu
+DIN4_MCU;Pad 6 [DIN4_MCU] of U801 on F.Cu;Pad 2 [DIN4_MCU] of R882 on F.Cu
+DIN5_MCU;Pad 4 [DIN5_MCU] of U801 on F.Cu;Pad 2 [DIN5_MCU] of R883 on F.Cu
+DIN6_ALT;Pad 1 [DIN6_ALT] of R871 on F.Cu;Pad 6 [DIN6_ALT] of U802 on F.Cu
+DIN7_ALT;Pad 1 [DIN7_ALT] of R872 on F.Cu;Pad 4 [DIN7_ALT] of U802 on F.Cu
+ETB1_DIR;PTH pad N19 [ETB1_DIR] of M6;Track [ETB1_DIR] on B.Cu, length 2.8500 mm
+ETB1_DIS;Track [ETB1_DIS] on B.Cu, length 1.4000 mm;PTH pad N21 [ETB1_DIS] of M6
+ETB1_PWM;PTH pad E25 [ETB1_PWM] of M6;Track [ETB1_PWM] on B.Cu, length 2.8500 mm
+ETB2_DIR;PTH pad N20 [ETB2_DIR] of M6;Track [ETB2_DIR] on B.Cu, length 2.8500 mm
+ETB2_DIS;Track [ETB2_DIS] on B.Cu, length 1.4000 mm;PTH pad N23 [ETB2_DIS] of M6
+ETB2_PWM;PTH pad E28 [ETB2_PWM] of M6;Track [ETB2_PWM] on B.Cu, length 2.8500 mm
+FLEX;PTH pad 17 [FLEX] of J3;PTH pad S1 [FLEX] of M6
+GNDA;Track [GNDA] on F.Cu, length 3.0000 mm;Track [GNDA] on F.Cu, length 9.0000 mm
+GNDA;Track [GNDA] on F.Cu, length 3.0000 mm;Track [GNDA] on F.Cu, length 3.0000 mm
+GNDA;PTH pad E39 [GNDA] of M6;PTH pad W1 [GNDA] of M6
+GNDA;Track [GNDA] on F.Cu, length 3.0000 mm;PTH pad E39 [GNDA] of M6
+GNDA;Track [GNDA] on F.Cu, length 3.0000 mm;PTH pad 13 [GNDA] of J4
+GNDA;PTH pad 24 [GNDA] of J4;PTH pad 13 [GNDA] of J4
+HALL1;PTH pad 18 [HALL1] of J3;PTH pad S4 [HALL1] of M6
+HALL2;PTH pad 19 [HALL2] of J3;PTH pad S3 [HALL2] of M6
+HALL3;PTH pad 20 [HALL3] of J3;PTH pad S2 [HALL3] of M6
+HALL_CAM;PTH pad 22 [HALL_CAM] of J3;PTH pad S24 [HALL_CAM] of M6
+HALL_CRANK;PTH pad 21 [HALL_CRANK] of J3;PTH pad S22 [HALL_CRANK] of M6
+I2C_SCL;PTH pad 3 [I2C_SCL] of J12;PTH pad N14 [I2C_SCL] of M6
+I2C_SCL;PTH pad N14 [I2C_SCL] of M6;PTH pad 3 [I2C_SCL] of J6
+I2C_SDA;PTH pad 4 [I2C_SDA] of J12;PTH pad N15 [I2C_SDA] of M6
+I2C_SDA;PTH pad N15 [I2C_SDA] of M6;PTH pad 4 [I2C_SDA] of J6
+IGN10;Pad 1 [IGN10] of R211 on F.Cu;PTH pad E9 [IGN10] of M6
+IGN11;Pad 1 [IGN11] of R217 on F.Cu;PTH pad E23 [IGN11] of M6
+IGN12;Pad 1 [IGN12] of R219 on F.Cu;PTH pad E22 [IGN12] of M6
+IGN9;Pad 1 [IGN9] of R209 on F.Cu;PTH pad E7 [IGN9] of M6
+INJ1;PTH pad E19 [INJ1] of M6;Pad 2 [INJ1] of R306 on B.Cu
+INJ10;Pad 2 [INJ10] of R405 on B.Cu;PTH pad E12 [INJ10] of M6
+INJ11;Pad 2 [INJ11] of R404 on B.Cu;PTH pad E6 [INJ11] of M6
+INJ12;Pad 2 [INJ12] of R402 on B.Cu;PTH pad E21 [INJ12] of M6
+INJ2;PTH pad E18 [INJ2] of M6;Pad 2 [INJ2] of R303 on B.Cu
+INJ3;Pad 2 [INJ3] of R301 on B.Cu;PTH pad E29 [INJ3] of M6
+INJ4;Pad 2 [INJ4] of R305 on B.Cu;PTH pad E30 [INJ4] of M6
+INJ5;Pad 2 [INJ5] of R304 on B.Cu;PTH pad E31 [INJ5] of M6
+INJ6;Pad 2 [INJ6] of R302 on B.Cu;PTH pad E32 [INJ6] of M6
+INJ7;Pad 2 [INJ7] of R406 on B.Cu;PTH pad E33 [INJ7] of M6
+INJ8;Pad 2 [INJ8] of R403 on B.Cu;PTH pad E34 [INJ8] of M6
+INJ9;Pad 2 [INJ9] of R401 on B.Cu;PTH pad E8 [INJ9] of M6
+IN_AT1;PTH pad 23 [IN_AT1] of J3;PTH pad S27 [IN_AT1] of M6
+IN_AT2;PTH pad 24 [IN_AT2] of J3;PTH pad S29 [IN_AT2] of M6
+IN_AUX1;PTH pad 8 [IN_AUX1] of J3;PTH pad S13 [IN_AUX1] of M6
+IN_AUX2;PTH pad 25 [IN_AUX2] of J3;PTH pad S12 [IN_AUX2] of M6
+IN_AUX3;PTH pad 26 [IN_AUX3] of J3;PTH pad S11 [IN_AUX3] of M6
+IN_AUX4;PTH pad 1 [IN_AUX4] of J5;PTH pad S10 [IN_AUX4] of M6
+IN_CLT;PTH pad 6 [IN_CLT] of J3;PTH pad S28 [IN_CLT] of M6
+IN_IAT;PTH pad 5 [IN_IAT] of J3;PTH pad S26 [IN_IAT] of M6
+IN_MAP1;PTH pad 7 [IN_MAP1] of J3;PTH pad S21 [IN_MAP1] of M6
+IN_MAP3;PTH pad 9 [IN_MAP3] of J3;PTH pad S19 [IN_MAP3] of M6
+IN_PPS1;PTH pad 3 [IN_PPS1] of J3;PTH pad S31 [IN_PPS1] of M6
+IN_PPS2;PTH pad 4 [IN_PPS2] of J3;PTH pad S33 [IN_PPS2] of M6
+IN_TPS1;PTH pad 1 [IN_TPS1] of J3;PTH pad S30 [IN_TPS1] of M6
+IN_TPS2;PTH pad 2 [IN_TPS2] of J3;PTH pad S32 [IN_TPS2] of M6
+IN_VIGN;PTH pad V2 [IN_VIGN] of M1;PTH pad 28 [IN_VIGN] of J4
+IN_VSS;PTH pad 10 [IN_VSS] of J3;PTH pad S25 [IN_VSS] of M6
+LS1;Track [LS1] on B.Cu, length 2.4250 mm;PTH pad E27 [LS1] of M6
+LS10;PTH pad E13 [LS10] of M6;Track [LS10] on B.Cu, length 2.4250 mm
+LS11;PTH pad E20 [LS11] of M6;Track [LS11] on B.Cu, length 2.4250 mm
+LS12;PTH pad N16 [LS12] of M6;Track [LS12] on B.Cu, length 2.4250 mm
+LS2;Pad 3 [LS2] of U502 on B.Cu;PTH pad E17 [LS2] of M6
+LS3;Track [LS3] on B.Cu, length 2.4250 mm;PTH pad E16 [LS3] of M6
+LS4;Track [LS4] on B.Cu, length 2.4250 mm;PTH pad E15 [LS4] of M6
+LS5;Track [LS5] on B.Cu, length 2.4250 mm;PTH pad E14 [LS5] of M6
+LS6;Track [LS6] on B.Cu, length 2.4250 mm;PTH pad E26 [LS6] of M6
+LS7;PTH pad E11 [LS7] of M6;Track [LS7] on B.Cu, length 2.4250 mm
+LS8;PTH pad E10 [LS8] of M6;Track [LS8] on B.Cu, length 2.4250 mm
+LS9;Track [LS9] on B.Cu, length 2.4250 mm;PTH pad E24 [LS9] of M6
+PG_5VP;Pad 1 [PG_5VP] of R873 on F.Cu;PTH pad E6 [PG_5VP] of M1
+PG_5VP_MCU_CANDIDATE;PTH pad E35 [PG_5VP_MCU_CANDIDATE] of M6;Track [PG_5VP_MCU_CANDIDATE] on F.Cu, length 2.9500 mm
+PG_5VP_MCU_CANDIDATE;Track [PG_5VP_MCU_CANDIDATE] on F.Cu, length 0.4500 mm;PTH pad 18 [PG_5VP_MCU_CANDIDATE] of J6
+PWR_EN;PTH pad N29 [PWR_EN] of M6;PTH pad E5 [PWR_EN] of M1
+RES_BOOT0;PTH pad 15 [RES_BOOT0] of J6;PTH pad N5 [RES_BOOT0] of M6
+RES_BOOT1;PTH pad W3a [RES_BOOT1] of M6;PTH pad 16 [RES_BOOT1] of J6
+RES_IN_O2S;PTH pad S16 [RES_IN_O2S] of M6;PTH pad 2 [RES_IN_O2S] of J5
+RES_IN_O2S2;PTH pad S15 [RES_IN_O2S2] of M6;PTH pad 3 [RES_IN_O2S2] of J5
+RES_IN_SENS1;PTH pad S9 [RES_IN_SENS1] of M6;PTH pad 7 [RES_IN_SENS1] of J5
+RES_IN_SENS2;PTH pad S8 [RES_IN_SENS2] of M6;PTH pad 8 [RES_IN_SENS2] of J5
+RES_IN_SENS3;PTH pad S7 [RES_IN_SENS3] of M6;PTH pad 9 [RES_IN_SENS3] of J5
+RES_LED_BLUE;PTH pad W11c [RES_LED_BLUE] of M6;PTH pad 3 [RES_LED_BLUE] of J10
+RES_LED_GREEN;PTH pad W11b [RES_LED_GREEN] of M6;PTH pad 2 [RES_LED_GREEN] of J10
+RES_LED_RED;PTH pad 1 [RES_LED_RED] of J10;PTH pad W11a [RES_LED_RED] of M6
+RES_LED_YELLOW;PTH pad W11d [RES_LED_YELLOW] of M6;PTH pad 4 [RES_LED_YELLOW] of J10
+RES_USBID;PTH pad 17 [RES_USBID] of J6;PTH pad N1 [RES_USBID] of M6
+RES_V33_REF;PTH pad W3 [RES_V33_REF] of M6;PTH pad 19 [RES_V33_REF] of J6
+SPI2_CS_CAN2_RX;PTH pad E4 [SPI2_CS_CAN2_RX] of M6;Pad 1 [SPI2_CS_CAN2_RX] of R881 on F.Cu
+SPI2_CS_CAN2_RX;Pad 1 [SPI2_CS_CAN2_RX] of R881 on F.Cu;PTH pad 6 [SPI2_CS_CAN2_RX] of J15
+SPI2_MISO_DIN4;PTH pad E2 [SPI2_MISO_DIN4] of M6;Pad 1 [SPI2_MISO_DIN4] of R882 on F.Cu
+SPI2_MISO_DIN4;Pad 1 [SPI2_MISO_DIN4] of R882 on F.Cu;PTH pad 4 [SPI2_MISO_DIN4] of J15
+SPI2_MOSI_DIN5;PTH pad E3 [SPI2_MOSI_DIN5] of M6;Pad 1 [SPI2_MOSI_DIN5] of R883 on F.Cu
+SPI2_MOSI_DIN5;Pad 1 [SPI2_MOSI_DIN5] of R883 on F.Cu;PTH pad 5 [SPI2_MOSI_DIN5] of J15
+SPI2_SCK_CAN2_TX;PTH pad E1 [SPI2_SCK_CAN2_TX] of M6;Pad 1 [SPI2_SCK_CAN2_TX] of R880 on F.Cu
+SPI2_SCK_CAN2_TX;Pad 1 [SPI2_SCK_CAN2_TX] of R880 on F.Cu;PTH pad 3 [SPI2_SCK_CAN2_TX] of J15
+SPI3_CS;PTH pad 8 [SPI3_CS] of J6;Pad 6 [SPI3_CS] of U721 on B.Cu
+SPI3_CS;PTH pad N10 [SPI3_CS] of M6;PTH pad 8 [SPI3_CS] of J6
+SPI3_CS;Pad 1 [SPI3_CS] of R879 on F.Cu;PTH pad N10 [SPI3_CS] of M6
+SPI3_CS_EXP;Track [SPI3_CS_EXP] on F.Cu, length 0.4500 mm;PTH pad 6 [SPI3_CS_EXP] of J11
+SPI3_MISO;PTH pad 6 [SPI3_MISO] of J6;Pad 7 [SPI3_MISO] of U721 on B.Cu
+SPI3_MISO;PTH pad 4 [SPI3_MISO] of J11;PTH pad 6 [SPI3_MISO] of J6
+SPI3_MISO;PTH pad N12 [SPI3_MISO] of M6;PTH pad 4 [SPI3_MISO] of J11
+SPI3_MOSI;PTH pad 7 [SPI3_MOSI] of J6;PTH pad 5 [SPI3_MOSI] of J11
+SPI3_MOSI;PTH pad 5 [SPI3_MOSI] of J11;PTH pad N13 [SPI3_MOSI] of M6
+SPI3_SCK;PTH pad 5 [SPI3_SCK] of J6;PTH pad 3 [SPI3_SCK] of J11
+SPI3_SCK;PTH pad 5 [SPI3_SCK] of J6;Pad 5 [SPI3_SCK] of U721 on B.Cu
+SPI3_SCK;PTH pad 3 [SPI3_SCK] of J11;PTH pad N11 [SPI3_SCK] of M6
+SWCLK;PTH pad 4 [SWCLK] of J14;PTH pad 12 [SWCLK] of J6
+SWCLK;PTH pad N8 [SWCLK] of M6;PTH pad 4 [SWCLK] of J14
+SWDIO;PTH pad 2 [SWDIO] of J14;PTH pad 11 [SWDIO] of J6
+SWDIO;PTH pad N7 [SWDIO] of M6;PTH pad 2 [SWDIO] of J14
+SWO;PTH pad 13 [SWO] of J6;PTH pad N6 [SWO] of M6
+UART2_RX;PTH pad 10 [UART2_RX] of J6;PTH pad 4 [UART2_RX] of J13
+UART2_RX;PTH pad 4 [UART2_RX] of J13;Pad 2 [UART2_RX] of R871 on F.Cu
+UART2_RX;PTH pad N18 [UART2_RX] of M6;Pad 2 [UART2_RX] of R871 on F.Cu
+UART2_TX;PTH pad 9 [UART2_TX] of J6;PTH pad 3 [UART2_TX] of J13
+UART2_TX;PTH pad 3 [UART2_TX] of J13;Pad 2 [UART2_TX] of R872 on F.Cu
+UART2_TX;PTH pad N17 [UART2_TX] of M6;Pad 2 [UART2_TX] of R872 on F.Cu
+USB+;Pad A6 [USB+] of J7 on F.Cu;Pad B6 [USB+] of J7 on F.Cu
+USB+;Pad 1 [USB+] of U880 on F.Cu;Pad A6 [USB+] of J7 on F.Cu
+USB+;PTH pad N3 [USB+] of M6;Pad 1 [USB+] of U880 on F.Cu
+USB-;Pad 2 [USB-] of U880 on F.Cu;Pad B7 [USB-] of J7 on F.Cu
+USB-;Pad 2 [USB-] of U880 on F.Cu;PTH pad N2 [USB-] of M6
+USB-;Pad B7 [USB-] of J7 on F.Cu;Pad A7 [USB-] of J7 on F.Cu
+USB_CC1;Pad A5 [USB_CC1] of J7 on F.Cu;Pad 4 [USB_CC1] of U880 on F.Cu
+USB_CC1;Pad 1 [USB_CC1] of R874 on F.Cu;Pad A5 [USB_CC1] of J7 on F.Cu
+USB_CC2;Pad B5 [USB_CC2] of J7 on F.Cu;Pad 5 [USB_CC2] of U880 on F.Cu
+USB_CC2;Pad 5 [USB_CC2] of U880 on F.Cu;Pad 1 [USB_CC2] of R875 on F.Cu
+USB_VBUS_PORT;Pad B9 [USB_VBUS_PORT] of J7 on F.Cu;Pad B4 [USB_VBUS_PORT] of J7 on F.Cu
+USB_VBUS_PORT;Pad 1 [USB_VBUS_PORT] of D880 on F.Cu;Pad A4 [USB_VBUS_PORT] of J7 on F.Cu
+USB_VBUS_PORT;Pad 1 [USB_VBUS_PORT] of D880 on F.Cu;Pad 1 [USB_VBUS_PORT] of R877 on F.Cu
+VBAT;PTH pad N27 [VBAT] of M6;PTH pad E1 [VBAT] of M1
+VBUS;PTH pad N4 [VBUS] of M6;Pad 2 [VBUS] of R877 on F.Cu
+VIGN;PTH pad N26 [VIGN] of M6;PTH pad E3 [VIGN] of M1
+VREF1;PTH pad S35 [VREF1] of M6;PTH pad W2 [VREF1] of M23
+VREF2;PTH pad W2 [VREF2] of M24;PTH pad S5 [VREF2] of M6
+VR_CAM;PTH pad E3 [VR_CAM] of M22;PTH pad N25 [VR_CAM] of M6
+VR_CRANK;PTH pad E3 [VR_CRANK] of M21;PTH pad N24 [VR_CRANK] of M6
+WBO1_3V3;Pad W8 [WBO1_3V3] of M11 on F.Cu;PTH pad 1 [WBO1_3V3] of J8
+WBO1_Ip;PTH pad E3 [WBO1_Ip] of M11;PTH pad 15 [WBO1_Ip] of J2
+WBO1_RESET;Pad W5 [WBO1_RESET] of M11 on F.Cu;PTH pad 4 [WBO1_RESET] of J8
+WBO1_Rtrim;PTH pad E4 [WBO1_Rtrim] of M11;PTH pad 16 [WBO1_Rtrim] of J2
+WBO1_SEL1;Pad J1 [WBO1_SEL1] of M11 on F.Cu;Pad J_GND1 [WBO1_SEL1] of M11 on F.Cu
+WBO1_SWCLK;Pad W7 [WBO1_SWCLK] of M11 on F.Cu;PTH pad 3 [WBO1_SWCLK] of J8
+WBO1_SWDIO;Pad W6 [WBO1_SWDIO] of M11 on F.Cu;PTH pad 2 [WBO1_SWDIO] of J8
+WBO1_Un;PTH pad E1 [WBO1_Un] of M11;PTH pad 13 [WBO1_Un] of J2
+WBO1_Vm;PTH pad E2 [WBO1_Vm] of M11;PTH pad 14 [WBO1_Vm] of J2
+WBO2_3V3;PTH pad 1 [WBO2_3V3] of J9;Pad W8 [WBO2_3V3] of M12 on F.Cu
+WBO2_Ip;PTH pad 20 [WBO2_Ip] of J2;PTH pad E3 [WBO2_Ip] of M12
+WBO2_RESET;PTH pad 4 [WBO2_RESET] of J9;Pad W5 [WBO2_RESET] of M12 on F.Cu
+WBO2_Rtrim;PTH pad 21 [WBO2_Rtrim] of J2;PTH pad E4 [WBO2_Rtrim] of M12
+WBO2_SEL2;Pad J2 [WBO2_SEL2] of M12 on F.Cu;Pad J_VCC2 [WBO2_SEL2] of M12 on F.Cu
+WBO2_SWCLK;PTH pad 3 [WBO2_SWCLK] of J9;Pad W7 [WBO2_SWCLK] of M12 on F.Cu
+WBO2_SWDIO;PTH pad 2 [WBO2_SWDIO] of J9;Pad W6 [WBO2_SWDIO] of M12 on F.Cu
+WBO2_Un;PTH pad 22 [WBO2_Un] of J2;PTH pad E1 [WBO2_Un] of M12
+WBO2_Vm;PTH pad 19 [WBO2_Vm] of J2;PTH pad E2 [WBO2_Vm] of M12
+nRESET;PTH pad 10 [nRESET] of J14;PTH pad 14 [nRESET] of J6
+nRESET;PTH pad N9 [nRESET] of M6;PTH pad 10 [nRESET] of J14

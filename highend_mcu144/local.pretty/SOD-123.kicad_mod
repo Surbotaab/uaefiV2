@@ -30,10 +30,6 @@
   (fp_line (start -0.35 0) (end 0.35 0.35) (layer "F.SilkS") (width 0.17) (tstamp da2a5f7e-1965-4562-8b21-a8f718321de8))
   (pad "1" smd roundrect (at -1.65 0) (size 0.9 1.2) (layers "F.Cu" "F.Paste" "F.Mask") (roundrect_rratio 0.1) (tstamp beeb1144-78e4-46e5-b39d-897e115e6471))
   (pad "2" smd roundrect (at 1.65 0) (size 0.9 1.2) (layers "F.Cu" "F.Paste" "F.Mask") (roundrect_rratio 0.1) (tstamp db0e3329-8a96-4f19-be9e-fbf1452d9e95))
-  (model ":hellen-one-models:SOD123F.STEP"
-    (offset (xyz 0 0 0))
-    (scale (xyz 1 1 1))
-    (rotate (xyz 0 0 0))
-  )
-)
 
+  (model "${KIPRJMOD}/models/SOD123.step" (offset (xyz 0 0 0)) (scale (xyz 1 1 1)) (rotate (xyz 0 0 0)))
+)

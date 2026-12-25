@@ -1,0 +1,7 @@
+epicEFI master.2026.12.24.MEGA144F7.2338122324
+BIN signatur samsvarer. SHA256 c3a4be6e3a2afc0c037488362045339b42e9364a7cf49c2854197766aad69ce5
+INI SHA256 455aa3ccf345fb9c30e9199aab1931bd01e65f7f1adf924d7fb9e8639991dad7
+Mangler [('ADC3_RES1', 'PF9'), ('ADC3_RES2', 'PF10'), ('ADC3_RES3', 'PF8')]
+GPPWM ['gppwm1_pin', 'gppwm2_pin', 'gppwm3_pin', 'gppwm4_pin']
+Ulike direkte utganger 43
+Samme ADC [('IN_TPS1', 'IN_TPS2', 'PA4'), ('IN_PPS1', 'IN_PPS2', 'PA3'), ('IN_IAT', 'IN_AT1', 'PC3'), ('IN_CLT', 'IN_AT2', 'PC2')]

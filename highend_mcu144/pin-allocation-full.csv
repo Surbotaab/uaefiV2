@@ -1,45 +1,45 @@
-Module terminal,Module signal,A3 net,MCU GPIO (where checked),Category,Endpoint,Validation status,Direct netlist connections
-E1,SPI2_SCK/CAN2_TX,SPI2_SCK_CAN2_TX,PB13,Power / reference / communication,J2.25/26 via CAN2; J15 option,"CAN2 TX default via R880; SPI2 alternate, not concurrent",J15.3; R880.1
-E2,SPI2_MISO,SPI2_MISO_DIN4,PB14,Alternate interface GPIO,J5.10 via Schmitt; J15 option,Hall4 slow digital default via R882; SPI2 alternate; EXTI14 conflict with Hall3,J15.4; R882.1
-E3,SPI2_MOSI,SPI2_MOSI_DIN5,PB15,Alternate interface GPIO,J5.11 via Schmitt; J15 option,Hall5 slow digital default via R883; SPI2 alternate; EXTI15 conflict with flex,J15.5; R883.1
-E4,SPI2_CS/CAN2_RX,SPI2_CS_CAN2_RX,PB12,Power / reference / communication,J2.25/26 via CAN2; J15 option,"CAN2 RX default via R881; SPI2 alternate, not concurrent",J15.6; R881.1
-E6,OUT_IO3,INJ11,PG14,Output / general IO,J1.11,Assigned; validate firmware and safe boot states,R404.2; U403.1
-E7,OUT_IO5,IGN9,PD2,Output / general IO,J2.9,Assigned; validate firmware and safe boot states,R209.1
-E8,OUT_IO1,INJ9,PD3,Output / general IO,J1.9,Assigned; validate firmware and safe boot states,R401.2; U402.1
-E9,OUT_IO6,IGN10,PG11,Output / general IO,J2.10,Assigned; validate firmware and safe boot states,R211.1
-E10,OUT_IO10,LS8,PG12,Output / general IO,J1.20,Assigned; validate firmware and safe boot states,R523.2; U521.3
-E11,OUT_IO9,LS7,PG13,Output / general IO,J1.19,Assigned; validate firmware and safe boot states,R522.2; U521.1
-E12,OUT_IO2,INJ10,PA9,Output / general IO,J1.10,Assigned; validate firmware and safe boot states,R405.2; U402.3
-E13,OUT_IO12,LS10,PA8,Output / general IO,J1.22,Assigned; validate firmware and safe boot states,R544.2; U542.3
-E14,OUT_PWM5,LS5,PC9,Output / general IO,J1.17,Assigned; validate firmware and safe boot states,R521.2; U522.1
-E15,OUT_PWM4,LS4,PC8,Output / general IO,J1.16,Assigned; validate firmware and safe boot states,R503.2; U501.3
-E16,OUT_PWM3,LS3,PC7,Output / general IO,J1.15,Assigned; validate firmware and safe boot states,R502.2; U501.1
-E17,OUT_PWM2,LS2,PC6,Output / general IO,J1.14,Assigned; validate firmware and safe boot states,R504.2; U502.3
-E18,OUT_INJ2,INJ2,PG8,Output / general IO,J1.2,Assigned; validate firmware and safe boot states,R303.2; U301.3
-E19,OUT_INJ1,INJ1,PG7,Output / general IO,J1.1,Assigned; validate firmware and safe boot states,R306.2; U301.1
-E20,OUT_IO13,LS11,PG6,Output / general IO,J1.23,Assigned; validate firmware and safe boot states,R542.2; U541.1
-E21,OUT_IO4,INJ12,PG5,Output / general IO,J1.12,Assigned; validate firmware and safe boot states,R402.2; U403.3
-E22,OUT_IO8,IGN12,PG4,Output / general IO,J2.12,Assigned; validate firmware and safe boot states,R219.1
-E23,OUT_IO7,IGN11,PG3,Output / general IO,J2.11,Assigned; validate firmware and safe boot states,R217.1
-E24,OUT_IO11,LS9,PG2,Output / general IO,J1.21,Assigned; validate firmware and safe boot states,R541.2; U542.1
-E25,OUT_PWM7,ETB1_PWM,PD15,Output / general IO,J4.1/2 via bridge,Assigned; validate firmware and safe boot states,P602.1; U601.12
-E26,OUT_PWM6,LS6,PD14,Output / general IO,J1.18,Assigned; validate firmware and safe boot states,R524.2; U522.3
-E27,OUT_PWM1,LS1,PD13,Output / general IO,J1.13,Assigned; validate firmware and safe boot states,R501.2; U502.1
-E28,OUT_PWM8,ETB2_PWM,PD12,Output / general IO,J4.3/4 via bridge,Assigned; validate firmware and safe boot states,P622.1; U621.12
-E29,OUT_INJ3,INJ3,PD11,Output / general IO,J1.3,Assigned; validate firmware and safe boot states,R301.2; U302.1
-E30,OUT_INJ4,INJ4,PD10,Output / general IO,J1.4,Assigned; validate firmware and safe boot states,R305.2; U302.3
-E31,OUT_INJ5,INJ5,PD9,Output / general IO,J1.5,Assigned; validate firmware and safe boot states,R304.2; U303.1
-E32,OUT_INJ6,INJ6,PF12,Output / general IO,J1.6,Assigned; validate firmware and safe boot states,R302.2; U303.3
-E33,OUT_INJ7,INJ7,PF13,Output / general IO,J1.7,Assigned; validate firmware and safe boot states,R406.2; U401.1
-E34,OUT_INJ8,INJ8,PF14,Output / general IO,J1.8,Assigned; validate firmware and safe boot states,R403.2; U401.3
+Module terminal,Module signal,P14 net,MCU GPIO (where checked),Category,Endpoint,Validation status,Direct netlist connections
+E1,SPI2_SCK/CAN2_TX,SPI2_SCK_CAN2_TX,PB13,Power / reference / communication,J2.11/12 via CAN2; J15 option,"CAN2 TX default via R880; SPI2 alternate, not concurrent",J15.3; R880.1
+E2,SPI2_MISO,SPI2_MISO_DIN4,PB14,Alternate interface GPIO,J5.10 via Schmitt; J15 option / VR1 option J5.26-27,"Hall4 slow digital default via R882; SPI2 alternate; EXTI14 conflict with Hall3 / alternative R901, isolate shared outputs",J15.4; R882.1; R901.2
+E3,SPI2_MOSI,SPI2_MOSI_DIN5,PB15,Alternate interface GPIO,J5.11 via Schmitt; J15 option / VR2 option J5.28-29,"Hall5 slow digital default via R883; SPI2 alternate; EXTI15 conflict with flex / alternative R902, isolate shared outputs",J15.5; R883.1; R902.2
+E4,SPI2_CS/CAN2_RX,SPI2_CS_CAN2_RX,PB12,Power / reference / communication,J2.11/12 via CAN2; J15 option,"CAN2 RX default via R881; SPI2 alternate, not concurrent",J15.6; R881.1
+E6,OUT_IO3,INJ11,PG14,Output / general IO,J1.25,Assigned; validate firmware and safe boot states,R402.2; U403.3
+E7,OUT_IO5,IGN9,PD2,Output / general IO,J2.7,Assigned; validate firmware and safe boot states,R209.1
+E8,OUT_IO1,INJ9,PD3,Output / general IO,J1.17,Assigned; validate firmware and safe boot states,R404.2; U403.1
+E9,OUT_IO6,IGN10,PG11,Output / general IO,J2.8,Assigned; validate firmware and safe boot states,R211.1
+E10,OUT_IO10,LS8,PG12,Output / general IO,J1.28,Assigned; validate firmware and safe boot states,R523.2; U521.3
+E11,OUT_IO9,LS7,PG13,Output / general IO,J1.29,Assigned; validate firmware and safe boot states,R522.2; U521.1
+E12,OUT_IO2,INJ10,PA9,Output / general IO,J1.9,Assigned; validate firmware and safe boot states,R405.2; U402.3
+E13,OUT_IO12,LS10,PA8,Output / general IO,J1.27,Assigned; validate firmware and safe boot states,R544.2; U542.3
+E14,OUT_PWM5,LS5,PC9,Output / general IO,J1.31,Assigned; validate firmware and safe boot states,R521.2; U522.1
+E15,OUT_PWM4,LS4,PC8,Output / general IO,J1.32,Assigned; validate firmware and safe boot states,R503.2; U501.3
+E16,OUT_PWM3,LS3,PC7,Output / general IO,J1.24,Assigned; validate firmware and safe boot states,R502.2; U501.1
+E17,OUT_PWM2,LS2,PC6,Output / general IO,J1.33,Assigned; validate firmware and safe boot states,R504.2; U502.3
+E18,OUT_INJ2,INJ2,PG8,Output / general IO,J1.8,Assigned; validate firmware and safe boot states,R401.2; U402.1
+E19,OUT_INJ1,INJ1,PG7,Output / general IO,J1.7,Assigned; validate firmware and safe boot states,R403.2; U401.3
+E20,OUT_IO13,LS11,PG6,Output / general IO,J1.26,Assigned; validate firmware and safe boot states,R542.2; U541.1
+E21,OUT_IO4,INJ12,PG5,Output / general IO,J1.6,Assigned; validate firmware and safe boot states,R406.2; U401.1
+E22,OUT_IO8,IGN12,PG4,Output / general IO,J2.17,Assigned; validate firmware and safe boot states,R219.1
+E23,OUT_IO7,IGN11,PG3,Output / general IO,J2.9,Assigned; validate firmware and safe boot states,R217.1
+E24,OUT_IO11,LS9,PG2,Output / general IO,J1.19,Assigned; validate firmware and safe boot states,R541.2; U542.1
+E25,OUT_PWM7,ETB1_PWM,PD15,Output / general IO,J4.4/5 via bridge,Assigned; validate firmware and safe boot states,P602.1; U601.12
+E26,OUT_PWM6,LS6,PD14,Output / general IO,J1.30,Assigned; validate firmware and safe boot states,R524.2; U522.3
+E27,OUT_PWM1,LS1,PD13,Output / general IO,J1.34,Assigned; validate firmware and safe boot states,R501.2; U502.1
+E28,OUT_PWM8,ETB2_PWM,PD12,Output / general IO,J4.9/10 via bridge,Assigned; validate firmware and safe boot states,P622.1; U621.12
+E29,OUT_INJ3,INJ3,PD11,Output / general IO,J1.5,Assigned; validate firmware and safe boot states,R302.2; U303.3
+E30,OUT_INJ4,INJ4,PD10,Output / general IO,J1.4,Assigned; validate firmware and safe boot states,R304.2; U303.1
+E31,OUT_INJ5,INJ5,PD9,Output / general IO,J1.3,Assigned; validate firmware and safe boot states,R305.2; U302.3
+E32,OUT_INJ6,INJ6,PF12,Output / general IO,J1.2,Assigned; validate firmware and safe boot states,R301.2; U302.1
+E33,OUT_INJ7,INJ7,PF13,Output / general IO,J1.1,Assigned; validate firmware and safe boot states,R303.2; U301.3
+E34,OUT_INJ8,INJ8,PF14,Output / general IO,J1.10,Assigned; validate firmware and safe boot states,R306.2; U301.1
 E35,IO6,PG_5VP_MCU_CANDIDATE,PD8,Output / general IO,J11 / J6,"Optional SPI3 CS2 or PG divider, mutually exclusive; both DNP",J6.18; R873.2; R876.1; R884.1
-E36,IO7,LS13,PF15,Output / general IO,J4.12,Assigned; validate firmware and safe boot states,R861.1; U860.1
-E38,V5A_SWITCHABLE,+5VA,,Power / reference / communication,Internal,Internal function; verify power budget or electrical interface,C701.2; M11.W1; M12.W1; M21.E4; M22.E4; M23.E1; M24.E1; M7.V1; U701.3
-E39,GNDA,GNDA,,Power / reference / communication,J3.31 / J3.32 / J3.33 / J3.34 / J5.16 / J5.17 / J5.18 / J5.19,Internal function; verify power budget or electrical interface,J3.31; J3.32; J3.33; J3.34; J5.16; J5.17; J5.18; J5.19
-G,GND,GND,,Power / reference / communication,J1.25 / J1.26 / J1.27 / J1.28 / J1.29 / J1.30 / J1.31 / J1.32 / J1.33 / J1.34 / J10.5 / J2.27 / J2.28 / J2.29 / J2.30 / J2.33 / J2.34 / J4.13 / J4.14 / J4.15 / J4.16 / J4.17 / J4.18 / J4.19 / J4.20 / J4.21 / J4.22 / J4.23 / J5.20 / J5.21 / J5.22 / J6.2 / J6.20 / J7.A1 / J7.A12 / J7.B1 / J7.B12 / J7.S1 / J8.5 / J9.5,Internal function; verify power budget or electrical interface,C101.2; C102.2; C103.2; C104.2; C105.2; C106.2; C201.2; C202.2; C203.2; C204.2; C205.2; C206.2; C601.1; C602.1; C603.1; C604.1; C605.1; C606.1; C607.1; C608.1; C609.1; C610.1; C611.1; C612.1; C613.1; C621.1; C622.1; C623.1; C624.1; C625.1; C626.1; C627.1; C628.1; C629.1; C630.1; C631.1; C632.1; C633.1; C701.1; C721.1; C722.1; C723.1; C724.1; C801.2; C811.2; C821.2; C831.2; C851.2; C852.2; C880.2; C881.2; D721.3; D801.2; D802.2; D811.2; D812.2; D821.2; D822.2; D831.2; D832.2; D880.2; J1.25; J1.26; J1.27; J1.28; J1.29; J1.30; J1.31; J1.32; J1.33; J1.34; J10.5; J11.2; J12.2; J13.2; J14.3; J14.5; J14.9; J15.2; J2.27; J2.28; J2.29; J2.30; J2.33; J2.34; J4.13; J4.14; J4.15; J4.16; J4.17; J4.18; J4.19; J4.20; J4.21; J4.22; J4.23; J5.20; J5.21; J5.22; J6.2; J6.20; J7.A1; J7.A12; J7.B1; J7.B12; J7.S1; J8.5; J9.5; M1.S1; M11.E6; M11.G; M12.E6; M12.G; M21.G; M22.G; M23.E2; M24.E2; M7.E1; R102.2; R104.2; R106.2; R108.2; R110.2; R112.2; R114.2; R116.2; R118.2; R120.2; R122.2; R124.2; R202.2; R204.2; R206.2; R208.2; R210.2; R212.2; R214.2; R216.2; R218.2; R220.2; R222.2; R224.2; R301.1; R302.1; R303.1; R304.1; R305.1; R306.1; R401.1; R402.1; R403.1; R404.1; R405.1; R406.1; R501.1; R502.1; R503.1; R504.1; R521.1; R522.1; R523.1; R524.1; R541.1; R542.1; R543.1; R544.1; R803.2; R813.2; R823.2; R833.2; R861.2; R874.2; R875.2; R884.2; U101.3; U102.3; U103.3; U201.3; U202.3; U203.3; U301.5; U301.7; U302.5; U302.7; U303.5; U303.7; U401.5; U401.7; U402.5; U402.7; U403.5; U403.7; U501.5; U501.7; U502.5; U502.7; U521.5; U521.7; U522.5; U522.7; U541.5; U541.7; U542.5; U542.7; U601.10; U601.13; U601.6; U601.8; U601.9; U621.10; U621.13; U621.6; U621.8; U621.9; U701.2; U721.1; U801.2; U802.2; U860.3; U860.5; U860.7; U880.3; U880.8; U881.2; U881.5
+E36,IO7,LS13,PF15,Output / general IO,J4.23,Assigned; validate firmware and safe boot states,R861.1; U860.1
+E38,V5A_SWITCHABLE,+5VA,,Power / reference / communication,Internal,Internal function; verify power budget or electrical interface,C701.2; M11.W1; M12.W1; M21.E4; M22.E4; M23.E1; M24.E1; M7.V1; U701.2
+E39,GNDA,GNDA,,Power / reference / communication,J3.31 / J3.32 / J3.33 / J3.34 / J4.13 / J4.24 / J5.16 / J5.17 / J5.18 / J5.19,Internal function; verify power budget or electrical interface,J3.31; J3.32; J3.33; J3.34; J4.13; J4.24; J5.16; J5.17; J5.18; J5.19
+G,GND,GND,,Power / reference / communication,J1.11 / J1.12 / J1.13 / J1.14 / J1.15 / J1.16 / J1.20 / J1.21 / J1.22 / J1.23 / J10.5 / J11.2 / J12.2 / J13.2 / J14.3 / J14.5 / J14.9 / J15.2 / J2.25 / J2.28 / J2.29 / J2.30 / J2.31 / J2.32 / J4.15 / J4.16 / J4.17 / J4.18 / J4.19 / J4.20 / J4.29 / J4.3 / J4.30 / J4.31 / J4.32 / J4.6 / J5.20 / J5.21 / J5.22 / J6.2 / J6.20 / J7.A1 / J7.A12 / J7.B1 / J7.B12 / J7.S1 / J8.5 / J9.5,Internal function; verify power budget or electrical interface,C101.2; C102.2; C103.2; C104.2; C105.2; C106.2; C201.2; C202.2; C203.2; C204.2; C205.2; C206.2; C601.1; C602.1; C603.1; C604.1; C605.1; C606.1; C607.1; C608.1; C609.1; C610.1; C611.1; C612.1; C613.1; C621.1; C622.1; C623.1; C624.1; C625.1; C626.1; C627.1; C628.1; C629.1; C630.1; C631.1; C632.1; C633.1; C701.1; C721.1; C722.1; C723.1; C724.1; C801.2; C811.2; C821.2; C831.2; C851.2; C852.2; C880.2; C881.2; C901.2; C902.2; C903.2; C904.2; D721.3; D801.2; D802.2; D811.2; D812.2; D821.2; D822.2; D831.2; D832.2; D880.2; J1.11; J1.12; J1.13; J1.14; J1.15; J1.16; J1.20; J1.21; J1.22; J1.23; J10.5; J11.2; J12.2; J13.2; J14.3; J14.5; J14.9; J15.2; J16.6; J17.6; J2.25; J2.28; J2.29; J2.30; J2.31; J2.32; J4.15; J4.16; J4.17; J4.18; J4.19; J4.20; J4.29; J4.3; J4.30; J4.31; J4.32; J4.6; J5.20; J5.21; J5.22; J6.2; J6.20; J7.A1; J7.A12; J7.B1; J7.B12; J7.S1; J8.5; J9.5; M1.S1; M11.E6; M11.G; M12.E6; M12.G; M21.G; M22.G; M23.E2; M24.E2; M7.E1; R102.2; R104.2; R106.2; R108.2; R110.2; R112.2; R114.2; R116.2; R118.2; R120.2; R122.2; R124.2; R202.2; R204.2; R206.2; R208.2; R210.2; R212.2; R214.2; R216.2; R218.2; R220.2; R222.2; R224.2; R301.1; R302.1; R303.1; R304.1; R305.1; R306.1; R401.1; R402.1; R403.1; R404.1; R405.1; R406.1; R501.1; R502.1; R503.1; R504.1; R521.1; R522.1; R523.1; R524.1; R541.1; R542.1; R543.1; R544.1; R803.2; R813.2; R823.2; R833.2; R861.2; R874.2; R875.2; R884.2; U101.3; U102.3; U103.3; U201.3; U202.3; U203.3; U301.5; U301.7; U302.5; U302.7; U303.5; U303.7; U401.5; U401.7; U402.5; U402.7; U403.5; U403.7; U501.5; U501.7; U502.5; U502.7; U521.5; U521.7; U522.5; U522.7; U541.5; U541.7; U542.5; U542.7; U601.10; U601.13; U601.6; U601.8; U601.9; U621.10; U621.13; U621.6; U621.8; U621.9; U701.3; U721.1; U801.2; U802.2; U860.3; U860.5; U860.7; U880.3; U880.8; U881.2; U881.5; U901.2; U902.2
 N1,USBID,RES_USBID,PA10,Service,J6.17 reserved USBID,Do not repurpose PA10; module USB protection,J6.17
-N2,USBM,USB-,PA11,USB,J7.A7 / J7.B7,"Device interface, validate USB-C, ESD and firmware",J7.A7; J7.B7; U880.2
-N3,USBP,USB+,PA12,USB,J7.A6 / J7.B6,"Device interface, validate USB-C, ESD and firmware",J7.A6; J7.B6; U880.1
+N2,USBM,USB-,PA11,USB,J7.A7 / J7.B7,"Device interface, validate USB-C, ESD and firmware",J7.A7; J7.B7; U880.1; U880.10
+N3,USBP,USB+,PA12,USB,J7.A6 / J7.B6,"Device interface, validate USB-C, ESD and firmware",J7.A6; J7.B6; U880.2; U880.9
 N4,VBUS,VBUS,,USB,J7 via R877,USB VBUS powers module through onboard Schottky; test USB-only,R877.2
 N5,BOOT0,RES_BOOT0,,Service,J6.15,Internal service connection DNP; not vehicle IO,J6.15
 N6,SWO,SWO,PB3 (shared SPI1 SCK),Service,J6 legacy service,"SWO shares onboard SPI1 SCK, do not enable concurrently",J6.13
@@ -52,43 +52,43 @@ N12,SPI3_MISO,SPI3_MISO,PC11,Shared bus,U721 / J11 / J6,SPI3 MISO; EGT and share
 N13,SPI3_MOSI,SPI3_MOSI,PC12,Shared bus,J11 / J6,SPI3 MOSI; EGT and shared bus firmware target verify,J11.5; J6.7
 N14,I2C_SCL,I2C_SCL,PB10,Shared bus,J12 / J6,I2C2 shared onboard barometer 0x5C; onboard pull-ups,J12.3; J6.3
 N15,I2C_SDA,I2C_SDA,PB11,Shared bus,J12 / J6,I2C2 shared onboard barometer 0x5C; onboard pull-ups,J12.4; J6.4
-N16,IO1,LS12,PD4,Output / general IO,J1.24,Assigned; validate firmware and safe boot states,R543.2; U541.3
-N17,UART2_TX,UART2_TX,PD5,UART / optional digital,J13 / J6 or J5.13,UART2 TX default; optional Hall7 via DNP R872,J13.3; J6.9; R872.2
-N18,UART2_RX,UART2_RX,PD6,UART / optional digital,J13 / J6 or J5.12,UART2 RX default; optional Hall6 via DNP R871; EXTI6 conflict with Hall cam,J13.4; J6.10; R871.2
-N19,IO2,ETB1_DIR,PD7,Output / general IO,J4.1/2 via bridge,Assigned; validate firmware and safe boot states,P601.1; U601.1
-N20,IO4,ETB2_DIR,PG9,Output / general IO,J4.3/4 via bridge,Assigned; validate firmware and safe boot states,P621.1; U621.1
-N21,IO3,ETB1_DIS,PG10,Output / general IO,J4.1/2 via bridge,Assigned; validate firmware and safe boot states,R601.1; U601.11
-N22,V33,+3.3V,,Power / reference / communication,J6.1,Internal function; verify power budget or electrical interface,C851.1; C852.1; J12.1; J13.1; J14.1; J15.1; J6.1; R601.2; R621.2; U601.2; U621.2; U801.5; U802.5
-N23,IO5,ETB2_DIS,PG15,Output / general IO,J4.3/4 via bridge,Assigned; validate firmware and safe boot states,R621.1; U621.11
+N16,IO1,LS12,PD4,Output / general IO,J1.18,Assigned; validate firmware and safe boot states,R543.2; U541.3
+N17,UART2_TX,UART2_TX,PD5,UART / optional digital,J13 / J6 or J5.13 / VR4 option J5.33-34,"UART2 TX default; optional Hall7 via DNP R872 / alternative R904, isolate shared outputs",J13.3; J6.9; R872.2; R904.2
+N18,UART2_RX,UART2_RX,PD6,UART / optional digital,J13 / J6 or J5.12 / VR3 option J5.31-32,"UART2 RX default; optional Hall6 via DNP R871; EXTI6 conflict with Hall cam / alternative R903, isolate shared outputs",J13.4; J6.10; R871.2; R903.2
+N19,IO2,ETB1_DIR,PD7,Output / general IO,J4.4/5 via bridge,Assigned; validate firmware and safe boot states,P601.1; U601.1
+N20,IO4,ETB2_DIR,PG9,Output / general IO,J4.9/10 via bridge,Assigned; validate firmware and safe boot states,P621.1; U621.1
+N21,IO3,ETB1_DIS,PG10,Output / general IO,J4.4/5 via bridge,Assigned; validate firmware and safe boot states,R601.1; U601.11
+N22,V33,+3.3V,,Power / reference / communication,J6.1,Internal function; verify power budget or electrical interface,C851.1; C852.1; C903.1; C904.1; J12.1; J13.1; J14.1; J15.1; J6.1; R601.2; R621.2; U601.2; U621.2; U801.5; U802.5; U901.5; U902.5
+N23,IO5,ETB2_DIS,PG15,Output / general IO,J4.9/10 via bridge,Assigned; validate firmware and safe boot states,R621.1; U621.11
 N24,UART8_RX,VR_CRANK,PE0,Power / reference / communication,J3.11/12 via VR,Crank alternate to Hall; EXTI0,M21.E3
 N25,UART8_TX,VR_CAM,PE1,Power / reference / communication,J3.13/14 via VR,Cam alternate to Hall; shares EXTI1 with Hall crank PB1,M22.E3
 N26,IN_VIGN,VIGN,PA5,Power / reference / communication,Internal,Internal function; verify power budget or electrical interface,M1.E3
-N27,VBAT,VBAT,,Power / reference / communication,Internal,Internal function; verify power budget or electrical interface,M1.E1
+N27,VBAT,VBAT,,Power / reference / communication,Internal,BT1/R911/D911 DNP until fault and voltage checks,M1.E1; D911.1
 N28,V33_SWITCHABLE,+3.3VA,,Power / reference / communication,Internal,Internal function; verify power budget or electrical interface,C722.2; C724.2; J11.1; M7.V2; R878.2; R879.2; U721.4
 N29,OUT_PWR_EN,PWR_EN,PE10,Power / reference / communication,Internal,Internal function; verify power budget or electrical interface,M1.E5
-N30,V5A_SWITCHABLE,+5VA,,Power / reference / communication,Internal,Internal function; verify power budget or electrical interface,C701.2; M11.W1; M12.W1; M21.E4; M22.E4; M23.E1; M24.E1; M7.V1; U701.3
+N30,V5A_SWITCHABLE,+5VA,,Power / reference / communication,Internal,Internal function; verify power budget or electrical interface,C701.2; M11.W1; M12.W1; M21.E4; M22.E4; M23.E1; M24.E1; M7.V1; U701.2
 N31,VCC,+5V_MCU,,Power / reference / communication,U881 output,MCU supply isolated from main +5V by reverse-current-blocking U881,C881.1; U881.3; U881.6
-N32,V33,+3.3V,,Power / reference / communication,J6.1,Internal function; verify power budget or electrical interface,C851.1; C852.1; J12.1; J13.1; J14.1; J15.1; J6.1; R601.2; R621.2; U601.2; U621.2; U801.5; U802.5
+N32,V33,+3.3V,,Power / reference / communication,J6.1,Internal function; verify power budget or electrical interface,C851.1; C852.1; C903.1; C904.1; J12.1; J13.1; J14.1; J15.1; J6.1; R601.2; R621.2; U601.2; U621.2; U801.5; U802.5; U901.5; U902.5
 S1,IN_D4,FLEX,PE15,Sensor input,J3.17,"Assigned; validate conditioning, scaling, calibration and firmware",J3.17
 S2,IN_D3,HALL3,PE14,Sensor input,J3.20,"Assigned; validate conditioning, scaling, calibration and firmware",J3.20
 S3,IN_D2,HALL2,PE13,Sensor input,J3.19,"Assigned; validate conditioning, scaling, calibration and firmware",J3.19
 S4,IN_D1,HALL1,PE12,Sensor input,J3.18,"Assigned; validate conditioning, scaling, calibration and firmware",J3.18
 S5,VREF2,VREF2,,Power / reference / communication,Internal,Internal function; verify power budget or electrical interface,M24.W2
 S6,IN_SENS4,IN_KNOCK2,PF6,Sensor input,J3.16 via knock,Candidate secondary knock; firmware/ADC3 verification needed,M24.E3
-S7,IN_SENS3,RES_IN_SENS3,PF5,Sensor input,J5.9,ADC3 hardware access; general-purpose ADC3 firmware acquisition not supported in shared mapping,J5.9
-S8,IN_SENS2,RES_IN_SENS2,PF4,Sensor input,J5.8,ADC3 hardware access; general-purpose ADC3 firmware acquisition not supported in shared mapping,J5.8
-S9,IN_SENS1,RES_IN_SENS1,PF3,Sensor input,J5.7,ADC3 hardware access; general-purpose ADC3 firmware acquisition not supported in shared mapping,J5.7
-S10,IN_AUX4,IN_AUX4,PC5 / PB2 (R131 option),Sensor input,J5.1,AUX4 PC5 and optional PB2 via R131; not independent GPIO,J5.1
+S7,IN_SENS3,IN_BUTTON3,PF5,Button input,J5.9,"Active high 5V via switch, GPIO no internal pull. M6 BOM override required. Verify input margins and firmware.",J5.9
+S8,IN_SENS2,IN_BUTTON2,PF4,Button input,J5.8,"Active high 5V via switch, GPIO no internal pull. M6 BOM override required. Verify input margins and firmware.",J5.8
+S9,IN_SENS1,IN_BUTTON1,PF3,Button input,J5.7,"Active high 5V via switch, GPIO no internal pull. M6 BOM override required. Verify input margins and firmware.",J5.7
+S10,IN_AUX4,IN_AUX4,PC5,Sensor input,J5.1,AUX4 PC5 only. R131 DNP,J5.1
 S11,IN_AUX3,IN_AUX3,PA7 / PE11,Sensor input,J3.26,AUX3 analog PA7 / digital PE11; same conditioned input,J3.26
 S12,IN_AUX2,IN_AUX2,PC4 / PE9,Sensor input,J3.25,AUX2 analog PC4 / digital PE9; same conditioned input,J3.25
 S13,IN_AUX1,IN_AUX1,PB0,Sensor input,J3.8,"Assigned; validate conditioning, scaling, calibration and firmware",J3.8
 S14,IN_RES2,ADC3_RES2,PF10,Sensor input,J5.5,ADC3 hardware access; general-purpose ADC3 firmware acquisition not supported in shared mapping,J5.5
 S15,IN_O2S2,RES_IN_O2S2,PA1,Sensor input,J5.3,"Assigned; validate conditioning, scaling, calibration and firmware",J5.3
-S16,IN_O2S,RES_IN_O2S,PA0 (R143/R145 option),Sensor input,J5.2,PA0 O2 versus CAN_WAKEUP option R143/R145; resolve physical module population before counting,J5.2
+S16,IN_O2S,RES_IN_O2S,PA0,Sensor input,J5.2,PA0 analog, fit R143 and omit R145. No CAN wakeup on PA0,J5.2
 S17,IN_RES1,ADC3_RES1,PF9,Sensor input,J5.4,ADC3 hardware access; general-purpose ADC3 firmware acquisition not supported in shared mapping,J5.4
 S18,IN_RES3,ADC3_RES3,PF8,Sensor input,J5.6,ADC3 hardware access; general-purpose ADC3 firmware acquisition not supported in shared mapping,J5.6
 S19,IN_MAP3,IN_MAP3,PA2,Sensor input,J3.9,"Assigned; validate conditioning, scaling, calibration and firmware",J3.9
-S20,IN_MAP2,MAP_INTERNAL,PC1,Sensor input,Internal,Internal MAP; not counted as external input,U701.1
+S20,IN_MAP2,MAP_INTERNAL,PC1,Sensor input,Internal,Internal MAP; not counted as external input,U701.4
 S21,IN_MAP1,IN_MAP1,PC0,Sensor input,J3.7,"Assigned; validate conditioning, scaling, calibration and firmware",J3.7
 S22,IN_CRANK,HALL_CRANK,PB1,Sensor input,J3.21,"Assigned; validate conditioning, scaling, calibration and firmware",J3.21
 S23,IN_KNOCK,IN_KNOCK1,PF7,Sensor input,J3.15 via knock,"Assigned; validate conditioning, scaling, calibration and firmware",M23.E3
@@ -103,21 +103,21 @@ S31,IN_PPS,IN_PPS1,PA3 (MUX),Sensor input,J3.3,PPS1 / PPS2 mux requires target s
 S32,IN_TPS2,IN_TPS2,PA4 (MUX),Sensor input,J3.2,TPS2 / TPS1 mux requires target support,J3.2
 S33,IN_PPS2,IN_PPS2,PA3 (MUX),Sensor input,J3.4,PPS2 / PPS1 mux requires target support,J3.4
 S35,VREF1,VREF1,,Power / reference / communication,Internal,Internal function; verify power budget or electrical interface,M23.W2
-W1,GNDA,GNDA,,Power / reference / communication,J3.31 / J3.32 / J3.33 / J3.34 / J5.16 / J5.17 / J5.18 / J5.19,Internal function; verify power budget or electrical interface,J3.31; J3.32; J3.33; J3.34; J5.16; J5.17; J5.18; J5.19
-W2,V5A_SWITCHABLE,+5VA,,Power / reference / communication,Internal,Internal function; verify power budget or electrical interface,C701.2; M11.W1; M12.W1; M21.E4; M22.E4; M23.E1; M24.E1; M7.V1; U701.3
+W1,GNDA,GNDA,,Power / reference / communication,J3.31 / J3.32 / J3.33 / J3.34 / J4.13 / J4.24 / J5.16 / J5.17 / J5.18 / J5.19,Internal function; verify power budget or electrical interface,J3.31; J3.32; J3.33; J3.34; J4.13; J4.24; J5.16; J5.17; J5.18; J5.19
+W2,V5A_SWITCHABLE,+5VA,,Power / reference / communication,Internal,Internal function; verify power budget or electrical interface,C701.2; M11.W1; M12.W1; M21.E4; M22.E4; M23.E1; M24.E1; M7.V1; U701.2
 W3,V33_REF,RES_V33_REF,,Power / reference / communication,J6.19,Internal function; verify power budget or electrical interface,J6.19
-W3a,BOOT1,RES_BOOT1,PB2 (R131 option),Service,J6.16,"BOOT1, can share AUX4 via R131; not independent GPIO",J6.16
-W4,IGN8,IGN8,PE6,Output / general IO,J2.8,Assigned; validate firmware and safe boot states,R203.1
-W5,IGN7,IGN7,PB9,Output / general IO,J2.7,Assigned; validate firmware and safe boot states,R201.1
-W6,IGN6,IGN6,PB8,Output / general IO,J2.6,Assigned; validate firmware and safe boot states,R119.1
-W7,IGN5,IGN5,PE2,Output / general IO,J2.5,Assigned; validate firmware and safe boot states,R117.1
-W8,IGN4,IGN4,PE3,Output / general IO,J2.4,Assigned; validate firmware and safe boot states,R111.1
-W9,IGN3,IGN3,PE4,Output / general IO,J2.3,Assigned; validate firmware and safe boot states,R109.1
-W10,IGN2,IGN2,PE5,Output / general IO,J2.2,Assigned; validate firmware and safe boot states,R103.1
-W11,IGN1,IGN1,PC13,Output / general IO,J2.1,Assigned; validate firmware and safe boot states,R101.1
+W3a,BOOT1,RES_BOOT1,PB2,Service,J6.16,"BOOT1 monitor only. R131 DNP",J6.16
+W4,IGN8,IGN8,PE6,Output / general IO,J2.6,Assigned; validate firmware and safe boot states,R203.1
+W5,IGN7,IGN7,PB9,Output / general IO,J2.5,Assigned; validate firmware and safe boot states,R201.1
+W6,IGN6,IGN6,PB8,Output / general IO,J2.4,Assigned; validate firmware and safe boot states,R119.1
+W7,IGN5,IGN5,PE2,Output / general IO,J2.3,Assigned; validate firmware and safe boot states,R117.1
+W8,IGN4,IGN4,PE3,Output / general IO,J2.2,Assigned; validate firmware and safe boot states,R111.1
+W9,IGN3,IGN3,PE4,Output / general IO,J2.1,Assigned; validate firmware and safe boot states,R109.1
+W10,IGN2,IGN2,PE5,Output / general IO,J2.10,Assigned; validate firmware and safe boot states,R103.1
+W11,IGN1,IGN1,PC13,Output / general IO,J2.18,Assigned; validate firmware and safe boot states,R101.1
 W11a,LED_RED,RES_LED_RED,PG0,Status,J10.1,Internal status header DNP; not independent engine IO,J10.1
 W11b,LED_GREEN,RES_LED_GREEN,PG1,Status,J10.2,Internal status header DNP; not independent engine IO,J10.2
 W11c,LED_BLUE,RES_LED_BLUE,PE7,Status,J10.3,Internal status header DNP; not independent engine IO,J10.3
 W11d,LED_YELLOW,RES_LED_YELLOW,PE8,Status,J10.4,Internal status header DNP; not independent engine IO,J10.4
-W12,CANH,CAN1H,PD1 TX via CAN,Power / reference / communication,J2.23,Internal function; verify power budget or electrical interface,J2.23; M11.W4; M12.W4
-W13,CANL,CAN1L,PD0 RX via CAN,Power / reference / communication,J2.24,Internal function; verify power budget or electrical interface,J2.24; M11.W3; M12.W3
+W12,CANH,CAN1H,PD1 TX via CAN,Power / reference / communication,J2.23 / J18.3,Internal function; verify power budget or electrical interface,J2.23; M11.W4; M12.W4; J18.3
+W13,CANL,CAN1L,PD0 RX via CAN,Power / reference / communication,J2.24 / J18.4,Internal function; verify power budget or electrical interface,J2.24; M11.W3; M12.W3; J18.4

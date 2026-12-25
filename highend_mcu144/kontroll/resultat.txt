@@ -1,0 +1,3 @@
+Host copper objects 5089 all objects 7971 named nets 276
+Cross-net ['GND', 'GNDA', 'WBO1_SEL1']
+Cross-net ['WBO2_3V3', 'WBO2_SEL2']

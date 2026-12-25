@@ -57,7 +57,7 @@
 					(hide yes)
 				)
 			)
-			(property "LCSC" "C377942"
+			(property "LCSC" "C222209"
 				(at 11.43 -2.54 0)
 				(effects
 					(font
@@ -1157,7 +1157,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C377942"
+		(property "LCSC" "C222209"
 			(at 137.16 67.31 0)
 			(effects
 				(font
@@ -1337,7 +1337,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C377942"
+		(property "LCSC" "C222209"
 			(at 137.16 93.98 0)
 			(effects
 				(font
@@ -1712,7 +1712,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C377942"
+		(property "LCSC" "C222209"
 			(at 137.16 123.19 0)
 			(effects
 				(font

@@ -1636,7 +1636,7 @@
 		)
 		(uuid "404eb115-9641-43a8-a156-534ecfdb16bc")
 	)
-	(text "16 external non-ADC3 candidates (4 mux pairs); 6 ADC3 reserve only."
+	(text "PF3-5 switches. PF8-10 excluded from analog inputs. Check MUX before ETB."
 		(at 20.0 185.0 0)
 		(effects
 			(font
@@ -1841,7 +1841,7 @@
 			)
 		)
 	)
-	(text "Firmware pin conflicts and module power limits: see firmware-compatibility.md."
+	(text "P14 firmware checks and pin conflicts - see README.md and Firmware_P14.csv."
 		(at 20.0 195.0 0)
 		(effects
 			(font

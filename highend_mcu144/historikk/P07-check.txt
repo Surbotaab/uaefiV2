@@ -1,0 +1,39 @@
+Unconnected 227
+GND 1
+GND 1
+GND 1
+GND 1
+IGN GND pad centres in F.Cu fill 42
+Tracks 668 vias 62 direction changes Counter({45: 405, 0: 51})
+All ETB motor output tracks verified to three pads each
+Segments by layer Counter({'F.Cu': 338, 'B.Cu': 330})
+Component count by layer and DNP Counter({('F.Cu', False): 148, ('B.Cu', False): 77, ('F.Cu', True): 27, ('B.Cu', True): 13})
+SMD pad side check OK
+GND between ETB outputs at 86.5 True
+GND between ETB outputs at 106.5 True
+In1.Cu 17403
+In2.Cu 17403
+F.Cu 28659
+B.Cu 24291
+1119 1119 265 set()
+Changed vs P06 Counter({'J5': 8})
+Models OK 220
+Holes [('H1', 5.5, 5.5), ('H2', 172.0, 5.5), ('H3', 5.5, 133.0), ('H4', 136.0, 133.0)]
+Vias Counter({'GND': 58, '+5VP': 4})
+Completely connected nets in selected group 91
+LS_OUT 13 17.922 26.643
+OUT_IGN 12 13.348 35.845
+OUT_INJ 12 17.4 36.112
+WBO 2 62.932 86.902
+EGT1 2 3.168 7.834
+GND fill In1.Cu 1
+GND fill In2.Cu 1
+GND fill F.Cu 1
+GND midpoints OUT_IGN 21.8 30 913 913 Counter()
+GND fill B.Cu 1
+GND midpoints OUT_INJ 124 136 1331 1331 Counter()
+GND midpoints LS_OUT 151 159 891 891 Counter()
+B.Cu GND between VR traces at 68.0525 131 / 131
+B.Cu GND between VR traces at 69.11749999999999 131 / 131
+B.Cu GND between VR traces at 70.18249999999999 131 / 131
+Selector destination, default DNP and buffer voltage checks OK

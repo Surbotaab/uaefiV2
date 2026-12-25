@@ -5,13 +5,13 @@
 	(uuid "de38303a-3199-400a-9459-8d7096153ae9")
 	(paper "A4")
 	(title_block
-		(title "Onboard MAP - original uaEFI 4 bar circuit")
+		(title "Onboard MAP - NXP MPXHZ6400AC6T1")
 		(date "2026-12-22")
 		(rev "A2 - draft")
 		(company "AdaptiveEFI")
 	)
 	(lib_symbols
-		(symbol "HighEnd_Drivers:MPXH6400_MAP"
+		(symbol "HighEnd_Drivers:MPXHZ6400AC6T1"
 			(pin_names
 				(offset 0.762)
 			)
@@ -26,7 +26,7 @@
 					)
 				)
 			)
-			(property "Value" "MPX4{slash}MPXH6400_MAP"
+			(property "Value" "MPXHZ6400AC6T1"
 				(at 3.81 -10.16 0)
 				(effects
 					(font
@@ -34,7 +34,7 @@
 					)
 				)
 			)
-			(property "Footprint" "HighEnd_Connector:MPX-4_MAP"
+			(property "Footprint" "HighEnd_Connector:NXP_1317A"
 				(at 0 0 0)
 				(effects
 					(font
@@ -61,10 +61,10 @@
 					(hide yes)
 				)
 			)
-			(symbol "MPXH6400_MAP_0_1"
+			(symbol "MPXHZ6400AC6T1_0_1"
 				(rectangle
 					(start -2.54 7.62)
-					(end 10.16 -7.62)
+					(end 10.16 -12.7)
 					(stroke
 						(width 0)
 						(type default)
@@ -74,7 +74,7 @@
 					)
 				)
 			)
-			(symbol "MPXH6400_MAP_1_1"
+			(symbol "MPXHZ6400AC6T1_1_1"
 				(pin passive line
 					(at -8.89 6.35 0)
 					(length 6.35)
@@ -85,7 +85,7 @@
 							)
 						)
 					)
-					(number "1"
+					(number "4"
 						(effects
 							(font
 								(size 1.524 1.524)
@@ -103,7 +103,7 @@
 							)
 						)
 					)
-					(number "2"
+					(number "3"
 						(effects
 							(font
 								(size 1.524 1.524)
@@ -114,14 +114,14 @@
 				(pin passive line
 					(at -8.89 1.27 0)
 					(length 6.35)
-					(name "VCC"
+					(name "VS"
 						(effects
 							(font
 								(size 1.524 1.524)
 							)
 						)
 					)
-					(number "3"
+					(number "2"
 						(effects
 							(font
 								(size 1.524 1.524)
@@ -132,14 +132,14 @@
 				(pin passive line
 					(at -8.89 -1.27 0)
 					(length 6.35)
-					(name "V1"
+					(name "NC"
 						(effects
 							(font
 								(size 1.524 1.524)
 							)
 						)
 					)
-					(number "4"
+					(number "1"
 						(effects
 							(font
 								(size 1.524 1.524)
@@ -150,7 +150,7 @@
 				(pin passive line
 					(at -8.89 -3.81 0)
 					(length 6.35)
-					(name "V2"
+					(name "NC"
 						(effects
 							(font
 								(size 1.524 1.524)
@@ -168,7 +168,7 @@
 				(pin passive line
 					(at -8.89 -6.35 0)
 					(length 6.35)
-					(name "V_EX"
+					(name "NC"
 						(effects
 							(font
 								(size 1.524 1.524)
@@ -176,6 +176,42 @@
 						)
 					)
 					(number "6"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -8.89 -8.89 0)
+					(length 6.35)
+					(name "NC"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -8.89 -11.43 0)
+					(length 6.35)
+					(name "NC"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+					(number "8"
 						(effects
 							(font
 								(size 1.524 1.524)
@@ -566,7 +602,9 @@
 		(color 0 0 0 0)
 		(uuid "fdbe7894-3304-4403-99ac-5196c6d2ec2a")
 	)
-	(no_connect
+	(no_connect (at 154.94 99.06) (uuid "db20bfe5-3f6f-46cc-9713-14fae7f1ba66"))
+(no_connect (at 154.94 101.6) (uuid "234577ef-a465-42a5-93de-3ea993bca8c9"))
+(no_connect
 		(at 154.94 91.44)
 		(uuid "77355a19-1811-42d9-849d-2ce4601fb1ec")
 	)
@@ -889,7 +927,7 @@
 		)
 	)
 	(symbol
-		(lib_id "HighEnd_Drivers:MPXH6400_MAP")
+		(lib_id "HighEnd_Drivers:MPXHZ6400AC6T1")
 		(at 146.05 90.17 0)
 		(mirror y)
 		(unit 1)
@@ -907,7 +945,7 @@
 				)
 			)
 		)
-		(property "Value" "MPX4/MPXH6400_MAP"
+		(property "Value" "MPXHZ6400AC6T1"
 			(at 142.24 80.01 0)
 			(effects
 				(font
@@ -915,7 +953,7 @@
 				)
 			)
 		)
-		(property "Footprint" "HighEnd_Connector:MPX-4_MAP"
+		(property "Footprint" "HighEnd_Connector:NXP_1317A"
 			(at 146.05 90.17 0)
 			(effects
 				(font
@@ -969,7 +1007,9 @@
 		(pin "6"
 			(uuid "9a460a80-da10-47ed-a0c9-d63579fa63f4")
 		)
-		(instances
+		(pin "7" (uuid "1add53aa-438d-4c05-9dc3-c44a5959918d"))
+(pin "8" (uuid "22da61ba-8b50-4c3a-a31c-daa43e196139"))
+(instances
 			(project "highend_mcu144"
 				(path "/11b4d32f-974a-4cca-8a7a-6d2fb8175939/48d17bbf-9bf6-4cfc-b4e2-3b45fc7184ae/2fdf46cd-4351-41e3-a530-017ebe009861"
 					(reference "U701")

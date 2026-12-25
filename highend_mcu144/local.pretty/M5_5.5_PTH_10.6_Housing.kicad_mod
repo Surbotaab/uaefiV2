@@ -1,0 +1,6 @@
+(footprint "M5_5.5_PTH_10.6_Housing" (version 20240108)(generator "pcbnew")(layer "F.Cu")
+(attr through_hole board_only exclude_from_pos_files exclude_from_bom)
+(fp_circle (center 0 0) (end 5.5 0) (stroke (width 0.05) (type solid)) (fill none) (layer "F.CrtYd"))
+(fp_circle (center 0 0) (end 5.5 0) (stroke (width 0.05) (type solid)) (fill none) (layer "B.CrtYd"))
+(pad "1" thru_hole circle (at 0 0) (size 10.6 10.6) (drill 5.5) (layers "*.Cu" "*.Mask") (clearance 0.4) (solder_mask_margin 0.05))
+)

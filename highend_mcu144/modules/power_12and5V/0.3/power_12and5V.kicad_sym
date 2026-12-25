@@ -32,7 +32,7 @@
         (name "VIGN" (effects (font (size 1.27 1.27))))
         (number "E3" (effects (font (size 1.27 1.27))))
       )
-      (pin passive line (at 40.64 -12.7 180) (length 7.62)
+      (pin power_out line (at 40.64 -12.7 180) (length 7.62)
         (name "V5" (effects (font (size 1.27 1.27))))
         (number "E4" (effects (font (size 1.27 1.27))))
       )

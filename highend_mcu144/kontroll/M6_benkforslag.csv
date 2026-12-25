@@ -1,0 +1,62 @@
+﻿Referanse;P14;P14 LCSC;Benkforslag;LCSC forslag;Funksjon og forbehold
+M6_R103;10k;C25744;DNP;;PB14/PB15 • fjern VCC-opptrekk mot 3,3 V-logikk. Sjekk hvilenivå med valgt kilde.
+M6_R105;10k;C25744;DNP;;PB14/PB15 • fjern VCC-opptrekk mot 3,3 V-logikk. Sjekk hvilenivå med valgt kilde.
+M6_R201;680k;C163456;DNP;;TPS og PPS • kun 680 kΩ nedtrekk etter mønster fra Hellen154
+M6_R202;680k;C163456;DNP;;TPS og PPS • kun 680 kΩ nedtrekk etter mønster fra Hellen154
+M6_R203;680k;C163456;DNP;;TPS og PPS • kun 680 kΩ nedtrekk etter mønster fra Hellen154
+M6_R204;680k;C163456;DNP;;TPS og PPS • kun 680 kΩ nedtrekk etter mønster fra Hellen154
+M6_C200;1n;C1523;10n;C15195;Like filtre på TPS og PPS ved MUX-varianten. Sjekk tidsrespons.
+M6_C201;1n;C1523;10n;C15195;Like filtre på TPS og PPS ved MUX-varianten. Sjekk tidsrespons.
+M6_C203;1n;C1523;10n;C15195;Like filtre på TPS og PPS ved MUX-varianten. Sjekk tidsrespons.
+M6_R214;4.7k;C25900;DNP;;AT2, CLT, AT1, IAT • behold 4,7 kΩ opp for NTC mot GNDA
+M6_R215;4.7k;C25900;DNP;;AT2, CLT, AT1, IAT • behold 4,7 kΩ opp for NTC mot GNDA
+M6_R216;4.7k;C25900;DNP;;AT2, CLT, AT1, IAT • behold 4,7 kΩ opp for NTC mot GNDA
+M6_R217;4.7k;C25900;DNP;;AT2, CLT, AT1, IAT • behold 4,7 kΩ opp for NTC mot GNDA
+M6_C204;100n;C1525;10n;C15195;NTC • referanseverdi Hellen154. 100 nF kan beholdes etter støytest.
+M6_C205;100n;C1525;10n;C15195;NTC • referanseverdi Hellen154. 100 nF kan beholdes etter støytest.
+M6_C206;100n;C1525;10n;C15195;NTC • referanseverdi Hellen154. 100 nF kan beholdes etter støytest.
+M6_C207;100n;C1525;10n;C15195;NTC • referanseverdi Hellen154. 100 nF kan beholdes etter støytest.
+M6_R136;10k;C25744;DNP;;Hall 1–3 og flex • ved åpen kollektor, fjern nedtrekk
+M6_R137;10k;C25744;DNP;;Hall 1–3 og flex • ved åpen kollektor, fjern nedtrekk
+M6_R138;10k;C25744;DNP;;Hall 1–3 og flex • ved åpen kollektor, fjern nedtrekk
+M6_R139;10k;C25744;DNP;;Hall 1–3 og flex • ved åpen kollektor, fjern nedtrekk
+M6_R124;10k;C25744;4.7k;C25900;Hall 1–3 og flex • kun ved åpen kollektor mot 5 V. Kontroller giver og strøm.
+M6_R126;10k;C25744;4.7k;C25900;Hall 1–3 og flex • kun ved åpen kollektor mot 5 V. Kontroller giver og strøm.
+M6_R132;10k;C25744;4.7k;C25900;Hall 1–3 og flex • kun ved åpen kollektor mot 5 V. Kontroller giver og strøm.
+M6_R135;10k;C25744;4.7k;C25900;Hall 1–3 og flex • kun ved åpen kollektor mot 5 V. Kontroller giver og strøm.
+M6_R223;4.7k;C25900;DNP;;VSS, Hall kam og veiv • ved åpen kollektor
+M6_R224;4.7k;C25900;DNP;;VSS, Hall kam og veiv • ved åpen kollektor
+M6_R226;680k;C163456;DNP;;VSS, Hall kam og veiv • ved åpen kollektor
+M6_R222;680k;C163456;4.7k;C25900;Hall veiv • ved åpen kollektor. Bekreft 5 V og inngangsterskel.
+M6_C208;10n;C15195;1n;C1523;VSS, kam og veiv • mål flanker og støy ved maks pulsrate
+M6_C209;10n;C15195;1n;C1523;VSS, kam og veiv • mål flanker og støy ved maks pulsrate
+M6_C211;10n;C15195;1n;C1523;VSS, kam og veiv • mål flanker og støy ved maks pulsrate
+M6_R221;680k;C163456;DNP;;Bank 1 og 2 • samme svake nedtrekk, kontroller bias og forsterkning
+M6_R262;680k;C163456;DNP;;Bank 1 og 2 • samme svake nedtrekk, kontroller bias og forsterkning
+M6_C210;10n;C15195;1n;C1523;Bank 1 og 2 • matche inngangsfilter før frekvenssveip, se rapport
+M6_C233;100n;C1525;1n;C1523;Bank 1 og 2 • matche inngangsfilter før frekvenssveip, se rapport
+M6_R228;10k;C25744;DNP;;MAP1–3 • unngå 10 kΩ opp og ned samtidig
+M6_R229;10k;C25744;DNP;;MAP1–3 • unngå 10 kΩ opp og ned samtidig
+M6_R230;10k;C25744;DNP;;MAP1–3 • unngå 10 kΩ opp og ned samtidig
+M6_R232;10k;C25744;680k;C163456;MAP1–3 • kontroller lineæritet og kildelast
+M6_R233;10k;C25744;680k;C163456;MAP1–3 • kontroller lineæritet og kildelast
+M6_R234;10k;C25744;680k;C163456;MAP1–3 • kontroller lineæritet og kildelast
+M6_R246;10k;C25744;DNP;;AUX1–4 • spenningssignal. Ingen ekstern pull-up forutsatt.
+M6_R247;10k;C25744;DNP;;AUX1–4 • spenningssignal. Ingen ekstern pull-up forutsatt.
+M6_R248;10k;C25744;DNP;;AUX1–4 • spenningssignal. Ingen ekstern pull-up forutsatt.
+M6_R249;10k;C25744;DNP;;AUX1–4 • spenningssignal. Ingen ekstern pull-up forutsatt.
+M6_R250;10k;C25744;680k;C163456;AUX1–4 • samme prinsipp som 862 for TPS2 og PPS2
+M6_R251;10k;C25744;680k;C163456;AUX1–4 • samme prinsipp som 862 for TPS2 og PPS2
+M6_R252;10k;C25744;680k;C163456;AUX1–4 • samme prinsipp som 862 for TPS2 og PPS2
+M6_R253;10k;C25744;680k;C163456;AUX1–4 • samme prinsipp som 862 for TPS2 og PPS2
+M6_C225;1n;C1523;10n;C15195;AUX • ved analoge sensorsignaler og evt. sekundærspor
+M6_C226;1n;C1523;10n;C15195;AUX • ved analoge sensorsignaler og evt. sekundærspor
+M6_C227;1n;C1523;10n;C15195;AUX • ved analoge sensorsignaler og evt. sekundærspor
+M6_C228;1n;C1523;10n;C15195;AUX • ved analoge sensorsignaler og evt. sekundærspor
+M6_R238;680k;C163456;DNP;;O2S og O2S2 som vanlige spenningsinnganger
+M6_R239;680k;C163456;DNP;;O2S og O2S2 som vanlige spenningsinnganger
+M6_C217;100n;C1525;10n;C15195;O2S og O2S2 • ved spenningsinngang
+M6_C218;100n;C1525;10n;C15195;O2S og O2S2 • ved spenningsinngang
+M6_R259;680k;C163456;DNP;;Aktiv høy knapp • behold 10 kΩ ned. Test nivå, feil og støy.
+M6_R260;680k;C163456;DNP;;Aktiv høy knapp • behold 10 kΩ ned. Test nivå, feil og støy.
+M6_R261;680k;C163456;DNP;;Aktiv høy knapp • behold 10 kΩ ned. Test nivå, feil og støy.

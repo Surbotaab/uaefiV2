@@ -1981,7 +1981,7 @@
 					)
 				)
 			)
-			(pin passive line
+			(pin power_out line
 				(at 62.23 -157.48 180)
 				(length 7.62)
 				(name "V5A_SWITCHABLE"
@@ -2377,7 +2377,7 @@
 					)
 				)
 			)
-			(pin passive line
+			(pin power_out line
 				(at 62.23 -152.4 180)
 				(length 7.62)
 				(name "V33"
@@ -2485,7 +2485,7 @@
 					)
 				)
 			)
-			(pin passive line
+			(pin power_out line
 				(at 62.23 -149.86 180)
 				(length 7.62)
 				(name "V33_SWITCHABLE"

@@ -2051,7 +2051,7 @@
 						)
 					)
 				)
-				(pin passive line
+				(pin power_out line
 					(at 62.23 -157.48 180)
 					(length 7.62)
 					(name "V5A_SWITCHABLE"
@@ -2447,7 +2447,7 @@
 						)
 					)
 				)
-				(pin passive line
+				(pin power_out line
 					(at 62.23 -152.4 180)
 					(length 7.62)
 					(name "V33"
@@ -2555,7 +2555,7 @@
 						)
 					)
 				)
-				(pin passive line
+				(pin power_out line
 					(at 62.23 -149.86 180)
 					(length 7.62)
 					(name "V33_SWITCHABLE"
@@ -4491,7 +4491,7 @@
 						)
 					)
 				)
-				(pin passive line
+				(pin power_out line
 					(at 40.64 -12.7 180)
 					(length 7.62)
 					(name "V5"
@@ -5707,7 +5707,7 @@
 		)
 		(uuid "8552496e-8967-468b-84c5-771bdcf42944")
 	)
-	(global_label "OUT_INJ1"
+	(global_label "OUT_INJ8"
 		(shape passive)
 		(at 36.83 97.79 180)
 		(effects
@@ -5738,7 +5738,7 @@
 		)
 		(uuid "bb81222a-216a-40d4-bc76-9d784355d048")
 	)
-	(global_label "INJ1"
+	(global_label "INJ8"
 		(shape passive)
 		(at 77.47 97.79 0)
 		(effects
@@ -5769,7 +5769,7 @@
 		)
 		(uuid "ae16af90-3265-44b1-a98f-02d19e4ad1d9")
 	)
-	(global_label "OUT_INJ2"
+	(global_label "OUT_INJ7"
 		(shape passive)
 		(at 36.83 100.33 180)
 		(effects
@@ -5800,7 +5800,7 @@
 		)
 		(uuid "4c837ad7-fe6c-432d-859e-55dbf5c85c59")
 	)
-	(global_label "INJ2"
+	(global_label "INJ7"
 		(shape passive)
 		(at 77.47 100.33 0)
 		(effects
@@ -5831,7 +5831,7 @@
 		)
 		(uuid "5b5e768b-259b-4355-849c-0ee4e594e5a7")
 	)
-	(global_label "OUT_INJ3"
+	(global_label "OUT_INJ6"
 		(shape passive)
 		(at 36.83 102.87 180)
 		(effects
@@ -5862,7 +5862,7 @@
 		)
 		(uuid "c10a4104-2485-4cf4-acb7-f0bb2844c9d7")
 	)
-	(global_label "INJ3"
+	(global_label "INJ6"
 		(shape passive)
 		(at 77.47 102.87 0)
 		(effects
@@ -5893,7 +5893,7 @@
 		)
 		(uuid "8118fc08-fe63-47e4-af21-bb210513a3c0")
 	)
-	(global_label "OUT_INJ4"
+	(global_label "OUT_INJ5"
 		(shape passive)
 		(at 36.83 105.41 180)
 		(effects
@@ -5924,7 +5924,7 @@
 		)
 		(uuid "8c9c1616-6e88-45fb-9762-307ac074d2da")
 	)
-	(global_label "INJ4"
+	(global_label "INJ5"
 		(shape passive)
 		(at 77.47 105.41 0)
 		(effects
@@ -5955,7 +5955,7 @@
 		)
 		(uuid "136b0536-df7b-4bd7-861a-f2b5b4f4d2ed")
 	)
-	(global_label "OUT_INJ5"
+	(global_label "OUT_INJ4"
 		(shape passive)
 		(at 36.83 107.95 180)
 		(effects
@@ -5986,7 +5986,7 @@
 		)
 		(uuid "ceae28b2-62b3-467d-9dc8-3ced7d22bfd8")
 	)
-	(global_label "INJ5"
+	(global_label "INJ4"
 		(shape passive)
 		(at 77.47 107.95 0)
 		(effects
@@ -6017,7 +6017,7 @@
 		)
 		(uuid "144c8bae-db93-4e95-aa0e-f0f0c2affbd0")
 	)
-	(global_label "OUT_INJ6"
+	(global_label "OUT_INJ3"
 		(shape passive)
 		(at 36.83 110.49 180)
 		(effects
@@ -6048,7 +6048,7 @@
 		)
 		(uuid "4b04488d-d1d0-4521-b80b-c6d3eda789e4")
 	)
-	(global_label "INJ6"
+	(global_label "INJ3"
 		(shape passive)
 		(at 77.47 110.49 0)
 		(effects
@@ -6236,7 +6236,7 @@
 		)
 		(uuid "3846cdf2-dc8c-42f4-a0f1-2e8cf6941faf")
 	)
-	(global_label "OUT_INJ7"
+	(global_label "OUT_INJ12"
 		(shape passive)
 		(at 36.83 128.27 180)
 		(effects
@@ -6267,7 +6267,7 @@
 		)
 		(uuid "20b5e3a3-bc28-4e99-86d5-50f64ebea1ed")
 	)
-	(global_label "INJ7"
+	(global_label "INJ12"
 		(shape passive)
 		(at 77.47 128.27 0)
 		(effects
@@ -6298,7 +6298,7 @@
 		)
 		(uuid "8d9b1a89-fb1d-4d35-a867-05e5f20b9066")
 	)
-	(global_label "OUT_INJ8"
+	(global_label "OUT_INJ1"
 		(shape passive)
 		(at 36.83 130.81 180)
 		(effects
@@ -6329,7 +6329,7 @@
 		)
 		(uuid "73783cab-b55e-47b7-b4f1-5ce2d753ceaf")
 	)
-	(global_label "INJ8"
+	(global_label "INJ1"
 		(shape passive)
 		(at 77.47 130.81 0)
 		(effects
@@ -6360,7 +6360,7 @@
 		)
 		(uuid "0a2232c7-fb7c-4d28-99b7-2c882d05ca82")
 	)
-	(global_label "OUT_INJ9"
+	(global_label "OUT_INJ2"
 		(shape passive)
 		(at 36.83 133.35 180)
 		(effects
@@ -6391,7 +6391,7 @@
 		)
 		(uuid "d4a24d54-2970-4d44-9f4a-899ee3114ae9")
 	)
-	(global_label "INJ9"
+	(global_label "INJ2"
 		(shape passive)
 		(at 77.47 133.35 0)
 		(effects
@@ -6484,7 +6484,7 @@
 		)
 		(uuid "32d48fd0-1d74-42d5-819e-4aa0eb1bc74f")
 	)
-	(global_label "OUT_INJ11"
+	(global_label "OUT_INJ9"
 		(shape passive)
 		(at 36.83 138.43 180)
 		(effects
@@ -6515,7 +6515,7 @@
 		)
 		(uuid "2f62dc30-9253-4110-b834-9479fb1ae897")
 	)
-	(global_label "INJ11"
+	(global_label "INJ9"
 		(shape passive)
 		(at 77.47 138.43 0)
 		(effects
@@ -6546,7 +6546,7 @@
 		)
 		(uuid "78d742ce-8d9c-401f-98fb-1d332d5afffd")
 	)
-	(global_label "OUT_INJ12"
+	(global_label "OUT_INJ11"
 		(shape passive)
 		(at 36.83 140.97 180)
 		(effects
@@ -6577,7 +6577,7 @@
 		)
 		(uuid "f099a8f8-a9a5-4598-8c6d-d64c2f002a98")
 	)
-	(global_label "INJ12"
+	(global_label "INJ11"
 		(shape passive)
 		(at 77.47 140.97 0)
 		(effects
@@ -9896,7 +9896,7 @@
 		)
 		(uuid "3aea5114-016f-4537-9335-90dbaeef77ad")
 	)
-	(global_label "RES_IN_SENS3"
+	(global_label "IN_BUTTON3"
 		(shape passive)
 		(at 144.78 215.9 180)
 		(effects
@@ -9927,7 +9927,7 @@
 		)
 		(uuid "0d0df15d-e59c-4643-aedb-da2deaafcd97")
 	)
-	(global_label "RES_IN_SENS2"
+	(global_label "IN_BUTTON2"
 		(shape passive)
 		(at 144.78 213.36 180)
 		(effects
@@ -9958,7 +9958,7 @@
 		)
 		(uuid "b6fff36a-22bf-4667-846f-17cd2e246a97")
 	)
-	(global_label "RES_IN_SENS1"
+	(global_label "IN_BUTTON1"
 		(shape passive)
 		(at 144.78 210.82 180)
 		(effects
