@@ -1,6 +1,42 @@
+# AdaptiveEFI Premium MCU144 • P18 • CAN-skjerm
+
+[Pinout P18](Pinout_P18.csv) · [Hovedkort P18](Hovedkort_P18.csv) · [Skjema for skjerm og service](SERVICE.kicad_sch)
+
+Under utvikling. Eldre pinout, bilder og produksjonsfiler gjelder tidligere revisjoner. Kortet er fortsatt 178 × 139 mm med 1,6 mm tykkelse. J7 og J19 deler USB uten velger. Bruk én USB-vert om gangen.
+
+## J18 • KEFA KF128-2.54-8P • C474926
+
+Sett fra komponentsiden med J7 øverst, fra venstre mot høyre. Første pad har avrundede hjørner. Kontakten er flyttet fra P17. Skruer er tilgjengelige fra toppen. Verifiser kabelinnføring og verktøyplass mot hus og montert skjerm.
+
+| Pinne | Nett | Bruk |
+|---|---|---|
+| 1 | DISP_12V_FUSED | Uregulert fra J5.30 til skjerm med egen 12 V-inngang |
+| 2 | GND | Retur for pinne 1 |
+| 3 | 5V_DISPLAY | Egen 5 V-utgang fra U950 |
+| 4 | GND | Retur for pinne 3 |
+| 5 | CAN1H | CAN 1 høy |
+| 6 | CAN1L | CAN 1 lav |
+| 7 | CAN2H | CAN 2 høy |
+| 8 | CAN2L | CAN 2 lav |
+
+Bruk 1–2 til den beskrevne 5″-varianten med 12 V-regulator eller 3–4 til 7″ med 5 V-inngang. Bekreft spenningsområdet på faktisk skjerm før tilkobling. Begge utgangene er aktive samtidig. Koble aldri 1 og 3 sammen. Velg ett CAN-par til skjermens innebygde transceiver. Bussene deles med J2. Kontroller endeterminering inkludert eventuell terminering på Waveshare-kortet. Hold avgreningen kort og tvinn H/L.
+
+**J5.30 krever tenningsstyrt, separat sikret forsyning med eksternt vern mot polvending og transienter.** Pinne 1 følger inngangen direkte. Det er ikke lagt inn nytt lokalt inngangsvern. Retur går til GND. Ingen kobling til sensorforsyningen eller USB VBUS.
+
+## U950 og verifikasjon
+
+U950 bruker samme LMR14020 som M1, med egen SS34 og 10 µH spole. 68 kΩ og 12 kΩ gir nominelt 5 V ved 0,75 V referanse. 33 kΩ setter frekvensen nær 750 kHz. 100 nF fra BOOT til SW, 10 nF på SS. Egen krets holder skjermlasten utenfor ECU-ens 5 V-regulator. Se [TI datablad](https://www.ti.com/lit/ds/symlink/lmr14020.pdf). Målet er 1,5 A. Dette er ingen verifisert kontinuerlig strømgrense.
+
+- Kontroller komponenttegninger, loddepasta og polaritet på lokale footprint før bestilling. Velg eksakte deler for C952–C955 etter kontroll av effektiv kapasitans ved driftsspenning og temperatur.
+- Belast først med elektronisk last. Mål oppstart, rippel, spenningsfall, lastsprang og temperatur i lukket hus. Kontroller deretter med full bakbelysning, aktiv Wi-Fi på ESP32 og reell oppstartsstrøm. Verifiser oppførsel ved startmotorbruk, feil og bortfall av J5.30.
+- Kontroller begge CAN-busser og WBO-støy med skjerm av og på. Lokale WBO-baner er lagt om ved J18. Hellen-modulene må kontrolleres også etter utlegging av interne komponenter og kobber.
+- KiCad 8-filformat kontrollert med KiCad CLI 10. 1 173 pinnetilkoblinger sammenlignet med eksportert skjema, ingen avvik. Etter fylling gjenstår 26 åpne GND-forbindelser på M1, M6, M11, M12 og M23 som i P17. ERC viser fortsatt U881.5 mot J4.3. Bibliotek- og padstack-advarsler må gjennomgås. Ingen produksjonsfrigivelse.
+
+## Historikk fra P17
+
 # AdaptiveEFI Premium MCU144 • P17 • USB-C og skruterminal
 
-[Pinout P17](Pinout_P17.csv) og [hovedkort P17](Hovedkort_P17.csv) gjelder nå. Tidligere PDF-er, XML, rapporter og CSV-filer er historiske. Konstruksjonsgjennomgang, ikke produksjonsfrigitt.
+[Pinout P17](Pinout_P17.csv) og [hovedkort P17](Hovedkort_P17.csv) gjaldt P17. Tidligere PDF-er, XML, rapporter og CSV-filer er historiske. Konstruksjonsgjennomgang, ikke produksjonsfrigitt.
 
 - J7 er tilbake som opprinnelig vinklet USB-C (C319148), med R874/R875 og ESD-beskyttelse som i P14. J19 er ekstra KEFA KF128-2.54-5P (C474923) for kablet USB i huset. 2,54 mm deling, Ø1,30 mm hull, 8,8 mm høyde. Skruer fra komponentsiden. Bekreft kabelplass, innføringsside og høyde i huset på prototype.
 - Sett fra komponentsiden med J7 øverst er J19 til høyre for J7. Fra venstre er 1 VBUS (USB 5 V), 2 D−, 3 D+, 4 GND, 5 GND. Samme elektriske rekkefølge som 862 J7. Kontroller ledningene med kontinuitetsmåling før tilkobling. Ikke legg 12 V på J19.
