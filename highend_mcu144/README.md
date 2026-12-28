@@ -1,3 +1,14 @@
+# AdaptiveEFI Premium MCU144 • P17 • USB-C og skruterminal
+
+[Pinout P17](Pinout_P17.csv) og [hovedkort P17](Hovedkort_P17.csv) gjelder nå. Tidligere PDF-er, XML, rapporter og CSV-filer er historiske. Konstruksjonsgjennomgang, ikke produksjonsfrigitt.
+
+- J7 er tilbake som opprinnelig vinklet USB-C (C319148), med R874/R875 og ESD-beskyttelse som i P14. J19 er ekstra KEFA KF128-2.54-5P (C474923) for kablet USB i huset. 2,54 mm deling, Ø1,30 mm hull, 8,8 mm høyde. Skruer fra komponentsiden. Bekreft kabelplass, innføringsside og høyde i huset på prototype.
+- Sett fra komponentsiden med J7 øverst er J19 til høyre for J7. Fra venstre er 1 VBUS (USB 5 V), 2 D−, 3 D+, 4 GND, 5 GND. Samme elektriske rekkefølge som 862 J7. Kontroller ledningene med kontinuitetsmåling før tilkobling. Ikke legg 12 V på J19.
+- Én USB-enhet. D+/D− og VBUS er parallellkoblet uten portvelger. Bruk bare én ekstern USB-kabel om gangen. Ikke koble to verter eller strømforsyninger sammen. Gjør J7 utilgjengelig fra utsiden ved panelmontasje. En eventuell USB-C-panelkontakt må håndtere CC lokalt. Bruk kort tvunnet datapar og strekkavlastning. Test begge veier separat, inkludert J7 med åpen panelkabel tilkoblet J19. USB-signalintegritet, ESD og mating er ikke fysisk verifisert.
+- De 1133 opprinnelige nettildelingene fra P14 er uendret. Fem nye på J19 gir 1138. KiCad 8-format kontrollert med CLI 10.0.8. 26 åpne forbindelser, ERC-feil U881.5/J4.3 og tidligere advarsler gjenstår. J18 er fortsatt en separat åpen oppgave.
+
+## Historikk, erstattet av P17
+
 # AdaptiveEFI Premium MCU144 • P16 • 28.12.2026
 
 J7 er nå kabeltilkobling for ekstern USB som på 862. Bruk [Pinout_P16.csv](Pinout_P16.csv) og [Hovedkort_P16.csv](Hovedkort_P16.csv) til gjennomgang. P14-rapporter, PDF-er og XML er historiske. Ikke produksjonsfrigitt.
