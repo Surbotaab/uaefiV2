@@ -1,3 +1,14 @@
+# AdaptiveEFI Premium MCU144 • P16 • 28.12.2026
+
+J7 er nå kabeltilkobling for ekstern USB som på 862. Bruk [Pinout_P16.csv](Pinout_P16.csv) og [Hovedkort_P16.csv](Hovedkort_P16.csv) til gjennomgang. P14-rapporter, PDF-er og XML er historiske. Ikke produksjonsfrigitt.
+
+- Referanse er Adaptive862-F7-IGN-test, df853429be3f045bee33c71ed1ab3f23807e13c7, uaefi.kicad_pcb J7. Samme hullrekke, 5 × Ø0,85 mm, 2,50 mm deling. Sett fra komponentsiden med USB-kanten opp er pinne 1 til høyre, merket med punkt. 1 VBUS, 2 D−, 3 D+, 4 og 5 GND.
+- J7 er for manuell montering. 862-footprintet har SPOX-navn, men tilhørende C474923 er en KF128-2.54-5P skruterminal. Ikke bestill etter denne oppføringen. Kontroller fysisk kontakt, låseretning, kabelkontinuitet, husklaring og strekkavlastning. Ingen Molex-del spesifisert for J7. P15-kravet for separat J18 er fortsatt åpent.
+- Kun én USB-port. R874/R875 utgår. For USB-C skal panelet håndtere CC1 og CC2 med hver sin Rd. U880 beskytter D+/D−, to ledige kanaler er lokalt avsluttet uten kabel. D880 og målebro R877 beholdt. Kontroller VBUS og polaritet med R877 åpen før funksjonstest. Ingen benktest eller verifisering av USB-signalintegritet er utført.
+- Ved J7 er VBAT, SPI3_CS_EXP og PG_5VP_MCU_CANDIDATE lagt om for hullene. Fire jordsoner fylt på nytt. KiCad 10.0.8, filformat KiCad 8. 1117 skjema/pinne-tilordninger kontrollert mot PCB. De 26 eksisterende åpne forbindelsene og ERC-konflikten U881.5/J4.3 må fortsatt avklares.
+
+## Historisk grunnlag
+
 # AdaptiveEFI Premium MCU144 • P14 • 24.12.2026
  
 Kontrollkopi. LCSC for seks VNLD5090TR-E er rettet til C222209. Kun bestillingsdata er endret i CAD. Benkalternativet for sekundært pedalspor er oppdatert i dokumentasjon og kontroll. Se P14_Kontroll.pdf. M6_benkforslag.csv er ikke en bestillingsliste.

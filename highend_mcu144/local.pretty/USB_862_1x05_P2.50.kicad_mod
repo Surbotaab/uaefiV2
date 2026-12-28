@@ -1,0 +1,8 @@
+(footprint "USB_862_1x05_P2.50" (layer "F.Cu") (property "Reference" "REF**"(at 5 2.25 180)(layer "F.SilkS")(effects(font(size 0.8 0.8)(thickness 0.14))))(property "Value" "USB_862"(at 5 0 0)(layer "F.Fab")(hide yes)(effects(font(size 1 1))))(attr through_hole)
+(fp_rect(start -2.6 -3.6)(end 12.6 3.6)(stroke(width 0.05)(type default))(fill none)(layer "F.CrtYd"))(fp_circle(center 0 1.95)(end 0.35 1.95)(stroke(width 0.15)(type default))(fill solid)(layer "F.SilkS"))
+(pad "1" thru_hole roundrect(at 0.0 0 0)(size 1.7 1.85)(drill 0.85)(layers "*.Cu" "*.Mask")(roundrect_rratio 0.2)(uuid "376a0f38-373a-430c-9ff2-fa9befedcac7"))
+(pad "2" thru_hole oval(at 2.5 0 0)(size 1.7 1.85)(drill 0.85)(layers "*.Cu" "*.Mask")(uuid "844b2ac0-8b81-4217-96a2-b942e157a8af"))
+(pad "3" thru_hole oval(at 5.0 0 0)(size 1.7 1.85)(drill 0.85)(layers "*.Cu" "*.Mask")(uuid "44952085-ea5c-486e-9983-94c1e0684ba3"))
+(pad "4" thru_hole oval(at 7.5 0 0)(size 1.7 1.85)(drill 0.85)(layers "*.Cu" "*.Mask")(uuid "5dfdb9e2-e5c2-4225-8923-7f8921fb7e0e"))
+(pad "5" thru_hole oval(at 10.0 0 0)(size 1.7 1.85)(drill 0.85)(layers "*.Cu" "*.Mask")(uuid "a9550850-d800-4578-bad8-6b60b8952188"))
+)
