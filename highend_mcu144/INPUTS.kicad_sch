@@ -1626,6 +1626,289 @@
 			)
 		)
 	)
+	(wire
+		(pts
+			(xy 190.5 165.1)
+			(xy 182.88 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "efa5b334-fe96-5f95-98e8-b5d8d405cb2b")
+	)
+	(global_label "SPI3_MISO"
+		(shape passive)
+		(at 182.88 165.1 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "8693f080-8587-5070-8784-bafde56c7487")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 182.88 165.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 190.5 167.64)
+			(xy 182.88 167.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ebfb6550-d868-5f7e-aade-b6ca3efdc122")
+	)
+	(global_label "SPI3_CS_EXP"
+		(shape passive)
+		(at 182.88 167.64 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "0f37cbd9-2aa7-5cad-98b0-7c0b1a1c5f65")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 182.88 167.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 190.5 170.18)
+			(xy 182.88 170.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "49c9ed9f-bd13-52a6-b5f2-0ba019a3c2c1")
+	)
+	(global_label "SPI3_SCK"
+		(shape passive)
+		(at 182.88 170.18 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "d21019d7-0cd6-5eeb-8c0a-80a0ffef0247")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 182.88 170.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 228.6 165.1)
+			(xy 236.22 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a08b3710-d945-568d-8ed0-41dac10d7c84")
+	)
+	(global_label "+3.3VA"
+		(shape passive)
+		(at 236.22 165.1 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "431871a3-3e06-5da2-a87d-16c7f833c50f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 236.22 165.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 228.6 167.64)
+			(xy 236.22 167.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e78993d0-9943-5906-b65a-6fe07c5d7826")
+	)
+	(global_label "EGT2-"
+		(shape passive)
+		(at 236.22 167.64 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "d4501718-0792-50af-a518-faefd1ba1a49")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 236.22 167.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 228.6 170.18)
+			(xy 236.22 170.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "51f63ec5-451d-5375-8d81-601a905619bf")
+	)
+	(global_label "EGT2+"
+		(shape passive)
+		(at 236.22 170.18 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "b1ad6666-8ec5-57d8-b955-e8f24ee0c43d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 236.22 170.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(sheet
+		(at 190.5 162.56)
+		(size 38.1 12.7)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "169386a8-3c68-56f1-8409-288ebc84ca42")
+		(property "Sheetname" "EGT2 - thermocouple"
+			(at 190.5 162.06 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "EGT2.kicad_sch"
+			(at 190.5 175.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "SPI_SO" output
+			(at 190.5 165.1 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "a18ca9cc-e8a3-522d-9ec0-98428ceb0794")
+		)
+		(pin "SPI_CS" input
+			(at 190.5 167.64 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "47cdb3e7-8d9b-5ca6-8525-f8ba53da7bbc")
+		)
+		(pin "SPI_SCK" input
+			(at 190.5 170.18 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "131a46c4-c885-5de9-a640-7afc735d9c13")
+		)
+		(pin "Vcc" input
+			(at 228.6 165.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "7bce8a99-0728-5e43-92ed-3608526fa9fd")
+		)
+		(pin "T-" input
+			(at 228.6 167.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "eeb2ad3c-a83a-563e-871a-447a94647a06")
+		)
+		(pin "T+" input
+			(at 228.6 170.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "3ec09255-1d64-5b8d-8c5d-a2dd0330d83f")
+		)
+		(instances
+			(project "highend_mcu144"
+				(path "/11b4d32f-974a-4cca-8a7a-6d2fb8175939/48d17bbf-9bf6-4cfc-b4e2-3b45fc7184ae"
+					(page "20")
+				)
+			)
+		)
+	)
 	(text "ADC & digital inputs are routed to the MCU megamodule pins; confirm conditioning and firmware."
 		(at 20.0 180.0 0)
 		(effects

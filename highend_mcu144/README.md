@@ -1,3 +1,58 @@
+# AdaptiveEFI Premium MCU144 • P19 • 28.12.2026
+
+[Pinout](Pinout_P19.csv) · [Hovedkort-BOM](Hovedkort_P19.csv) · [MCU-tilordning](pin-allocation-full.csv) · [EGT2](EGT2.kicad_sch) · [Firmwarekontroll](kontroll/EGT_P19.txt)
+
+**Utviklingskort. Ikke bestill eller koble til et eldre ledningsnett direkte.** Kontroller særlig J2.31–32, J4 og J5. P18 og eldre CSV, PDF, CAM og bilder er historiske. Hovedkort-BOM må kombineres med validerte moduldata før produksjon.
+
+## To uavhengige termoelementer
+
+| Kanal | Minus | Pluss | Type | CS på SPI3 |
+|---|---|---|---|---|
+| EGT1 | J2.33 | J2.34 | MAX31855KASA U721, type K | PA15, M6.N10 |
+| EGT2 | J2.31 | J2.32 | MAX31855KASA U731, type K | PD8, M6.E35 via R876 |
+
+Bruk separate, isolerte type K-prober. Ikke koble minus til GNDA eller chassis. Hold overganger i hver leder på samme temperatur og test kaldpunktfeilen i ferdig hus. Begge kretsene har egne filtre, vern og avkobling. SCK PC10 og MISO PC11 er felles. PC12 er SPI3 MOSI og brukes ikke av sensorene. R876 0 Ω og R878 10 kΩ monteres. R873 og R884 må stå åpne. PD8 kan dermed ikke brukes til PG-måling. J6.18 og J11.6 har CS2. Ikke legg andre laster på disse. Ingen endring av WBO eller CAN-identiteter.
+
+[epicEFI MEGA144F7 24.12](https://www.epicefi.com/firmware/2026-12-24/epicefi_bundle_MEGA144F7.zip) og [28.12](https://www.epicefi.com/firmware/2026-12-28/epicefi_bundle_MEGA144F7.zip) har separate felter for CS1 og CS2 og egne temperaturkanaler. Kjør `python kontroll/egt_p19.py sti/til/pakke.zip` for å gjenta statisk kontroll av BIN/INI-signatur og valg. Ingen flashing eller benkprøve er utført.
+
+Sett `disablemax31855=false`, `is_enabled_spi_3=true`, `max31855spiDevice=SPI3`, `max31855_cs1=PA15` og `max31855_cs2=PD8`. Se kontrollrapport for SPI-pinner. Start på nytt. Deaktiver andre EGT-kilder som skriver til de samme kanalene. Bruk riktig INI for aktuell BIN. Ingen MSQ er endret.
+
+## Endringer i hovedkontaktene
+
+| Kontakt | GND | GNDA | +5VP |
+|---|---|---|---|
+| J1 | 11–16, 20–23 | – | – |
+| J2 | 25, 28–30 | – | – |
+| J3 | – | 31–34 | 27–30 |
+| J4 | 3, 6, 30–32 | 13, 15–20, 24, 27, 29 | 14, 25–26 |
+| J5 | – | 16–25 | 4–6, 14–15 |
+| Antall | 19 | 24 | 12 |
+
+J4 beholder [776231-1 vertikal](https://www.te.com/en/product-776231-1.html). [776163-1](https://www.te.com/en/product-776163-1.html) er vinklet. J5.4–6 leverer nå +5VP. PF8–10 er frakoblet her. J4.26–27 og J5.23–25 var ledige. J2.31–32 var GND. J4.15–20, J4.29 og J5.20–22 var GND og er nå GNDA.
+
+Eksempel på en retur per sensor med egen signaljord, til bruk ved planlegging av ledningsnettet. Alle GNDA-pinner deler elektrisk nett. Tilpass sensortype og inngangsvalg. Ikke bruk GNDA som effektjord.
+
+| GNDA-pinner i rekkefølge | Planlagt bruk i samme rekkefølge |
+|---|---|
+| J3.31–34 | TPS1, PPS1, IAT, CLT |
+| J4.13, 15–19 | MAP1, MAP3, AUX1, AUX2, AUX3, AUX4 |
+| J4.20, 24 | Knock 1, Knock 2 |
+| J4.27, 29 | Hall veiv, Hall kam |
+| J5.16–22 | Hall 1–7 |
+| J5.23–25 | Flex, VSS, reserve |
+
+Dette er 23 mulige sensorreturer og én reserve. Hall/VR, EXTI, UART, SPI og ADC har fortsatt delte ressurser. Returene innebærer ingen ny firmwarestøtte for samtidige innganger. +5VP er én felles beskyttet forsyning. Antall pinner øker ikke tilgjengelig strøm.
+
+## Kobber og kontroll før frigivelse
+
+- 433 GND-viaer mot 253 på P18. In1 er fortsatt GND uten rutede signaler. Bruker 1 mm GNDA langs kontaktene og på 31,6 mm av den vertikale tilførselen. Lokale innsnevringer til 0,35–0,5 mm ved modul og pinnemellomrom. Egne GNDA-baner bevarer GND-fyll mellom signaler. J18, J7 og J19 er uendret fra P18.
+- KiCad 8-filformat, kontrollert med CLI 10. Alle 1 197 skjema-tilordninger samsvarer med padnett. Alle 171 hovedkontaktpinner er kontrollert mot CSV. 26 åpne GND-forbindelser ved M1, M6, M11, M12 og M23. ERC-konflikt U881.5 mot J4.3 gjenstår. 229 DRC-advarsler om biblioteker, M7 og padstakker. Ingen øvrige DRC-feil etter fylling.
+- Geometrisk kontroll med lagret modulkobber viser ingen splittede nett i den sammensatte modellen. GND, GNDA og WBO1_SEL1 er sammenhengende i modellen, og WBO2_3V3 møter WBO2_SEL2. GNDA ved M6.W1 og E39 har forbindelse til moduljord i modellen. Verifiser faktiske forbindelser, selektorer og strømveier mot samlet CAM. Dette er ikke en bekreftelse av tiltenkt ettpunktsjording.
+- Benktest med strømbegrenset strømforsyning. Verifiser CS på PA15 og PD8, SPI-flanker og MISO-frigivelse ved begge kretser. CS2-nettet har om lag 251 mm samlet rutelengde med avgrening. Kontroller P19 mot faktisk firmware og pinnekonflikter. Varm én probe om gangen, bytt prober, kontroller frakobling og test med begge WBO-varmere aktive. Mål drift fra varme og støy. Kontroller termoelementoverganger ved J2.
+- Verifiser strøm per kontakt og returledning med reell samtidig last, kontaktmotstand og temperatur. Mål GNDA mot MCU-referanse under last. Ingen godkjenning av ETB, effektgrenser eller produksjon.
+
+## Historikk fra P18
+
 # AdaptiveEFI Premium MCU144 • P18 • CAN-skjerm
 
 [Pinout P18](Pinout_P18.csv) · [Hovedkort P18](Hovedkort_P18.csv) · [Skjema for skjerm og service](SERVICE.kicad_sch)

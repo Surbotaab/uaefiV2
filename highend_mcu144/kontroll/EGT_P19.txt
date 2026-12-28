@@ -1,0 +1,28 @@
+epicEFI master.2026.12.24.MEGA144F7.2338122324
+INI SHA256 455aa3ccf345fb9c30e9199aab1931bd01e65f7f1adf924d7fb9e8639991dad7
+BIN SHA256 c3a4be6e3a2afc0c037488362045339b42e9364a7cf49c2854197766aad69ce5
+disablemax31855 false
+is_enabled_spi_3 true
+max31855spiDevice SPI3
+spi3sckPin PC10
+spi3misoPin PC11
+spi3mosiPin PC12
+max31855_cs1 PA15
+max31855_cs2 PD8
+egt1 = scalar, S16, 232, "deg C", 0.25, 0
+egt2 = scalar, S16, 234, "deg C", 0.25, 0
+Static checks passed. Runtime pin availability and readings require bench tests.
+epicEFI master.2026.12.28.MEGA144F7.4042934535
+INI SHA256 a4f98446cc4bfdad7d7bbe80bbcba0538cb2d3afbb51382951ebd529a74e7383
+BIN SHA256 3db4950d3aa435152ca338c154f03e8f72c06ce92776e84363ec35f95318fa5a
+disablemax31855 false
+is_enabled_spi_3 true
+max31855spiDevice SPI3
+spi3sckPin PC10
+spi3misoPin PC11
+spi3mosiPin PC12
+max31855_cs1 PA15
+max31855_cs2 PD8
+egt1 = scalar, S16, 232, "deg C", 0.25, 0
+egt2 = scalar, S16, 234, "deg C", 0.25, 0
+Static checks passed. Runtime pin availability and readings require bench tests.
