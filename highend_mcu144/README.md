@@ -1,5 +1,7 @@
 # AdaptiveEFI Premium MCU144 • P19 • 28.12.2026
 
+[Jordkontroll og gjenstående PCB-kontroller, 29.12.2026](kontroll/P19_jord.md)
+
 [Pinout](Pinout_P19.csv) · [Hovedkort-BOM](Hovedkort_P19.csv) · [MCU-tilordning](pin-allocation-full.csv) · [EGT2](EGT2.kicad_sch) · [Firmwarekontroll](kontroll/EGT_P19.txt)
 
 **Utviklingskort. Ikke bestill eller koble til et eldre ledningsnett direkte.** Kontroller særlig J2.31–32, J4 og J5. P18 og eldre CSV, PDF, CAM og bilder er historiske. Hovedkort-BOM må kombineres med validerte moduldata før produksjon.
