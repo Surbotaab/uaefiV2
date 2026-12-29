@@ -7,6 +7,6 @@ mkdir -p "$out/results"
 cp "$out/Footprint-check.csv" "$out/results/"
 python produksjon/build.py "$out" "$2"
 python produksjon/connectors.py "$out" | tee "$out/results/TE-check.txt"
-python produksjon/bom.py "$out" "$2"
+python produksjon/jlc.py "$out" "$2"
 python produksjon/verify.py "$out" | tee "$out/results/Kobberkontroll.txt"
 python -m zipfile -c "$out/results/AdaptiveEFI_P19B_Gerber.zip" "$out"/cam/P19*

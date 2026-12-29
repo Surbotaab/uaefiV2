@@ -182,4 +182,20 @@ borefilene og sjekker 171 pinnehull og 20 mekaniske hull ved J1–J5.
 
 - J4 [TE 776231-1](https://www.te.com/en/product-776231-1.html), ENG_CD_776231_B1 ark 2. Ferdig Ø1,75 ±0,10 mm etter metallisering.
 - J1/J2/J3/J5 [TE 2-6447232-3](https://www.te.com/en/product-2-6447232-3.html), JPN_CD_1376880_A. Ferdig Ø1,30 +0,20/−0 mm. Avklar ensidig toleranse med fabrikken. Begge kodehullene er beholdt.
-- Fire kobberlag. Ingen pastafiler eller CPL. BOM må gjennomgås før maskinbestykning.
+- Fire kobberlag. Ingen pastafiler i Gerberpakken. Bruk JLC-filene under til monteringskontroll.
+
+### P19B – bestillingskontroll
+
+Kjør `bash produksjon/run.sh out ../_hellen` fra denne mappen med kildene i workflowen og ny utmappe.
+Last opp kun `AdaptiveEFI_P19B_Gerber.zip` for blankkort, 178 × 139 mm, 4 lag, 1,6 mm.
+Ved dobbeltsidig montering brukes `AdaptiveEFI_P19B_JLC_BOM.csv` og `AdaptiveEFI_P19B_JLC_CPL.csv`.
+Den eldre P19_BOM er en samlet referanseliste, inkludert manuelle deler.
+CPL har origo nede til venstre, X mot høyre, Y opp og begge sider sett fra toppen.
+Hellen-deler har modulens JLC-vinkel pluss modulrotasjon. Hovedkortet bruker KiCad-posisjoner og egne korreksjoner.
+
+- 718 deler. 360 topp, 358 bunn. U801/U802 må matches mot eksakt TI SN74LVC2G17QDBVRQ1.
+- 11 deler til håndmontering, se Review.csv. M6_J100 Molex microSD utelatt. Spor og footprint beholdt.
+- Mask_check.csv angir test pr. plassering. Symmetriske åpninger avslører ikke 180° feil.
+  Se på pinne 1, katoder og LED i JLCs visning, særlig J7, U701, U880, D880, U881, U950, D950 og modulene.
+- Kontroller WBO-transistorer, MAP-port og mekanisk klaring før montering.
+  Ingen bestilling, komponentreservasjon eller verifisering av lagerstatus inngår.
