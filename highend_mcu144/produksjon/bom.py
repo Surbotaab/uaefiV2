@@ -7,6 +7,9 @@ excluded = []
 
 
 def add(r, v, f, p, reason=""):
+    if r in ("M11_Q601", "M12_Q601"):
+        assert v == "VNP28N04-E"
+        reason = "DNP - alternate heater switch, Q600 fitted"
     if reason:
         excluded.append([r, v, f, p, reason])
         return
@@ -36,6 +39,10 @@ for m in modules:
                 assert value == variant.pop(r), r
             add(r, *value, "DNP" if v == "DNP" or r in omit else "")
 assert "M6_R143" in parts
+assert all(
+    parts[m + "_Q600"][2] == "C155605" and m + "_Q601" not in parts
+    for m in ("M11", "M12")
+)
 for r, (v, f, p) in variant.items():
     assert v == "CPL uten BOM"
     add(r, v, f, p, "No upstream BOM entry - review")

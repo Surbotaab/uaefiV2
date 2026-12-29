@@ -1,6 +1,7 @@
 """P19B double-sided SMD preview. Use the same component variant as the full BOM."""
 
 import csv, math, re
+from prototype import select_part
 from bom import parts, excluded
 from build import (
     modules,
@@ -59,8 +60,6 @@ manual = {
     "J9",
     "J18",
     "J19",
-    "M11_Q601",
-    "M12_Q601",
 }
 skip = {"M6_J100"}  # Molex socket excluded by design preference
 host = {
@@ -114,8 +113,13 @@ for m, (n, v, u, w, deg) in modules.items():
 assert parts.keys() == pos.keys(), parts.keys() - pos.keys()
 
 
+info = {r: select_part(r, *part) for r, part in info.items()}
+assert all(info[r][2] for r in info if r not in manual | skip)
+assert len(manual) == 9
+
+
 def emit(name, rows):
-    with (report / ("AdaptiveEFI_P19B_" + name + ".csv")).open(
+    with (report / ("AdaptiveEFI_P19B_R2_" + name + ".csv")).open(
         "w", newline="", encoding="utf-8"
     ) as f:
         csv.writer(f).writerows(rows)
@@ -130,8 +134,8 @@ for r, (x, y, s, a) in sorted(pos.items()):
     if r in manual or r in skip:
         review.append([r, v, f, p, "Omit Molex" if r in skip else "Manual THT"])
         continue
-    if not p:
-        review.append([r, v, f, p, "Match exact MPN in JLC"])
+    if r in ("U801", "U802"):
+        review.append([r, v, f, p, "Prototype only - non-Q1 DBV, not DCK"])
     groups[v, f, p].append(r)
     cpl.append([r, f"{x:.6f}mm", f"{139-y:.6f}mm", s, int(a)])
 emit(
@@ -152,10 +156,10 @@ emit(
 )
 refs = [
     d.strip()
-    for row in read(report / "AdaptiveEFI_P19B_JLC_BOM.csv", ",")
+    for row in read(report / "AdaptiveEFI_P19B_R2_JLC_BOM.csv", ",")
     for d in row[1].split(",")
 ]
-placements = read(report / "AdaptiveEFI_P19B_JLC_CPL.csv", ",")
+placements = read(report / "AdaptiveEFI_P19B_R2_JLC_CPL.csv", ",")
 assert len(set(refs)) == len(refs) == len(placements) == 718
 assert sorted(refs) == sorted(row[0] for row in placements)
 assert not set(refs).intersection(row[0] for row in excluded)
