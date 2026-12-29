@@ -1,0 +1,41 @@
+name: Premium P19 prototype CAM
+on:
+  push:
+    branches: [AdaptiveEFI-HighEnd-MCU144]
+    paths: ['highend_mcu144/**', '.github/workflows/premium-p19.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  build:
+    if: github.ref == 'refs/heads/AdaptiveEFI-HighEnd-MCU144'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v5
+        with:
+          repository: andreika-git/hellen-one
+          ref: 5076e80f26c6b55b28050d13bea6c6bae1ff14c4
+          path: _hellen
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install KiCad and CAM dependencies
+        run: |
+          sudo add-apt-repository -y ppa:kicad/kicad-10.0-releases
+          sudo apt-get update
+          sudo apt-get install --no-install-recommends -y kicad kicad-footprints
+          kicad-cli version
+          python -m pip install gerbonara==1.6.3 shapely==2.2.0 networkx==3.7
+      - name: Check pads, merge modules, build BOM and verify copper
+        working-directory: highend_mcu144
+        run: bash produksjon/run.sh out ../_hellen
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Premium-P19-prototype
+          path: highend_mcu144/out/results/
+          if-no-files-found: error
