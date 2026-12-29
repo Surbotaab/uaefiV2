@@ -119,7 +119,7 @@ assert len(manual) == 9
 
 
 def emit(name, rows):
-    with (report / ("AdaptiveEFI_P19B_R3_" + name + ".csv")).open(
+    with (report / ("AdaptiveEFI_P19B_R4_" + name + ".csv")).open(
         "w", newline="", encoding="utf-8"
     ) as f:
         csv.writer(f).writerows(rows)
@@ -161,10 +161,10 @@ emit(
 )
 refs = [
     d.strip()
-    for row in read(report / "AdaptiveEFI_P19B_R3_JLC_BOM.csv", ",")
+    for row in read(report / "AdaptiveEFI_P19B_R4_JLC_BOM.csv", ",")
     for d in row[1].split(",")
 ]
-placements = read(report / "AdaptiveEFI_P19B_R3_JLC_CPL.csv", ",")
+placements = read(report / "AdaptiveEFI_P19B_R4_JLC_CPL.csv", ",")
 assert len(set(refs)) == len(refs) == len(placements) == 718
 assert sorted(refs) == sorted(row[0] for row in placements)
 assert not set(refs).intersection(row[0] for row in excluded)

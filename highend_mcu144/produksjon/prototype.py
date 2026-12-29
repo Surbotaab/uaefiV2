@@ -1,7 +1,7 @@
-"""P19B assembly variant R3. The KiCad engineering BOM retains the original Q1 selection."""
+"""P19B assembly variant R4. The KiCad engineering BOM retains the original Q1 selection."""
 
 # Shared parts checked against Adaptive862_F7_IGN_JLCPCB_BOM_R6.csv at df853429.
-# Preserve the 144-pin MCU, power tracking IC and independent PCB footprint choices.
+# Preserve the 144-pin MCU, power-good output and independent PCB footprint choices.
 reference_862 = {
     "C80500": ("SN74LVC2G17DCKR", "C50714"),
     "C36828": ("NLCV32T-2R2M-EF", "C250227"),
@@ -16,6 +16,17 @@ reference_862 = {
 
 
 def select_part(r, v, f, p):
+    # 862 F7 R6 order codes. C3747428 is D0 (PG on pin 4), despite the
+    # conflicting B0 comment in that BOM. Limit substitutions to these refs.
+    if r in ("M1_L421", "L950"):
+        assert p == "C139506" and f in ("MWSA0503", "DASH_MWSA0503")
+        return "MWSA0503S-100MT", f, "C408412"
+    if r == "M1_U411":
+        assert p == "C540242" and f == "PG-DSO-8 EP"
+        return "TLS115D0EJ", f, "C3747428"
+    if r == "M1_D415":
+        assert p == "C968040" and f == "SOD-323"
+        return "BAS116WS", f, "C53403634"
     # Hellen One global-replace.csv. User confirms HH firmware support.
     if r == "M6_U107":
         assert (v, f, p) == ("LPS22HBTR", "HLGA-10L", "C94049")
