@@ -1,4 +1,4 @@
-"""P19B assembly variant R2. The KiCad engineering BOM retains the original Q1 selection."""
+"""P19B assembly variant R3. The KiCad engineering BOM retains the original Q1 selection."""
 
 # Shared parts checked against Adaptive862_F7_IGN_JLCPCB_BOM_R6.csv at df853429.
 # Preserve the 144-pin MCU, power tracking IC and independent PCB footprint choices.
@@ -16,6 +16,10 @@ reference_862 = {
 
 
 def select_part(r, v, f, p):
+    # Hellen One global-replace.csv. User confirms HH firmware support.
+    if r == "M6_U107":
+        assert (v, f, p) == ("LPS22HBTR", "HLGA-10L", "C94049")
+        return "LPS22HHTR", f, "C2827824"
     if r in ("U801", "U802"):
         assert v == "SN74LVC2G17QDBVRQ1" and f == "SOT-23-6"
         return "SN74LVC2G17DBVR", f, "C10429"

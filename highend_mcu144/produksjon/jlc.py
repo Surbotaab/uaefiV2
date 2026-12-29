@@ -119,7 +119,7 @@ assert len(manual) == 9
 
 
 def emit(name, rows):
-    with (report / ("AdaptiveEFI_P19B_R2_" + name + ".csv")).open(
+    with (report / ("AdaptiveEFI_P19B_R3_" + name + ".csv")).open(
         "w", newline="", encoding="utf-8"
     ) as f:
         csv.writer(f).writerows(rows)
@@ -134,6 +134,11 @@ for r, (x, y, s, a) in sorted(pos.items()):
     if r in manual or r in skip:
         review.append([r, v, f, p, "Omit Molex" if r in skip else "Manual THT"])
         continue
+    if r == "M6_U107":
+        assert s == "Top" and (x, y, a) == (80.4, 29.8, 90)
+        review.append(
+            [r, v, f, p, "HH replaces HB - verify ID 0xB3 and baro reading on bench"]
+        )
     if r in ("U801", "U802"):
         review.append([r, v, f, p, "Prototype only - non-Q1 DBV, not DCK"])
     groups[v, f, p].append(r)
@@ -156,10 +161,10 @@ emit(
 )
 refs = [
     d.strip()
-    for row in read(report / "AdaptiveEFI_P19B_R2_JLC_BOM.csv", ",")
+    for row in read(report / "AdaptiveEFI_P19B_R3_JLC_BOM.csv", ",")
     for d in row[1].split(",")
 ]
-placements = read(report / "AdaptiveEFI_P19B_R2_JLC_CPL.csv", ",")
+placements = read(report / "AdaptiveEFI_P19B_R3_JLC_CPL.csv", ",")
 assert len(set(refs)) == len(refs) == len(placements) == 718
 assert sorted(refs) == sorted(row[0] for row in placements)
 assert not set(refs).intersection(row[0] for row in excluded)

@@ -188,17 +188,17 @@ borefilene og sjekker 171 pinnehull og 20 mekaniske hull ved J1–J5.
 
 Kjør `bash produksjon/run.sh out ../_hellen` fra denne mappen med kildene i workflowen og ny utmappe.
 Last opp kun `AdaptiveEFI_P19B_Gerber.zip` for blankkort, 178 × 139 mm, 4 lag, 1,6 mm.
-Ved dobbeltsidig montering brukes `AdaptiveEFI_P19B_R2_JLC_BOM.csv` og `AdaptiveEFI_P19B_R2_JLC_CPL.csv`.
+Ved dobbeltsidig montering brukes `AdaptiveEFI_P19B_R3_JLC_BOM.csv` og `AdaptiveEFI_P19B_R3_JLC_CPL.csv`.
 Den eldre P19_BOM er en samlet referanseliste, inkludert manuelle deler.
 CPL har origo nede til venstre, X mot høyre, Y opp og begge sider sett fra toppen.
 Hellen-deler har modulens JLC-vinkel pluss modulrotasjon. Hovedkortet bruker KiCad-posisjoner og egne korreksjoner.
 
-- 718 deler. 360 topp, 358 bunn. R2 bruker SN74LVC2G17DBVR C10429 på U801/U802 for prototypen uten Q1-kvalifisering. Behold Q1 i konstruksjonsunderlaget.
+- 718 deler. 360 topp, 358 bunn. R3 bruker SN74LVC2G17DBVR C10429 på U801/U802 for prototypen uten Q1-kvalifisering. Behold Q1 i konstruksjonsunderlaget.
 - 9 kontakter til håndmontering, se Review.csv. M6_J100 Molex microSD utelatt. Spor og footprint beholdt.
 - Mask_check.csv angir test pr. plassering. Symmetriske åpninger avslører ikke 180° feil.
   Se på pinne 1, katoder og LED i JLCs visning, særlig J7, U701, U880, D880, U881, U950, D950 og modulene.
 - M11/M12 bruker Q600 C155605. Q601 er en alternativ hullmontert transistor og skal ikke monteres samtidig.
 - Referanse for ni delenumre i produksjon/prototype.py er 862 F7 R6 ved df853429. M6_U108/U109 bruker C50714 (DCK), som ikke passer U801/U802 (DBV).
-- Barometer M6_U107 er fortsatt LPS22HBTR. Bekreft tilgang før bestilling. Ikke bytt til HH uten kontroll av firmware.
+- Prototypens M6_U107 er LPS22HHTR C2827824 etter Hellen One global-replace.csv. Firmwarestøtte er oppgitt av eier. Kontroller WHO_AM_I 0xB3 og trykk mot kjent referanse på benk. Bruk R3-listen ved bestykning. Referanse-BOM gjengir fortsatt originalmodulen med HB.
 - Kontroller WBO-transistorer, MAP-port og mekanisk klaring før montering.
   Ingen bestilling, komponentreservasjon eller verifisering av lagerstatus inngår.
