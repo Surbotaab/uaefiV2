@@ -21,7 +21,7 @@ def sha(p):
     return hashlib.sha256(p.read_bytes()).hexdigest()
 
 
-if sha(board) != "50015322a08285f2914a51ed8581164383e67700d3eb19769729c5f37d61e41d":
+if sha(board) != "f16e57dfc3b6dd962d18bd9bfb78f793acfb80f7e61e24d5edaa065d96b96dfc":
     raise SystemExit(
         "Review module registration, variant and release checks for the new PCB first"
     )

@@ -174,9 +174,12 @@ Ingen nominell kollisjon i disse målene. Kontroller kantstøtte i hus, montasje
 
 DRC 26 åpne GND-punkter, 106 padstakkadvarsler og avvik på M7. Ingen skjemaavvik. ERC U881.5 mot J4.3. Geometrimodellen med modulkobber viser ingen delte nett blant 276, men GND/GNDA/WBO1_SEL1 og WBO2_3V3/WBO2_SEL2 må kontrolleres i samlet CAM. Ikke bestill fra hovedkortet alene. Historikk er eldre vurderinger. P14 har forrang.
 
-### P19A – borekorreksjon J4
+### P19B – kontroll mot TE-tegningene
 
-TE C-776231 rev. A7, ark 2, viser 35 × Ø2,20 ±0,12 mm for 1,57 mm kort.
-P19A erstatter P19 med Ø1,75 mm. Paddiameter er fortsatt 3,00 mm og de fire
-styrehullene er Ø2,00 mm. Pinout, komponentvalg og BOM er uendret.
-Bruk bare P19A for videre CAM-kontroll.
+**P19A er trukket tilbake.** Den brukte utgått A7-tegning. B1 erstatter A7.
+P19B bruker originalt P19-kobber, borebilde og BOM. Kontrollen leser de eksporterte
+borefilene og sjekker 171 pinnehull og 20 mekaniske hull ved J1–J5.
+
+- J4 [TE 776231-1](https://www.te.com/en/product-776231-1.html), ENG_CD_776231_B1 ark 2. Ferdig Ø1,75 ±0,10 mm etter metallisering.
+- J1/J2/J3/J5 [TE 2-6447232-3](https://www.te.com/en/product-2-6447232-3.html), JPN_CD_1376880_A. Ferdig Ø1,30 +0,20/−0 mm. Avklar ensidig toleranse med fabrikken. Begge kodehullene er beholdt.
+- Fire kobberlag. Ingen pastafiler eller CPL. BOM må gjennomgås før maskinbestykning.
